@@ -1,0 +1,521 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118652574362685440"
+      ],
+      "media_source_tweet_id": [
+        "2118652622567825857"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2118683999866667143",
+    "created_at": "2026-11-06T12:36:43.000Z",
+    "display_text_range": [
+      0,
+      97
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T13:36:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118683999866667143"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 43,
+          "start": 33,
+          "tag": "Columbina"
+        },
+        {
+          "end": 53,
+          "start": 44,
+          "tag": "Sandrone"
+        },
+        {
+          "end": 68,
+          "start": 54,
+          "tag": "GenshinImpact"
+        },
+        {
+          "end": 73,
+          "start": 69,
+          "tag": "原神ᅠ"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1015460468356337665",
+          "start": 3,
+          "username": "setsugaka"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TQyKTVNZQT",
+          "end": 97,
+          "expanded_url": "https://x.com/setsugaka/status/2118652622567825857/photo/1",
+          "media_key": "3_2118652574362685440",
+          "start": 74,
+          "url": "https://t.co/TQyKTVNZQT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118683999866667143",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2118652574362685440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 144
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118652622567825857",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @setsugaka: [skeb依頼絵]sandbina\n#Columbina #Sandrone #GenshinImpact #原神ᅠ https://t.co/TQyKTVNZQT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2118652574362685440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWb3SpFa0AAUZkc.jpg",
+        "width": 2936
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118652574362685440"
+          ],
+          "media_source_tweet_id": [
+            "2118652622567825857"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2118683999866667143",
+        "created_at": "2026-11-06T12:36:43.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:36:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118683999866667143"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 43,
+              "start": 33,
+              "tag": "Columbina"
+            },
+            {
+              "end": 53,
+              "start": 44,
+              "tag": "Sandrone"
+            },
+            {
+              "end": 68,
+              "start": 54,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 73,
+              "start": 69,
+              "tag": "原神ᅠ"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1015460468356337665",
+              "start": 3,
+              "username": "setsugaka"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TQyKTVNZQT",
+              "end": 97,
+              "expanded_url": "https://x.com/setsugaka/status/2118652622567825857/photo/1",
+              "media_key": "3_2118652574362685440",
+              "start": 74,
+              "url": "https://t.co/TQyKTVNZQT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118683999866667143",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118652574362685440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 144
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118652622567825857",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @setsugaka: [skeb依頼絵]sandbina\n#Columbina #Sandrone #GenshinImpact #原神ᅠ https://t.co/TQyKTVNZQT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118652574362685440"
+          ]
+        },
+        "author_id": "1015460468356337665",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2118652622567825857",
+        "created_at": "2026-11-06T10:32:02.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:32:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118652622567825857"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 18,
+              "tag": "Columbina"
+            },
+            {
+              "end": 38,
+              "start": 29,
+              "tag": "Sandrone"
+            },
+            {
+              "end": 53,
+              "start": 39,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 58,
+              "start": 54,
+              "tag": "原神ᅠ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TQyKTVNZQT",
+              "end": 82,
+              "expanded_url": "https://x.com/setsugaka/status/2118652622567825857/photo/1",
+              "media_key": "3_2118652574362685440",
+              "start": 59,
+              "url": "https://t.co/TQyKTVNZQT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118652622567825857",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118652574362685440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 183,
+          "impression_count": 7489,
+          "like_count": 1123,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 144
+        },
+        "reply_settings": "everyone",
+        "text": "[skeb依頼絵]sandbina\n#Columbina #Sandrone #GenshinImpact #原神ᅠ https://t.co/TQyKTVNZQT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2118683999866667143",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2159,
+          "following_count": 5221,
+          "like_count": 198403,
+          "listed_count": 5,
+          "media_count": 1856,
+          "tweet_count": 7787
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-07T05:00:16.000Z",
+        "description": "skeb依頼受付中。 お仕事、ご依頼、ご相談はDMにしてくださいm(_ _)m",
+        "id": "1015460468356337665",
+        "is_identity_verified": false,
+        "location": "Tokyo-to, Japan",
+        "most_recent_tweet_id": "2118652622567825857",
+        "name": "雪ヶか",
+        "pinned_tweet_id": "2113883472368713813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1015460468356337665/1767473597",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116394779013435392/gOcSJoh8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6998,
+          "following_count": 137,
+          "like_count": 2858,
+          "listed_count": 64,
+          "media_count": 106,
+          "tweet_count": 803
+        },
+        "url": "",
+        "username": "setsugaka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

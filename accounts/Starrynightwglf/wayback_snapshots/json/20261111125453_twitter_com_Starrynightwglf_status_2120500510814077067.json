@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2120500510814077067",
+    "created_at": "2026-11-11T12:54:53.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T13:54:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120500510814077067"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/easa_almannaei…",
+          "end": 44,
+          "expanded_url": "https://twitter.com/easa_almannaei/status/2120133026873245745",
+          "start": 21,
+          "url": "https://t.co/hSyV4Shu43"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120500510814077067",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120133026873245745",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "虽然我知道这是石但还是忍不住转发了... https://t.co/hSyV4Shu43"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1511,
+        "media_key": "3_2120132981230903296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw5tqbboAAJNK4.jpg",
+        "width": 966
+      },
+      {
+        "duration_ms": 2453,
+        "height": 1280,
+        "media_key": "13_2120132991158829056",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120132991158829056/img/TABhLq-JHnC5aoxC.jpg",
+        "public_metrics": {
+          "view_count": 20450
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120132991158829056/vid/avc1/320x568/tMqNzIQx0O2XDGI8.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120132991158829056/vid/avc1/480x852/gGqC8ivadSnOHE14.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120132991158829056/vid/avc1/720x1280/Iy3b_urmGjEeoGF2.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120132991158829056/pl/dVuxHLO8JBrxfbXp.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2120133008112103424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw5vOkaMAA3ah5.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1022,
+        "media_key": "3_2120133019575193600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw5v5RbEAAzCRs.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2120500510814077067",
+        "created_at": "2026-11-11T12:54:53.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T13:54:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120500510814077067"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/easa_almannaei…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/easa_almannaei/status/2120133026873245745",
+              "start": 21,
+              "url": "https://t.co/hSyV4Shu43"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120500510814077067",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120133026873245745",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "虽然我知道这是石但还是忍不住转发了... https://t.co/hSyV4Shu43"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120132981230903296",
+            "13_2120132991158829056",
+            "3_2120133008112103424",
+            "3_2120133019575193600"
+          ]
+        },
+        "author_id": "2711946384",
+        "conversation_id": "2120133026873245745",
+        "created_at": "2026-11-10T12:34:38.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:34:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120133026873245745"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kMRJcsTY6T",
+              "end": 26,
+              "expanded_url": "https://x.com/easa_almannaei/status/2120133026873245745/video/1",
+              "media_key": "3_2120132981230903296",
+              "start": 3,
+              "url": "https://t.co/kMRJcsTY6T"
+            },
+            {
+              "display_url": "pic.x.com/kMRJcsTY6T",
+              "end": 26,
+              "expanded_url": "https://x.com/easa_almannaei/status/2120133026873245745/video/1",
+              "media_key": "13_2120132991158829056",
+              "start": 3,
+              "url": "https://t.co/kMRJcsTY6T"
+            },
+            {
+              "display_url": "pic.x.com/kMRJcsTY6T",
+              "end": 26,
+              "expanded_url": "https://x.com/easa_almannaei/status/2120133026873245745/video/1",
+              "media_key": "3_2120133008112103424",
+              "start": 3,
+              "url": "https://t.co/kMRJcsTY6T"
+            },
+            {
+              "display_url": "pic.x.com/kMRJcsTY6T",
+              "end": 26,
+              "expanded_url": "https://x.com/easa_almannaei/status/2120133026873245745/video/1",
+              "media_key": "3_2120133019575193600",
+              "start": 3,
+              "url": "https://t.co/kMRJcsTY6T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120133026873245745",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120132981230903296"
+          },
+          {
+            "media_key": "13_2120132991158829056"
+          },
+          {
+            "media_key": "3_2120133008112103424"
+          },
+          {
+            "media_key": "3_2120133019575193600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 112,
+          "impression_count": 33774,
+          "like_count": 389,
+          "quote_count": 14,
+          "reply_count": 260,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "后续 https://t.co/kMRJcsTY6T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2120500510814077067",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2161,
+          "following_count": 5240,
+          "like_count": 200633,
+          "listed_count": 5,
+          "media_count": 1866,
+          "tweet_count": 7833
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-08-06T13:01:46.000Z",
+        "description": "小猫改不了吃小鱼干ᗦ↞︎◃︎\n纯文字号@hellojoonbaek\n\n转生号，欢迎私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 19,
+                "username": "hellojoonbaek"
+              }
+            ]
+          }
+        },
+        "id": "2711946384",
+        "is_identity_verified": false,
+        "location": "52🚪（可验）",
+        "most_recent_tweet_id": "2120468712843288684",
+        "name": "脆生生",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115945393959878656/ILV784i-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3124,
+          "following_count": 4,
+          "like_count": 75,
+          "listed_count": 4,
+          "media_count": 18,
+          "tweet_count": 49
+        },
+        "url": "",
+        "username": "easa_almannaei",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

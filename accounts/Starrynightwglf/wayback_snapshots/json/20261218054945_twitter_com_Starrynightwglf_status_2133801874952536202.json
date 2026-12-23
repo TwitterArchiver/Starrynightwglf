@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2133667885767909442",
+    "created_at": "2026-12-18T05:49:45.000Z",
+    "display_text_range": [
+      8,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T06:49:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133801874952536202"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2064702150488559616",
+          "start": 0,
+          "username": "N1sxpr"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/Starrynightwgl…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/Starrynightwglf/status/2133421907181728209",
+          "start": 10,
+          "url": "https://t.co/atNh62l3fC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133801874952536202",
+    "in_reply_to_user_id": "2064702150488559616",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133421907181728209",
+        "type": "quoted"
+      },
+      {
+        "id": "2133795319657992247",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@N1sxpr 🫢 https://t.co/atNh62l3fC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 916,
+        "media_key": "3_2133421899321610240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZtv6gEakAAh-VH.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2133667885767909442",
+        "created_at": "2026-12-18T05:49:45.000Z",
+        "display_text_range": [
+          8,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T06:49:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133801874952536202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2064702150488559616",
+              "start": 0,
+              "username": "N1sxpr"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/Starrynightwgl…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/Starrynightwglf/status/2133421907181728209",
+              "start": 10,
+              "url": "https://t.co/atNh62l3fC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133801874952536202",
+        "in_reply_to_user_id": "2064702150488559616",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133421907181728209",
+            "type": "quoted"
+          },
+          {
+            "id": "2133795319657992247",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@N1sxpr 🫢 https://t.co/atNh62l3fC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064702150488559616",
+        "conversation_id": "2133667885767909442",
+        "created_at": "2026-12-18T05:23:42.000Z",
+        "display_text_range": [
+          17,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T06:23:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133795319657992247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1563508655256850433",
+              "start": 0,
+              "username": "Starrynightwglf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133795319657992247",
+        "in_reply_to_user_id": "1563508655256850433",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 29,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133667885767909442",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Starrynightwglf 女皇自己本身就很招笑了，说是为了世界的民眾但那些被博士改造过的人呢？全没好下场出事了也是马上切割"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133421899321610240"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133421907181728209",
+        "created_at": "2026-12-17T04:39:54.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T05:39:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133421907181728209"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uL1LcN1P50",
+              "end": 29,
+              "expanded_url": "https://x.com/Starrynightwglf/status/2133421907181728209/photo/1",
+              "media_key": "3_2133421899321610240",
+              "start": 6,
+              "url": "https://t.co/uL1LcN1P50"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133421907181728209",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133421899321610240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 134,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "切割切割😗 https://t.co/uL1LcN1P50"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2133801874952536202",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2142,
+          "following_count": 5359,
+          "like_count": 210966,
+          "listed_count": 5,
+          "media_count": 1921,
+          "tweet_count": 8111
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-10T13:33:10.000Z",
+        "description": "",
+        "id": "2064702150488559616",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133795319657992247",
+        "name": "N",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064702779474784256/1BdUI9s__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 5,
+          "like_count": 6,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "N1sxpr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

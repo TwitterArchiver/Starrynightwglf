@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112069748037242880",
+        "3_2112069748041437185"
+      ],
+      "media_source_tweet_id": [
+        "2112076284654391715",
+        "2112076284654391715"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2112084938518675631",
+    "created_at": "2026-10-19T07:34:24.000Z",
+    "display_text_range": [
+      0,
+      115
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T08:34:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112084938518675631"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2990832240",
+          "start": 3,
+          "username": "key_official"
+        }
+      ],
+      "urls": [
+        {
+          "description": "ビジュアルアーツは、原作からアニメーションやゲームを制作する仕組みを さまざまな企業とのコラボレーションにより、効率的に実現しております。",
+          "display_url": "visual-arts.jp",
+          "end": 91,
+          "expanded_url": "https://visual-arts.jp/",
+          "start": 68,
+          "status": 200,
+          "title": "株式会社ビジュアルアーツ｜アニメとゲームに関連したビジネスソリューションの提供",
+          "unwound_url": "https://visual-arts.jp/",
+          "url": "https://t.co/sGtslhaF6V"
+        },
+        {
+          "display_url": "pic.x.com/67pwfZIgEP",
+          "end": 115,
+          "expanded_url": "https://x.com/key_official/status/2112076284654391715/photo/1",
+          "media_key": "3_2112069748037242880",
+          "start": 92,
+          "url": "https://t.co/67pwfZIgEP"
+        },
+        {
+          "display_url": "pic.x.com/67pwfZIgEP",
+          "end": 115,
+          "expanded_url": "https://x.com/key_official/status/2112076284654391715/photo/1",
+          "media_key": "3_2112069748041437185",
+          "start": 92,
+          "url": "https://t.co/67pwfZIgEP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112084938518675631",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2112069748037242880"
+      },
+      {
+        "media_key": "3_2112069748041437185"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7392
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112076284654391715",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @key_official: ビジュアルアーツ／Key所属のクリエイター麻枝 准につきまして大切なお知らせをご報告いたします。\n\nhttps://t.co/sGtslhaF6V https://t.co/67pwfZIgEP"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2112069748037242880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-UPuCb0AA7OOL.jpg",
+        "width": 849
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2112069748041437185",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-UPuDb0AE8-0v.jpg",
+        "width": 849
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112069748037242880",
+            "3_2112069748041437185"
+          ],
+          "media_source_tweet_id": [
+            "2112076284654391715",
+            "2112076284654391715"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2112084938518675631",
+        "created_at": "2026-10-19T07:34:24.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:34:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112084938518675631"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2990832240",
+              "start": 3,
+              "username": "key_official"
+            }
+          ],
+          "urls": [
+            {
+              "description": "ビジュアルアーツは、原作からアニメーションやゲームを制作する仕組みを さまざまな企業とのコラボレーションにより、効率的に実現しております。",
+              "display_url": "visual-arts.jp",
+              "end": 91,
+              "expanded_url": "https://visual-arts.jp/",
+              "start": 68,
+              "status": 200,
+              "title": "株式会社ビジュアルアーツ｜アニメとゲームに関連したビジネスソリューションの提供",
+              "unwound_url": "https://visual-arts.jp/",
+              "url": "https://t.co/sGtslhaF6V"
+            },
+            {
+              "display_url": "pic.x.com/67pwfZIgEP",
+              "end": 115,
+              "expanded_url": "https://x.com/key_official/status/2112076284654391715/photo/1",
+              "media_key": "3_2112069748037242880",
+              "start": 92,
+              "url": "https://t.co/67pwfZIgEP"
+            },
+            {
+              "display_url": "pic.x.com/67pwfZIgEP",
+              "end": 115,
+              "expanded_url": "https://x.com/key_official/status/2112076284654391715/photo/1",
+              "media_key": "3_2112069748041437185",
+              "start": 92,
+              "url": "https://t.co/67pwfZIgEP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112084938518675631",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112069748037242880"
+          },
+          {
+            "media_key": "3_2112069748041437185"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7392
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112076284654391715",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @key_official: ビジュアルアーツ／Key所属のクリエイター麻枝 准につきまして大切なお知らせをご報告いたします。\n\nhttps://t.co/sGtslhaF6V https://t.co/67pwfZIgEP"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112069748037242880",
+            "3_2112069748041437185"
+          ]
+        },
+        "author_id": "2990832240",
+        "conversation_id": "2112076284654391715",
+        "created_at": "2026-10-19T07:00:01.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112076284654391715"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "ビジュアルアーツは、原作からアニメーションやゲームを制作する仕組みを さまざまな企業とのコラボレーションにより、効率的に実現しております。",
+              "display_url": "visual-arts.jp",
+              "end": 73,
+              "expanded_url": "https://visual-arts.jp/",
+              "start": 50,
+              "status": 200,
+              "title": "株式会社ビジュアルアーツ｜アニメとゲームに関連したビジネスソリューションの提供",
+              "unwound_url": "https://visual-arts.jp/",
+              "url": "https://t.co/sGtslhaF6V"
+            },
+            {
+              "display_url": "pic.x.com/67pwfZIgEP",
+              "end": 97,
+              "expanded_url": "https://x.com/key_official/status/2112076284654391715/photo/1",
+              "media_key": "3_2112069748037242880",
+              "start": 74,
+              "url": "https://t.co/67pwfZIgEP"
+            },
+            {
+              "display_url": "pic.x.com/67pwfZIgEP",
+              "end": 97,
+              "expanded_url": "https://x.com/key_official/status/2112076284654391715/photo/1",
+              "media_key": "3_2112069748041437185",
+              "start": 74,
+              "url": "https://t.co/67pwfZIgEP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112076284654391715",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112069748037242880"
+          },
+          {
+            "media_key": "3_2112069748041437185"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 973,
+          "impression_count": 421060,
+          "like_count": 8504,
+          "quote_count": 953,
+          "reply_count": 45,
+          "retweet_count": 7392
+        },
+        "reply_settings": "everyone",
+        "text": "ビジュアルアーツ／Key所属のクリエイター麻枝 准につきまして大切なお知らせをご報告いたします。\n\nhttps://t.co/sGtslhaF6V https://t.co/67pwfZIgEP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2112084938518675631",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2156,
+          "following_count": 5112,
+          "like_count": 190592,
+          "listed_count": 5,
+          "media_count": 1830,
+          "tweet_count": 7664
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-01-20T07:55:56.000Z",
+        "description": "Keyの開発状況や、イベント情報などを告知します。\n臨時サイト公開先：https://t.co/UwmsZRNCUH\n※このアカウントは基本的に返信などは行っていません。ご了承ください。\nご質問・ご要望は https://t.co/A8tBXyKC5r\nこちらからお願いいたします。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "key.visualarts.co.jp",
+                "end": 58,
+                "expanded_url": "https://key.visualarts.co.jp",
+                "start": 35,
+                "url": "https://t.co/UwmsZRNCUH"
+              },
+              {
+                "display_url": "key.visualarts.gr.jp/inquiry",
+                "end": 126,
+                "expanded_url": "https://key.visualarts.gr.jp/inquiry",
+                "start": 103,
+                "url": "https://t.co/A8tBXyKC5r"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "key.visualarts.gr.jp",
+                "end": 23,
+                "expanded_url": "http://key.visualarts.gr.jp/",
+                "start": 0,
+                "url": "https://t.co/oyoAIhylIs"
+              }
+            ]
+          }
+        },
+        "id": "2990832240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112076285216452972",
+        "name": "Key開発室",
+        "pinned_tweet_id": "2110292626482344068",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2990832240/1700031602",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/715916919950303234/EhiI50nP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 291801,
+          "following_count": 17,
+          "like_count": 2642,
+          "listed_count": 1622,
+          "media_count": 4930,
+          "tweet_count": 12213
+        },
+        "url": "https://t.co/oyoAIhylIs",
+        "username": "key_official",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

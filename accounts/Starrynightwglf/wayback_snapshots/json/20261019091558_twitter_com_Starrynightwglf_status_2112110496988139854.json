@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112041466566709248"
+      ],
+      "media_source_tweet_id": [
+        "2112041474712035788"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112110496988139854",
+    "created_at": "2026-10-19T09:15:58.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T10:15:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112110496988139854"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1509197192459816962",
+          "start": 3,
+          "username": "naskonihzuy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/tULSKUlIrw",
+          "end": 60,
+          "expanded_url": "https://x.com/naskonihzuy/status/2112041474712035788/photo/1",
+          "media_key": "3_2112041466566709248",
+          "start": 37,
+          "url": "https://t.co/tULSKUlIrw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112110496988139854",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112041466566709248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 59
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112041474712035788",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @naskonihzuy: 「马克龙……马克龙……还有办法的……」 https://t.co/tULSKUlIrw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2112041466566709248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU96hhWakAAMEN-.jpg",
+        "width": 832
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112041466566709248"
+          ],
+          "media_source_tweet_id": [
+            "2112041474712035788"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112110496988139854",
+        "created_at": "2026-10-19T09:15:58.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T10:15:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112110496988139854"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1509197192459816962",
+              "start": 3,
+              "username": "naskonihzuy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/tULSKUlIrw",
+              "end": 60,
+              "expanded_url": "https://x.com/naskonihzuy/status/2112041474712035788/photo/1",
+              "media_key": "3_2112041466566709248",
+              "start": 37,
+              "url": "https://t.co/tULSKUlIrw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112110496988139854",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112041466566709248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 59
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112041474712035788",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @naskonihzuy: 「马克龙……马克龙……还有办法的……」 https://t.co/tULSKUlIrw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112041466566709248"
+          ]
+        },
+        "author_id": "1509197192459816962",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112041474712035788",
+        "created_at": "2026-10-19T04:41:42.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T05:41:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112041474712035788"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tULSKUlIrw",
+              "end": 43,
+              "expanded_url": "https://x.com/naskonihzuy/status/2112041474712035788/photo/1",
+              "media_key": "3_2112041466566709248",
+              "start": 20,
+              "url": "https://t.co/tULSKUlIrw"
+            },
+            {
+              "display_url": "x.com/EmmanuelMacron…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/EmmanuelMacron/status/2111514740593746283",
+              "start": 44,
+              "url": "https://t.co/l7yzE3h1AP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112041474712035788",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112041466566709248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 35369,
+          "like_count": 782,
+          "quote_count": 2,
+          "reply_count": 21,
+          "retweet_count": 59
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111514740593746283",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "「马克龙……马克龙……还有办法的……」 https://t.co/tULSKUlIrw https://t.co/l7yzE3h1AP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2112110496988139854",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2156,
+          "following_count": 5111,
+          "like_count": 190655,
+          "listed_count": 5,
+          "media_count": 1830,
+          "tweet_count": 7665
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-30T15:59:18.000Z",
+        "description": "男，08年生，Gong caste (劳动最光荣)\n\n新加坡五毛部队委员，五毛部队欠老子500+块新币的钱，请联系中央把钱传来谢谢\n\n他名为Vasari/延庆",
+        "id": "1509197192459816962",
+        "is_identity_verified": false,
+        "location": "光荣之国万岁 🇸🇬",
+        "most_recent_tweet_id": "2112075096915628034",
+        "name": "Yuzhin 🇸🇬",
+        "pinned_tweet_id": "2104177059966959981",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1509197192459816962/1764232449",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960353950059945984/Wrm-t0bW_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2154,
+          "following_count": 344,
+          "like_count": 286350,
+          "listed_count": 16,
+          "media_count": 3758,
+          "tweet_count": 13420
+        },
+        "url": "",
+        "username": "naskonihzuy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

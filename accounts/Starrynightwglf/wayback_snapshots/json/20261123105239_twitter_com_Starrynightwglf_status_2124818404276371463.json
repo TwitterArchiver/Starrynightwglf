@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124818397888475136"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2124816425709891792",
+    "created_at": "2026-11-23T10:52:39.000Z",
+    "display_text_range": [
+      15,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T11:52:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124818404276371463"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1907059086354690048",
+          "start": 0,
+          "username": "KawaiiYuri2013"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EFGEEXWxJR",
+          "end": 39,
+          "expanded_url": "https://x.com/Starrynightwglf/status/2124818404276371463/photo/1",
+          "media_key": "3_2124818397888475136",
+          "start": 16,
+          "url": "https://t.co/EFGEEXWxJR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124818404276371463",
+    "in_reply_to_user_id": "1907059086354690048",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2124818397888475136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124817961181663459",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KawaiiYuri2013 https://t.co/EFGEEXWxJR"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2124817961181663459].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2124817961181663459",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2124817961181663459"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 177,
+        "media_key": "3_2124818397888475136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzfEzpbcAAs7lH.jpg",
+        "width": 284
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124818397888475136"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2124816425709891792",
+        "created_at": "2026-11-23T10:52:39.000Z",
+        "display_text_range": [
+          15,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:52:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124818404276371463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1907059086354690048",
+              "start": 0,
+              "username": "KawaiiYuri2013"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EFGEEXWxJR",
+              "end": 39,
+              "expanded_url": "https://x.com/Starrynightwglf/status/2124818404276371463/photo/1",
+              "media_key": "3_2124818397888475136",
+              "start": 16,
+              "url": "https://t.co/EFGEEXWxJR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124818404276371463",
+        "in_reply_to_user_id": "1907059086354690048",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2124818397888475136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124817961181663459",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KawaiiYuri2013 https://t.co/EFGEEXWxJR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2124818404276371463",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2155,
+          "following_count": 5294,
+          "like_count": 204511,
+          "listed_count": 5,
+          "media_count": 1881,
+          "tweet_count": 7924
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-01T13:15:45.000Z",
+        "description": "@LovelyJerry2013的里推\\树洞\\永久锁推 \\里推互fo的各位至少都是我的好朋友\\里推内容请不要外传\\偶尔发一些暴论，负能量\\希望永远留在2012.6-2014.9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 0,
+                "username": "LovelyJerry2013"
+              }
+            ]
+          }
+        },
+        "id": "1907059086354690048",
+        "is_identity_verified": false,
+        "location": "老鼠洞",
+        "most_recent_tweet_id": "2012817729036997113",
+        "name": "Yuri Shusui",
+        "pinned_tweet_id": "1968702174436692187",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907059086354690048/1770866849",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123001088660135936/FFuB2z3X_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 70,
+          "following_count": 132,
+          "like_count": 4128,
+          "listed_count": 0,
+          "media_count": 201,
+          "tweet_count": 1518
+        },
+        "url": "",
+        "username": "KawaiiYuri2013",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

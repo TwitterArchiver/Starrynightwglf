@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "poll_ids": [
+        "2125566669322125312"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125806303947960687",
+    "created_at": "2026-11-26T04:18:13.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T05:18:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125806303947960687"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1561735485961441287",
+          "start": 3,
+          "username": "Honto_wa_Majime"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125806303947960687",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 165
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125566670286839881",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Honto_wa_Majime: 突然ですが、これより全人類参加型のTSゲームを開始します。\n\n目の前には2つのボタンがあり、全人類の多数決によって結果が決まります。\n\n🔴が最多：🔵を押した男女の身体が入れ替わる\n🔵が最多：何も起こらない"
+  },
+  "includes": {
+    "polls": [
+      {
+        "duration_minutes": 4320,
+        "end_datetime": "2026-11-28T12:25:59.000Z",
+        "id": "2125566669322125312",
+        "options": [
+          {
+            "label": "🔴",
+            "position": 1,
+            "votes": 11978
+          },
+          {
+            "label": "🔵",
+            "position": 2,
+            "votes": 15967
+          }
+        ],
+        "voting_status": "open"
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "poll_ids": [
+            "2125566669322125312"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125806303947960687",
+        "created_at": "2026-11-26T04:18:13.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:18:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125806303947960687"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1561735485961441287",
+              "start": 3,
+              "username": "Honto_wa_Majime"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125806303947960687",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 165
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125566670286839881",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Honto_wa_Majime: 突然ですが、これより全人類参加型のTSゲームを開始します。\n\n目の前には2つのボタンがあり、全人類の多数決によって結果が決まります。\n\n🔴が最多：🔵を押した男女の身体が入れ替わる\n🔵が最多：何も起こらない"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "poll_ids": [
+            "2125566669322125312"
+          ]
+        },
+        "author_id": "1561735485961441287",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125566670286839881",
+        "created_at": "2026-11-25T12:25:59.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:25:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125566670286839881"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125566670286839881",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 167,
+          "impression_count": 143649,
+          "like_count": 806,
+          "quote_count": 99,
+          "reply_count": 99,
+          "retweet_count": 165
+        },
+        "reply_settings": "everyone",
+        "text": "突然ですが、これより全人類参加型のTSゲームを開始します。\n\n目の前には2つのボタンがあり、全人類の多数決によって結果が決まります。\n\n🔴が最多：🔵を押した男女の身体が入れ替わる\n🔵が最多：何も起こらない"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2125806303947960687",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2153,
+          "following_count": 5322,
+          "like_count": 206118,
+          "listed_count": 5,
+          "media_count": 1892,
+          "tweet_count": 7983
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T15:22:24.000Z",
+        "description": "男女入れ替わりモノのノベルゲームを作りたい。憑依、入れ替わり等、他者系TSF作品が大好き。表では真面目なタイプのエンタメ小説を書いているタイプのオタクの裏垢です。fanbox: https://t.co/3fILwD38My skeb: https://t.co/XVZh073uoa…",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "sushi6343.fanbox.cc",
+                "end": 112,
+                "expanded_url": "http://sushi6343.fanbox.cc",
+                "start": 89,
+                "url": "https://t.co/3fILwD38My"
+              },
+              {
+                "display_url": "skeb.jp/@Honto_wa_Maji",
+                "end": 142,
+                "expanded_url": "http://skeb.jp/@Honto_wa_Maji",
+                "start": 119,
+                "url": "https://t.co/XVZh073uoa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xmypage.syosetu.com/x1207ce/",
+                "end": 23,
+                "expanded_url": "https://xmypage.syosetu.com/x1207ce/",
+                "start": 0,
+                "url": "https://t.co/BdQ6cYKirY"
+              }
+            ]
+          }
+        },
+        "id": "1561735485961441287",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125789229582323723",
+        "name": "南ん@シナリオ制作承ります",
+        "pinned_tweet_id": "2116426981776789847",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561735485961441287/1747239278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1646851218655023104/y1rr9oTv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5314,
+          "following_count": 3055,
+          "like_count": 3078,
+          "listed_count": 19,
+          "media_count": 2398,
+          "tweet_count": 11990
+        },
+        "url": "https://t.co/BdQ6cYKirY",
+        "username": "Honto_wa_Majime",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

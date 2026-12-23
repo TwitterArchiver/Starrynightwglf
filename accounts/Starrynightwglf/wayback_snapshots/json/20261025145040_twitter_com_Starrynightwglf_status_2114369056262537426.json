@@ -1,0 +1,551 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114309905058508800",
+        "3_2114309928727035904"
+      ],
+      "media_source_tweet_id": [
+        "2114309939049160864",
+        "2114309939049160864"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2114369056262537426",
+    "created_at": "2026-10-25T14:50:40.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T15:50:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114369056262537426"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 59,
+          "start": 49,
+          "tag": "Columbina"
+        },
+        {
+          "end": 74,
+          "start": 60,
+          "tag": "GenshinImpact"
+        },
+        {
+          "end": 78,
+          "start": 75,
+          "tag": "临摹"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1563156718791507968",
+          "start": 3,
+          "username": "Firefly_Klon"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/R7w0tcj9TE",
+          "end": 102,
+          "expanded_url": "https://x.com/Firefly_Klon/status/2114309939049160864/photo/1",
+          "media_key": "3_2114309905058508800",
+          "start": 79,
+          "url": "https://t.co/R7w0tcj9TE"
+        },
+        {
+          "display_url": "pic.x.com/R7w0tcj9TE",
+          "end": 102,
+          "expanded_url": "https://x.com/Firefly_Klon/status/2114309939049160864/photo/1",
+          "media_key": "3_2114309928727035904",
+          "start": 79,
+          "url": "https://t.co/R7w0tcj9TE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114369056262537426",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114309905058508800"
+      },
+      {
+        "media_key": "3_2114309928727035904"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114309939049160864",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Firefly_Klon: 初中时候画的小鸽子 Ciallo～(∠・ω&lt; )⌒☆\n\n#Columbina #GenshinImpact #临摹 https://t.co/R7w0tcj9TE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2114309905058508800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVeJqBQaMAAx7rd.jpg",
+        "width": 3668
+      },
+      {
+        "height": 2996,
+        "media_key": "3_2114309928727035904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVeJrZbbQAARdTk.jpg",
+        "width": 3582
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114309905058508800",
+            "3_2114309928727035904"
+          ],
+          "media_source_tweet_id": [
+            "2114309939049160864",
+            "2114309939049160864"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2114369056262537426",
+        "created_at": "2026-10-25T14:50:40.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T15:50:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114369056262537426"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 59,
+              "start": 49,
+              "tag": "Columbina"
+            },
+            {
+              "end": 74,
+              "start": 60,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 78,
+              "start": 75,
+              "tag": "临摹"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1563156718791507968",
+              "start": 3,
+              "username": "Firefly_Klon"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/R7w0tcj9TE",
+              "end": 102,
+              "expanded_url": "https://x.com/Firefly_Klon/status/2114309939049160864/photo/1",
+              "media_key": "3_2114309905058508800",
+              "start": 79,
+              "url": "https://t.co/R7w0tcj9TE"
+            },
+            {
+              "display_url": "pic.x.com/R7w0tcj9TE",
+              "end": 102,
+              "expanded_url": "https://x.com/Firefly_Klon/status/2114309939049160864/photo/1",
+              "media_key": "3_2114309928727035904",
+              "start": 79,
+              "url": "https://t.co/R7w0tcj9TE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114369056262537426",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114309905058508800"
+          },
+          {
+            "media_key": "3_2114309928727035904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114309939049160864",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Firefly_Klon: 初中时候画的小鸽子 Ciallo～(∠・ω&lt; )⌒☆\n\n#Columbina #GenshinImpact #临摹 https://t.co/R7w0tcj9TE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114309905058508800",
+            "3_2114309928727035904"
+          ]
+        },
+        "author_id": "1563156718791507968",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2114309939049160864",
+        "created_at": "2026-10-25T10:55:46.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T11:55:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114309939049160864"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 41,
+              "start": 31,
+              "tag": "Columbina"
+            },
+            {
+              "end": 56,
+              "start": 42,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 60,
+              "start": 57,
+              "tag": "临摹"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/R7w0tcj9TE",
+              "end": 84,
+              "expanded_url": "https://x.com/Firefly_Klon/status/2114309939049160864/photo/1",
+              "media_key": "3_2114309905058508800",
+              "start": 61,
+              "url": "https://t.co/R7w0tcj9TE"
+            },
+            {
+              "display_url": "pic.x.com/R7w0tcj9TE",
+              "end": 84,
+              "expanded_url": "https://x.com/Firefly_Klon/status/2114309939049160864/photo/1",
+              "media_key": "3_2114309928727035904",
+              "start": 61,
+              "url": "https://t.co/R7w0tcj9TE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114309939049160864",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114309905058508800"
+          },
+          {
+            "media_key": "3_2114309928727035904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 148,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "初中时候画的小鸽子 Ciallo～(∠・ω&lt; )⌒☆\n\n#Columbina #GenshinImpact #临摹 https://t.co/R7w0tcj9TE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2114369056262537426",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2158,
+          "following_count": 5150,
+          "like_count": 193596,
+          "listed_count": 5,
+          "media_count": 1834,
+          "tweet_count": 7690
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-26T13:29:46.000Z",
+        "description": "To do is to be.\n\nCurious about intelligence, creativity, and everything that makes us human.",
+        "id": "1563156718791507968",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2114368623989145852",
+        "name": "Myirtle",
+        "pinned_tweet_id": "2113162207815160138",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563156718791507968/1792000327",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110428439845158912/-rdtuwuC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1021,
+          "following_count": 777,
+          "like_count": 11295,
+          "listed_count": 0,
+          "media_count": 134,
+          "tweet_count": 2993
+        },
+        "url": "",
+        "username": "Firefly_Klon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

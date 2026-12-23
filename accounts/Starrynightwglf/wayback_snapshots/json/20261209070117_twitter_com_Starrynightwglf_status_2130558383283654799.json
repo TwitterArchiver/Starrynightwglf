@@ -1,0 +1,423 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130558372177215488"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2130529292849389892",
+    "created_at": "2026-12-09T07:01:17.000Z",
+    "display_text_range": [
+      17,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T08:01:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130558383283654799"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1959186106613989376",
+          "start": 0,
+          "username": "ofnaN6MMcN57919"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pncRJp4fEX",
+          "end": 58,
+          "expanded_url": "https://x.com/Starrynightwglf/status/2130558383283654799/photo/1",
+          "media_key": "3_2130558372177215488",
+          "start": 35,
+          "url": "https://t.co/pncRJp4fEX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130558383283654799",
+    "in_reply_to_user_id": "1959186106613989376",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2130558372177215488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130529292849389892",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ofnaN6MMcN57919 我真的破防了这期融到我心肝了，，， https://t.co/pncRJp4fEX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2670,
+        "media_key": "3_2130558372177215488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFDjSLbgAA3hWU.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1212,
+        "media_key": "3_2130529249706835968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZEpEIhbAAAGr6m.jpg",
+        "width": 1220
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2130529258460356608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZEpEpIbIAAaDub.jpg",
+        "width": 3259
+      },
+      {
+        "height": 700,
+        "media_key": "3_2130529267427758080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZEpFKia0AAYzcf.jpg",
+        "width": 1220
+      },
+      {
+        "height": 786,
+        "media_key": "3_2130529273476001792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZEpFhEbsAAgvVJ.jpg",
+        "width": 1220
+      },
+      {
+        "height": 661,
+        "media_key": "3_2130529279511576576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZEpF3jbQAAFCu-.jpg",
+        "width": 1220
+      },
+      {
+        "height": 1425,
+        "media_key": "3_2130529286314676224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZEpGQ5aUAAXvbF.jpg",
+        "width": 1079
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130558372177215488"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130529292849389892",
+        "created_at": "2026-12-09T07:01:17.000Z",
+        "display_text_range": [
+          17,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T08:01:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130558383283654799"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1959186106613989376",
+              "start": 0,
+              "username": "ofnaN6MMcN57919"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pncRJp4fEX",
+              "end": 58,
+              "expanded_url": "https://x.com/Starrynightwglf/status/2130558383283654799/photo/1",
+              "media_key": "3_2130558372177215488",
+              "start": 35,
+              "url": "https://t.co/pncRJp4fEX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130558383283654799",
+        "in_reply_to_user_id": "1959186106613989376",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130558372177215488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130529292849389892",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ofnaN6MMcN57919 我真的破防了这期融到我心肝了，，， https://t.co/pncRJp4fEX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130529249706835968",
+            "3_2130529258460356608",
+            "3_2130529267427758080",
+            "3_2130529273476001792",
+            "3_2130529279511576576",
+            "3_2130529286314676224"
+          ]
+        },
+        "author_id": "1959186106613989376",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130529292849389892",
+        "created_at": "2026-12-09T05:05:41.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T06:05:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130529292849389892"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nLydSUbxyT",
+              "end": 115,
+              "expanded_url": "https://x.com/ofnaN6MMcN57919/status/2130529292849389892/photo/1",
+              "media_key": "3_2130529249706835968",
+              "start": 92,
+              "url": "https://t.co/nLydSUbxyT"
+            },
+            {
+              "display_url": "pic.x.com/nLydSUbxyT",
+              "end": 115,
+              "expanded_url": "https://x.com/ofnaN6MMcN57919/status/2130529292849389892/photo/2",
+              "media_key": "3_2130529258460356608",
+              "start": 92,
+              "url": "https://t.co/nLydSUbxyT"
+            },
+            {
+              "display_url": "pic.x.com/nLydSUbxyT",
+              "end": 115,
+              "expanded_url": "https://x.com/ofnaN6MMcN57919/status/2130529292849389892/photo/3",
+              "media_key": "3_2130529267427758080",
+              "start": 92,
+              "url": "https://t.co/nLydSUbxyT"
+            },
+            {
+              "display_url": "pic.x.com/nLydSUbxyT",
+              "end": 115,
+              "expanded_url": "https://x.com/ofnaN6MMcN57919/status/2130529292849389892/photo/4",
+              "media_key": "3_2130529273476001792",
+              "start": 92,
+              "url": "https://t.co/nLydSUbxyT"
+            },
+            {
+              "display_url": "pic.x.com/nLydSUbxyT",
+              "end": 115,
+              "expanded_url": "https://x.com/ofnaN6MMcN57919/status/2130529292849389892/photo/5",
+              "media_key": "3_2130529279511576576",
+              "start": 92,
+              "url": "https://t.co/nLydSUbxyT"
+            },
+            {
+              "display_url": "pic.x.com/nLydSUbxyT",
+              "end": 115,
+              "expanded_url": "https://x.com/ofnaN6MMcN57919/status/2130529292849389892/photo/6",
+              "media_key": "3_2130529286314676224",
+              "start": 92,
+              "url": "https://t.co/nLydSUbxyT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130529292849389892",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130529249706835968"
+          },
+          {
+            "media_key": "3_2130529258460356608"
+          },
+          {
+            "media_key": "3_2130529267427758080"
+          },
+          {
+            "media_key": "3_2130529273476001792"
+          },
+          {
+            "media_key": "3_2130529279511576576"
+          },
+          {
+            "media_key": "3_2130529286314676224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1670,
+          "like_count": 85,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "真的烦某些蠢逼 我反对AI侵权画师 等于我反对AI 我不能用AI了 不然我就双标了 难道我平时做饭用刀 我就不能骂拿刀砍人的了吗？我真的恶心这种自作聪明的脑残 看到这种猪我就想要踹死 https://t.co/nLydSUbxyT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2130558383283654799",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2144,
+          "following_count": 5339,
+          "like_count": 209751,
+          "listed_count": 5,
+          "media_count": 1906,
+          "tweet_count": 8057
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-23T09:29:14.000Z",
+        "description": "=希希/Lyaru\n家机GPT Claude Gemini\n梦到啥发啥 惹到狗当免费管教了",
+        "id": "1959186106613989376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130549489564041714",
+        "name": "kitty",
+        "pinned_tweet_id": "2129371985671262599",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127311500679553024/fVspAZj7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 253,
+          "following_count": 87,
+          "like_count": 3686,
+          "listed_count": 1,
+          "media_count": 177,
+          "tweet_count": 1450
+        },
+        "url": "",
+        "username": "ofnaN6MMcN57919",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

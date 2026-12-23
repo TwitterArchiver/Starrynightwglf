@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2131989440776310784"
+      ],
+      "media_source_tweet_id": [
+        "2131989460850282981"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2132214702357037305",
+    "created_at": "2026-12-13T20:42:54.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T21:42:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132214702357037305"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 35,
+          "start": 31,
+          "tag": "胡锦涛"
+        },
+        {
+          "end": 40,
+          "start": 36,
+          "tag": "温家宝"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1680629468589875201",
+          "start": 3,
+          "username": "xilai4973"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rgnBEZyfRu",
+          "end": 64,
+          "expanded_url": "https://x.com/xilai4973/status/2131989460850282981/video/1",
+          "media_key": "13_2131989440776310784",
+          "start": 41,
+          "url": "https://t.co/rgnBEZyfRu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132214702357037305",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2131989440776310784"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 18
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131989460850282981",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xilai4973: 好萌呀，我将反复品味这个神同步\n#胡锦涛 #温家宝 https://t.co/rgnBEZyfRu"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3584,
+        "height": 720,
+        "media_key": "13_2131989440776310784",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131989440776310784/img/Gok0zbK8Cfq90-Z1.jpg",
+        "public_metrics": {
+          "view_count": 6062
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131989440776310784/vid/avc1/480x270/aPZGWrm4hPVpFe11.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131989440776310784/vid/avc1/640x360/vbog52y6cyH3yDVT.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2131989440776310784/vid/avc1/1280x720/AQZ25NTKpHriwvWV.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2131989440776310784/pl/ycRnYJk0YuLAwmyN.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131989440776310784"
+          ],
+          "media_source_tweet_id": [
+            "2131989460850282981"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2132214702357037305",
+        "created_at": "2026-12-13T20:42:54.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T21:42:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132214702357037305"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 31,
+              "tag": "胡锦涛"
+            },
+            {
+              "end": 40,
+              "start": 36,
+              "tag": "温家宝"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1680629468589875201",
+              "start": 3,
+              "username": "xilai4973"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rgnBEZyfRu",
+              "end": 64,
+              "expanded_url": "https://x.com/xilai4973/status/2131989460850282981/video/1",
+              "media_key": "13_2131989440776310784",
+              "start": 41,
+              "url": "https://t.co/rgnBEZyfRu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132214702357037305",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2131989440776310784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 18
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131989460850282981",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xilai4973: 好萌呀，我将反复品味这个神同步\n#胡锦涛 #温家宝 https://t.co/rgnBEZyfRu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2131989440776310784"
+          ]
+        },
+        "author_id": "1680629468589875201",
+        "conversation_id": "2131989460850282981",
+        "created_at": "2026-12-13T05:47:52.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T06:47:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131989460850282981"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 16,
+              "tag": "胡锦涛"
+            },
+            {
+              "end": 25,
+              "start": 21,
+              "tag": "温家宝"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rgnBEZyfRu",
+              "end": 49,
+              "expanded_url": "https://x.com/xilai4973/status/2131989460850282981/video/1",
+              "media_key": "13_2131989440776310784",
+              "start": 26,
+              "url": "https://t.co/rgnBEZyfRu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131989460850282981",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2131989440776310784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 11244,
+          "like_count": 271,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "好萌呀，我将反复品味这个神同步\n#胡锦涛 #温家宝 https://t.co/rgnBEZyfRu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2132214702357037305",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2139,
+          "following_count": 5337,
+          "like_count": 209580,
+          "listed_count": 5,
+          "media_count": 1909,
+          "tweet_count": 8076
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-16T17:25:27.000Z",
+        "description": "为何花开却无果",
+        "id": "1680629468589875201",
+        "is_identity_verified": false,
+        "location": "瀛台",
+        "most_recent_tweet_id": "2131989460850282981",
+        "name": "白逍林",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680629468589875201/1797049818",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091207577225084928/qjnnFc2u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1166,
+          "following_count": 88,
+          "like_count": 7800,
+          "listed_count": 4,
+          "media_count": 91,
+          "tweet_count": 239
+        },
+        "url": "",
+        "username": "xilai4973",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

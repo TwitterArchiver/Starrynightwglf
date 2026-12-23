@@ -1,0 +1,471 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112627525214142464",
+        "3_2112627525256101888",
+        "3_2112627525218377728",
+        "3_2112627525218414592"
+      ],
+      "media_source_tweet_id": [
+        "2112627531409219788",
+        "2112627531409219788",
+        "2112627531409219788",
+        "2112627531409219788"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2112777317068247368",
+    "created_at": "2026-10-21T05:25:40.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T06:25:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112777317068247368"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1725744844298166272",
+          "start": 3,
+          "username": "minis_i7"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cSoIF4qgDk",
+          "end": 39,
+          "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+          "media_key": "3_2112627525214142464",
+          "start": 16,
+          "url": "https://t.co/cSoIF4qgDk"
+        },
+        {
+          "display_url": "pic.x.com/cSoIF4qgDk",
+          "end": 39,
+          "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+          "media_key": "3_2112627525256101888",
+          "start": 16,
+          "url": "https://t.co/cSoIF4qgDk"
+        },
+        {
+          "display_url": "pic.x.com/cSoIF4qgDk",
+          "end": 39,
+          "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+          "media_key": "3_2112627525218377728",
+          "start": 16,
+          "url": "https://t.co/cSoIF4qgDk"
+        },
+        {
+          "display_url": "pic.x.com/cSoIF4qgDk",
+          "end": 39,
+          "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+          "media_key": "3_2112627525218414592",
+          "start": 16,
+          "url": "https://t.co/cSoIF4qgDk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112777317068247368",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2112627525214142464"
+      },
+      {
+        "media_key": "3_2112627525256101888"
+      },
+      {
+        "media_key": "3_2112627525218377728"
+      },
+      {
+        "media_key": "3_2112627525218414592"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 450
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112627531409219788",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @minis_i7: 엄 https://t.co/cSoIF4qgDk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1403,
+        "media_key": "3_2112627525214142464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVGPin8aAAAHJm-.jpg",
+        "width": 577
+      },
+      {
+        "height": 1403,
+        "media_key": "3_2112627525256101888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVGPioGaQAAZqY6.jpg",
+        "width": 575
+      },
+      {
+        "height": 1403,
+        "media_key": "3_2112627525218377728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVGPin9aoAAREph.jpg",
+        "width": 576
+      },
+      {
+        "height": 1403,
+        "media_key": "3_2112627525218414592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVGPin9bMAAst2C.jpg",
+        "width": 574
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112627525214142464",
+            "3_2112627525256101888",
+            "3_2112627525218377728",
+            "3_2112627525218414592"
+          ],
+          "media_source_tweet_id": [
+            "2112627531409219788",
+            "2112627531409219788",
+            "2112627531409219788",
+            "2112627531409219788"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112777317068247368",
+        "created_at": "2026-10-21T05:25:40.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T06:25:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112777317068247368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1725744844298166272",
+              "start": 3,
+              "username": "minis_i7"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cSoIF4qgDk",
+              "end": 39,
+              "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+              "media_key": "3_2112627525214142464",
+              "start": 16,
+              "url": "https://t.co/cSoIF4qgDk"
+            },
+            {
+              "display_url": "pic.x.com/cSoIF4qgDk",
+              "end": 39,
+              "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+              "media_key": "3_2112627525256101888",
+              "start": 16,
+              "url": "https://t.co/cSoIF4qgDk"
+            },
+            {
+              "display_url": "pic.x.com/cSoIF4qgDk",
+              "end": 39,
+              "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+              "media_key": "3_2112627525218377728",
+              "start": 16,
+              "url": "https://t.co/cSoIF4qgDk"
+            },
+            {
+              "display_url": "pic.x.com/cSoIF4qgDk",
+              "end": 39,
+              "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+              "media_key": "3_2112627525218414592",
+              "start": 16,
+              "url": "https://t.co/cSoIF4qgDk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112777317068247368",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2112627525214142464"
+          },
+          {
+            "media_key": "3_2112627525256101888"
+          },
+          {
+            "media_key": "3_2112627525218377728"
+          },
+          {
+            "media_key": "3_2112627525218414592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 450
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112627531409219788",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @minis_i7: 엄 https://t.co/cSoIF4qgDk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112627525214142464",
+            "3_2112627525256101888",
+            "3_2112627525218377728",
+            "3_2112627525218414592"
+          ]
+        },
+        "author_id": "1725744844298166272",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2112627531409219788",
+        "created_at": "2026-10-20T19:30:28.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T20:30:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112627531409219788"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cSoIF4qgDk",
+              "end": 25,
+              "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+              "media_key": "3_2112627525214142464",
+              "start": 2,
+              "url": "https://t.co/cSoIF4qgDk"
+            },
+            {
+              "display_url": "pic.x.com/cSoIF4qgDk",
+              "end": 25,
+              "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+              "media_key": "3_2112627525256101888",
+              "start": 2,
+              "url": "https://t.co/cSoIF4qgDk"
+            },
+            {
+              "display_url": "pic.x.com/cSoIF4qgDk",
+              "end": 25,
+              "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+              "media_key": "3_2112627525218377728",
+              "start": 2,
+              "url": "https://t.co/cSoIF4qgDk"
+            },
+            {
+              "display_url": "pic.x.com/cSoIF4qgDk",
+              "end": 25,
+              "expanded_url": "https://x.com/minis_i7/status/2112627531409219788/photo/1",
+              "media_key": "3_2112627525218414592",
+              "start": 2,
+              "url": "https://t.co/cSoIF4qgDk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112627531409219788",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2112627525214142464"
+          },
+          {
+            "media_key": "3_2112627525256101888"
+          },
+          {
+            "media_key": "3_2112627525218377728"
+          },
+          {
+            "media_key": "3_2112627525218414592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 319,
+          "impression_count": 18908,
+          "like_count": 3328,
+          "quote_count": 3,
+          "reply_count": 2,
+          "retweet_count": 450
+        },
+        "reply_settings": "everyone",
+        "text": "엄 https://t.co/cSoIF4qgDk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2112777317068247368",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2156,
+          "following_count": 5136,
+          "like_count": 191635,
+          "listed_count": 5,
+          "media_count": 1830,
+          "tweet_count": 7670
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-18T05:16:58.000Z",
+        "description": "𝗖𝗵𝘂𝗸𝗶 | ✉️r10034@naver.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "spin-spin.com/minis_i7",
+                "end": 23,
+                "expanded_url": "https://spin-spin.com/minis_i7",
+                "start": 0,
+                "url": "https://t.co/NMDQBCfFaJ"
+              }
+            ]
+          }
+        },
+        "id": "1725744844298166272",
+        "is_identity_verified": false,
+        "location": "10/60",
+        "most_recent_tweet_id": "2112776774279168260",
+        "name": "츄키",
+        "pinned_tweet_id": "2103239885989827021",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1725744844298166272/1778754967",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083911032515518464/3swd3KHT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8900,
+          "following_count": 66,
+          "like_count": 6528,
+          "listed_count": 31,
+          "media_count": 163,
+          "tweet_count": 14917
+        },
+        "url": "https://t.co/NMDQBCfFaJ",
+        "username": "minis_i7",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

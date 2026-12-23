@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2124451525749801383",
+    "created_at": "2026-11-23T09:02:45.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T10:02:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124790749149716657"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1686396316942012416",
+          "start": 0,
+          "username": "_Ayanaaaa__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124790749149716657",
+    "in_reply_to_user_id": "1686396316942012416",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124451525749801383",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_Ayanaaaa__ 好萌"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10451,
+        "height": 720,
+        "media_key": "13_2124451497291513856",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124451497291513856/img/PN5zBzGuiPDP7CPZ.jpg",
+        "public_metrics": {
+          "view_count": 82364
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124451497291513856/vid/avc1/480x270/4B7-QFwUKRMEG2SR.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124451497291513856/vid/avc1/640x360/eX9j4H32COFSXTBv.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124451497291513856/vid/avc1/1280x720/wM4orbcLO4bUqSRU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124451497291513856/pl/8DPAaAOPoarZvVfd.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2124451525749801383",
+        "created_at": "2026-11-23T09:02:45.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T10:02:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124790749149716657"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1686396316942012416",
+              "start": 0,
+              "username": "_Ayanaaaa__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124790749149716657",
+        "in_reply_to_user_id": "1686396316942012416",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124451525749801383",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_Ayanaaaa__ 好萌"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124451497291513856"
+          ]
+        },
+        "author_id": "1686396316942012416",
+        "conversation_id": "2124451525749801383",
+        "created_at": "2026-11-22T10:34:48.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T11:34:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124451525749801383"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3AINLFpMxV",
+              "end": 35,
+              "expanded_url": "https://x.com/_Ayanaaaa__/status/2124451525749801383/video/1",
+              "media_key": "13_2124451497291513856",
+              "start": 12,
+              "url": "https://t.co/3AINLFpMxV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124451525749801383",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2124451497291513856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1564,
+          "impression_count": 177037,
+          "like_count": 12048,
+          "quote_count": 15,
+          "reply_count": 157,
+          "retweet_count": 924
+        },
+        "reply_settings": "everyone",
+        "text": "† (｡♥‿♥｡) † https://t.co/3AINLFpMxV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2124790749149716657",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2155,
+          "following_count": 5294,
+          "like_count": 204417,
+          "listed_count": 5,
+          "media_count": 1878,
+          "tweet_count": 7920
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-01T15:20:02.000Z",
+        "description": "——轉生能幸福嗎？\n\n这个用户是好人。虽然很阴湿很阴湿。但是很温良呀。欢迎来找我说话。",
+        "id": "1686396316942012416",
+        "is_identity_verified": false,
+        "location": "Nara-shi, Nara",
+        "most_recent_tweet_id": "2124789475419340934",
+        "name": "❀† Ayana†✿〃✧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1686396316942012416/1757198915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2007057106009018368/jz-AkN7F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1320,
+          "following_count": 109,
+          "like_count": 135,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 110
+        },
+        "url": "",
+        "username": "_Ayanaaaa__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

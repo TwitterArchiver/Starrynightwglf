@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2134128537154007040"
+      ],
+      "media_source_tweet_id": [
+        "2134128630905405840"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2134140632260387207",
+    "created_at": "2026-12-19T04:15:51.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T05:15:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134140632260387207"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 40,
+          "start": 36,
+          "tag": "洋艺泌"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "196027521",
+          "start": 3,
+          "username": "orlandoregalad0"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zD1P4A0TAg",
+          "end": 64,
+          "expanded_url": "https://x.com/orlandoregalad0/status/2134128630905405840/video/1",
+          "media_key": "13_2134128537154007040",
+          "start": 41,
+          "url": "https://t.co/zD1P4A0TAg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134140632260387207",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2134128537154007040"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134128630905405840",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @orlandoregalad0: 快来听听我唱的《方舱医院之歌》#洋艺泌 https://t.co/zD1P4A0TAg"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 36066,
+        "height": 1920,
+        "media_key": "13_2134128537154007040",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134128537154007040/img/eLsJqZBbLdO6pdzR.jpg",
+        "public_metrics": {
+          "view_count": 1012
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2134128537154007040/pl/FOLfIrfc8EsfowpK.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134128537154007040/vid/avc1/720x1280/RHBxtgGW_Jt59Qp6.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134128537154007040/vid/avc1/480x852/cTeaEDSuMJPjciFI.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134128537154007040/vid/avc1/320x568/uJ1OLCQU6FzcTH2Y.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134128537154007040/vid/avc1/1080x1920/Hu1hEWUVYwvojFyS.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134128537154007040"
+          ],
+          "media_source_tweet_id": [
+            "2134128630905405840"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2134140632260387207",
+        "created_at": "2026-12-19T04:15:51.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T05:15:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134140632260387207"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 40,
+              "start": 36,
+              "tag": "洋艺泌"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "196027521",
+              "start": 3,
+              "username": "orlandoregalad0"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zD1P4A0TAg",
+              "end": 64,
+              "expanded_url": "https://x.com/orlandoregalad0/status/2134128630905405840/video/1",
+              "media_key": "13_2134128537154007040",
+              "start": 41,
+              "url": "https://t.co/zD1P4A0TAg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134140632260387207",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2134128537154007040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134128630905405840",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @orlandoregalad0: 快来听听我唱的《方舱医院之歌》#洋艺泌 https://t.co/zD1P4A0TAg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134128537154007040"
+          ]
+        },
+        "author_id": "196027521",
+        "conversation_id": "2134128630905405840",
+        "created_at": "2026-12-19T03:28:10.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T04:28:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134128630905405840"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 15,
+              "tag": "洋艺泌"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zD1P4A0TAg",
+              "end": 43,
+              "expanded_url": "https://x.com/orlandoregalad0/status/2134128630905405840/video/1",
+              "media_key": "13_2134128537154007040",
+              "start": 20,
+              "url": "https://t.co/zD1P4A0TAg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134128630905405840",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2134128537154007040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 2735,
+          "like_count": 69,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "快来听听我唱的《方舱医院之歌》#洋艺泌 https://t.co/zD1P4A0TAg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2134140632260387207",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2144,
+          "following_count": 5365,
+          "like_count": 211392,
+          "listed_count": 4,
+          "media_count": 1923,
+          "tweet_count": 8122
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-09-28T04:05:43.000Z",
+        "description": "不一定是本人😛",
+        "id": "196027521",
+        "is_identity_verified": false,
+        "location": "Miami, FL",
+        "most_recent_tweet_id": "2134137220957413408",
+        "name": "洋艺泌",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/196027521/1792471658",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102261885630341120/CHaZmyyg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2215,
+          "following_count": 0,
+          "like_count": 34,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 71
+        },
+        "url": "",
+        "username": "orlandoregalad0",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

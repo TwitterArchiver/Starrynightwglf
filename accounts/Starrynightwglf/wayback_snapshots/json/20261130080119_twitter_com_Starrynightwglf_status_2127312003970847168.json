@@ -1,0 +1,463 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2127311990100291585"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2127302993070440885",
+    "created_at": "2026-11-30T08:01:19.000Z",
+    "display_text_range": [
+      17,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T09:01:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127312003970847168"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1484653429343539202",
+          "start": 0,
+          "username": "GenshinUniverse"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1R241Dc8Zb",
+          "end": 42,
+          "expanded_url": "https://x.com/Starrynightwglf/status/2127312003970847168/video/1",
+          "media_key": "13_2127311990100291585",
+          "start": 19,
+          "url": "https://t.co/1R241Dc8Zb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127312003970847168",
+    "in_reply_to_user_id": "1484653429343539202",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "13_2127311990100291585"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127302993070440885",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GenshinUniverse 😋 https://t.co/1R241Dc8Zb"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2773,
+        "height": 960,
+        "media_key": "13_2127311990100291585",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127311990100291585/img/f1zwiRFrojIa-IZW.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127311990100291585/vid/avc1/320x426/N7zwxMXHhz2sl8hU.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127311990100291585/vid/avc1/480x640/XpszxcAnh470-W2A.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127311990100291585/vid/avc1/720x960/NKdS9BkgBrLp_1hp.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127311990100291585/pl/73axPhw5zD_-vgbk.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 521,
+        "media_key": "3_2127302987806564352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYWyy-XWYAAQYsR.jpg",
+        "width": 429
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127311990100291585"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2127302993070440885",
+        "created_at": "2026-11-30T08:01:19.000Z",
+        "display_text_range": [
+          17,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T09:01:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127312003970847168"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1484653429343539202",
+              "start": 0,
+              "username": "GenshinUniverse"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1R241Dc8Zb",
+              "end": 42,
+              "expanded_url": "https://x.com/Starrynightwglf/status/2127312003970847168/video/1",
+              "media_key": "13_2127311990100291585",
+              "start": 19,
+              "url": "https://t.co/1R241Dc8Zb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127312003970847168",
+        "in_reply_to_user_id": "1484653429343539202",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "13_2127311990100291585"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127302993070440885",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GenshinUniverse 😋 https://t.co/1R241Dc8Zb"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127302987806564352"
+          ]
+        },
+        "author_id": "1484653429343539202",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Drinks",
+              "id": "834828264786898945",
+              "name": "Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Generic Drinks",
+              "id": "834828445238431744",
+              "name": "Generic Drinks"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Coffee",
+              "id": "850442647088971776",
+              "name": "Coffee"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "id": "1575492121015951362",
+              "name": "Luckin Coffee"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2127302993070440885",
+        "created_at": "2026-11-30T07:25:31.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:25:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127302993070440885"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 63,
+              "start": 49,
+              "tag": "GenshinImpact"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2Tj1txfl6C",
+              "end": 87,
+              "expanded_url": "https://x.com/GenshinUniverse/status/2127302993070440885/photo/1",
+              "media_key": "3_2127302987806564352",
+              "start": 64,
+              "url": "https://t.co/2Tj1txfl6C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127302993070440885",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2127302987806564352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 105,
+          "impression_count": 28056,
+          "like_count": 1811,
+          "quote_count": 76,
+          "reply_count": 21,
+          "retweet_count": 171
+        },
+        "reply_settings": "everyone",
+        "text": "SANDRONE ART\n\nGenshin x Luckin Coffee\nVia Seele\n\n#GenshinImpact https://t.co/2Tj1txfl6C"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2127312003970847168",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2149,
+          "following_count": 5333,
+          "like_count": 207500,
+          "listed_count": 5,
+          "media_count": 1898,
+          "tweet_count": 8016
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-21T22:25:54.000Z",
+        "description": "News, leaks, giveaways, videos & more from Genshin Impact. // Star Rail: @StarRailVerse1 // WuWa: @WuWa_Verse1 // Nexus Anima: @NexusAn1maVerse",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 73,
+                "username": "StarRailVerse1"
+              },
+              {
+                "end": 110,
+                "start": 98,
+                "username": "WuWa_Verse1"
+              },
+              {
+                "end": 143,
+                "start": 127,
+                "username": "NexusAn1maVerse"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lootbar.com/shop/MelloStore",
+                "end": 23,
+                "expanded_url": "https://www.lootbar.com/shop/MelloStore",
+                "start": 0,
+                "url": "https://t.co/xeevQx548z"
+              }
+            ]
+          }
+        },
+        "id": "1484653429343539202",
+        "is_identity_verified": false,
+        "location": "Snezhnaya",
+        "most_recent_tweet_id": "2127308523478368538",
+        "name": "Genshin Universe ❄️",
+        "pinned_tweet_id": "2117061554034131363",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1484653429343539202/1792760526",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107538269005115392/0p-d1snI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 464909,
+          "following_count": 6380,
+          "like_count": 57946,
+          "listed_count": 639,
+          "media_count": 11774,
+          "tweet_count": 18198
+        },
+        "url": "https://t.co/xeevQx548z",
+        "username": "GenshinUniverse",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

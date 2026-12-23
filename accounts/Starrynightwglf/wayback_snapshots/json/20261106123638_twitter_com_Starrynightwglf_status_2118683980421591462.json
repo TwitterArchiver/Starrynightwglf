@@ -1,0 +1,451 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2118683980421591462",
+    "created_at": "2026-11-06T12:36:38.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T13:36:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118683980421591462"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1760476466037559297",
+          "start": 3,
+          "username": "chasen_liao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/i/article/2118…",
+          "end": 102,
+          "expanded_url": "https://x.com/i/article/2118497748315942912",
+          "start": 79,
+          "status": 404,
+          "unwound_url": "https://x.com/i/article/2118497748315942912",
+          "url": "https://t.co/qzYYvFHzkj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118683980421591462",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118640065714729150",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chasen_liao: 这一篇只想教会你如何更好使用 Antigravity！\n\n这个已经成为了我日常的杂活主力军了，便宜、速度快干杂活妥妥的！！ https://t.co/qzYYvFHzkj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2118683980421591462",
+        "created_at": "2026-11-06T12:36:38.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:36:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118683980421591462"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1760476466037559297",
+              "start": 3,
+              "username": "chasen_liao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2118…",
+              "end": 102,
+              "expanded_url": "https://x.com/i/article/2118497748315942912",
+              "start": 79,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2118497748315942912",
+              "url": "https://t.co/qzYYvFHzkj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118683980421591462",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118640065714729150",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chasen_liao: 这一篇只想教会你如何更好使用 Antigravity！\n\n这个已经成为了我日常的杂活主力军了，便宜、速度快干杂活妥妥的！！ https://t.co/qzYYvFHzkj"
+      },
+      {
+        "article": {
+          "cover_media": "3_2118646774143275010",
+          "entities": {
+            "code": [
+              {
+                "code": "/boost 调查 [具体问题或报错]\n先阅读相关代码，梳理完整调用路径和可能原因\n不要修改代码\n给出支持结论的文件位置、还没排除的疑点和验证方式",
+                "content": "```\n/boost 调查 [具体问题或报错]\n先阅读相关代码，梳理完整调用路径和可能原因\n不要修改代码\n给出支持结论的文件位置、还没排除的疑点和验证方式\n```",
+                "language": "none"
+              },
+              {
+                "code": "macOS / Linux：curl -fsSL https://antigravity.google/cli/install.sh | bash\nWindows PowerShell：irm https://antigravity.google/cli/install.ps1 | iex",
+                "content": "```\nmacOS / Linux：curl -fsSL https://antigravity.google/cli/install.sh | bash\nWindows PowerShell：irm https://antigravity.google/cli/install.ps1 | iex\n```",
+                "language": "none"
+              }
+            ],
+            "tweets": [
+              {
+                "id": "2100801915886182836"
+              },
+              {
+                "id": "2092963119337476137"
+              },
+              {
+                "id": "2109081301819310578"
+              }
+            ],
+            "urls": [
+              {
+                "text": "https://antigravity.google/download/"
+              },
+              {
+                "text": "https://github.com/yuexps/Antigravity-Hans"
+              },
+              {
+                "text": "https://ipqs.1ms.dog/zh-cn/"
+              },
+              {
+                "text": "https://x.com/bitpanda88/status/2111976287665557558"
+              },
+              {
+                "text": "https://x.com/xmglab/status/2112084948891148798"
+              },
+              {
+                "text": "https://x.com/mjjwiki/status/2115449169737548181"
+              },
+              {
+                "text": "https://x.com/dajuxaibot/status/2112001003189112858"
+              },
+              {
+                "text": "https://x.com/duola_eth/status/2111981733059219629"
+              },
+              {
+                "text": "https://github.com/YishenTu/claudian"
+              },
+              {
+                "text": "https://x.com/chasen_liao/status/2110928117019902267"
+              },
+              {
+                "text": "https://antigravity.google/docs/remote-control/"
+              },
+              {
+                "text": "https://x.com/chasen_liao/status/2095340963954901201?a=RpxJfRwRgkuP8IhTFrE&s=20"
+              },
+              {
+                "text": "https://antigravity.google/docs/permissions/"
+              },
+              {
+                "text": "https://antigravity.google/docs/getting-started/"
+              },
+              {
+                "text": "https://antigravity.google/docs/changelog"
+              },
+              {
+                "text": "https://antigravity.google/docs/boost/"
+              },
+              {
+                "text": "https://antigravity.google/docs/remote-control/"
+              },
+              {
+                "text": "https://antigravity.google/docs/remote-agents/"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/33-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/1f447.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/31-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/32-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/32-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/31-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/32-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/34-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/38-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/34-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/33-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/33-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/36-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/31-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/31-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/37-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/1f601.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/32-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/31-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/1f447.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/35-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/32-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/1f447.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/33-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/1f447.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/1f449.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/31-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/32-20e3.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/1f449.svg"
+              },
+              {
+                "text": "https://abs.twimg.com/emoji/v2/svg/1f449.svg"
+              }
+            ]
+          },
+          "media_entities": [
+            "3_2118593209374814208",
+            "3_2118502209612623872",
+            "3_2118502041269997568",
+            "3_2118501569591152640",
+            "3_2118568815449579520",
+            "3_2118502476269707264",
+            "3_2118546368356585472",
+            "3_2118629250509008896",
+            "3_2118502174925709312",
+            "3_2118502300306046977",
+            "3_2118579598975700992",
+            "3_2118629505883357184",
+            "3_2118502267519213568",
+            "3_2118568577523421184",
+            "3_2118502395206356992",
+            "3_2118538866420232192",
+            "3_2118593155217997825",
+            "3_2118568433948282880",
+            "3_2118502361534476289",
+            "3_2118593268975804416",
+            "3_2118502113420468224",
+            "3_2118541880682033152"
+          ],
+          "plain_text": "     最近 Antigravity 的更新频率真的有点猛。从 10 月底到 11 月初这短短一周多，接连上了侧边栏内置浏览器、PDF 阅读器、长对话轮次跳转、插件市场的 Notion/Figma 官方插件，这两天连语音模式和云端运行的 Remote Agents 也开始灰度了\n很多人装好 Antigravity 之后，还停留在拿它当个普通聊天框问问题，或者刚登上去碰到地区限制、额度莫名其妙烧光就直接卸载了，其实非常亏\n我这段时间高频用下来，给 Antigravity 的定位很明确：它就是我手头最顺手的“干杂活的料”\n它什么活都能干，核心看你怎么排兵布阵。像我平时在本地知识库写文章、找素材，再用 Notion MCP 同步，或者让子 Agent 跑页面检查、查跨文件 bug，这类调用工具极多、特别吃上下文的杂活，我全丢给 Antigravity 搭 Gemini 3.8 Flash 去跑，不仅速度快，算下来成本也低得离谱\n这篇长文不整虚的，直接从最前面的网络登录避坑开始，一路讲到我日常怎么用它干活、怎么选 /boost 和 /teamwork、怎么用手机远程切实例，以及怎么把额度花在刀刃上\n \n一、上手前先避坑：入口选择、香港节点与便宜订阅\n\n如果你刚准备装，或者之前卸了想重装，先把下面这三件事搞对，能少走 90% 的弯路\n\n1️⃣ 选哪个入口？不用全装\nAntigravity 现在有桌面端 App、终端 CLI（命令是 agy）和主流 IDE 扩展，本地是一套 Google 账号凭证互通的\n新手或平时看文档、跑多任务多：直接下桌面端 App（官方下载），最近几次大更新——比如侧边栏内置浏览器、PDF 阅读、Markdown 渲染预览、插件市场面板——全在 App 里体验最完整\n\n习惯纯终端干活：装一行 CLI 就够了：\n\n装完跑 agy 就能进，CLI 初次设置里有个 Rendering Mode，喜欢独立 TUI 界面的选全屏，喜欢顺着终端历史往下滚的选行内\n \n \n\n打开 App 后点 New Project 绑一个你本地真实的文件夹。注意里面有两个模式：Local 是直接在你当前目录里改；New worktree 会拉一个隔离的 Git 工作树，怕把当前分支搞乱的时候用它很安全\n\n打开 App 后，先认一下整个界面\n第一次打开看到一堆英文，先不用慌，常用的其实就这么几块\n \n\n左边是导航栏：New Conversation 是新建对话，Automations 是定时或自动化任务，Customizations 是自定义能力和插件入口。下面的 Projects 是项目列表，点项目就能切过去查看它的对话；左下角 Settings 是设置。右上角 Open IDE 可以打开代码编辑器\n中间是对话区域，底部输入框用来给 Agent 说任务，输入 @ 可以提及内容，输入 / 可以打开命令入口。输入框左下角可以切模型，右下角可以选择命令执行模式，旁边的麦克风是语音入口，箭头用来发送\n点模型名称可以看到当前账号可选的模型和思考档；菜单里的 View Usage 是查看用量。图里 Weekly limit 是每周额度，5h limit 是五小时额度，left 是剩余比例，Resets in 是距离重置的时间\n选项目和工作目录\n \n输入框上方点项目名称，就能切换工作范围。Recent 是最近用过的项目，This Computer 是这台电脑上的项目，New Project 用来新建项目；选 No Project 则是不指定项目开始对话\n新手建议先选一个自己熟悉的文件夹，确认名字对了，再告诉它要读什么、做什么。涉及文件修改时尤其要看清工作目录\n \n项目名旁边如果显示 Git 分支名，比如图里的 master，点开还能看到 Work in a New Worktree：给这次任务使用一个新的 Git 工作树，让它在单独的工作目录里干活，原来的工作目录保持不动。它不是新的远程仓库，完成后也还是要检查改动\n权限和设置，看懂再选\n \n输入框右下角这里是命令执行模式。图里的 Request Review 表示每条命令都需要你审批；Turbo 的说明是命令不受限制地运行。新手可以先用 Request Review，看清 Agent 准备执行什么，再决定是否放宽。界面选项可能随版本或配置变化，以自己看到的说明为准\n \n左下角点 Settings → General 可以看到更细的设置。Permission Preset 是权限预设；Tool Permissions 管文件、终端和 MCP 等工具的权限；Network Access Rules 管允许或拒绝读取的网址。图里的 Plan Review Policy 决定 Agent 的计划文档是否需要你审阅，Always Proceed 是直接继续\n再往下，Queued Messages 决定追加消息是排队发送（Queue）还是立即发送（Send Immediately）；Open Links In 可以选外部浏览器（External Browser）或 App 内置浏览器（Built-in Browser）。图中展示的是我的界面设置，你可以按自己的习惯选\n \n这里还有 Browser Subagent，也就是浏览器子 Agent；界面提示需要安装 Google Chrome，在对话框输入 /browser 就能调用。Browser Javascript Execution Policy 管它能不能运行自定义 JavaScript，Browser Actuation Rules 管允许或拒绝操作哪些网址；下面的 Microphone 是语音模式的输入设备。浏览器和权限相关选项先看清含义，再按自己的需要调整\n英文看着还是累的话，GitHub 上也有第三方汉化项目，比如 Antigravity-Hans，项目说明同时支持 Antigravity App 和 IDE。它不是官方汉化，使用前先看项目说明、支持的版本和还原方式；我这里没有实际测试这个项目\n2️⃣ IP 节点与地区限制怎么破？\n很多人第一步就卡在“当前地区未开放”或者担心封号，说一下我的实测经验：\n节点首选香港纯净节点：虽然官方支持列表里没写香港，但我实测下来，香港的纯净节点是可以同时稳用 Antigravity 和 Gemini 的；其次是美区，其他地区的 IP 体验都不太好\n坚决别碰“万人骑”机场节点：最近大家聊的封号问题，只要你用的不是那种几百人共用的脏 IP，其实没那么严重\n卡地区限制怎么办：如果登录时弹“当前地区未开放”，直接切一下干净 IP，然后强制刷新页面、多重新登录几次就能过去了\n3️⃣ 订阅与买号怎么弄？\n我现在主力用的是 19 块钱一年的订阅套餐，拿来跑日常工作流性价比拉满\n关于怎么买或者怎么充值，推特上已经有小伙伴写得很细了，大家直接看这几篇教程就行，我就不重复造轮子了 👇\n学生优惠领过的账号 8.99 美元再领一年，有步骤有截图：https://x.com/bitpanda88/status/2111976287665557558\n学生认证新套餐 8.99 美元最长拿 4 年 Google AI Pro，还送 YouTube Premium：https://x.com/xmglab/status/2112084948891148798\n走土耳其区合规低价订阅，月付约 30 元可续 4 年：https://x.com/mjjwiki/status/2115449169737548181\n学生优惠延期全流程 9 张截图，带踩坑反例：https://x.com/dajuxaibot/status/2112001003189112858\n8.99 美元再领一年的领取步骤，没领过学生优惠的不适用：https://x.com/duola_eth/status/2111981733059219629\n这里只提醒一句：如果你入的是学生优惠或各类渠道 Pro 号，能不能用上 Gemini 4 Argon 或 Claude Opus 5.5，一切以你账号里实际刷出来的模型列表为准，别轻信卖家口头承诺\n \n\n二、我的主力用法：本地知识库 + Notion MCP，专治耗额度杂活\n为什么我说 Antigravity 是“干杂活的料”？看我每天都在跑的这套写作流就知道了\n我平时会写很多推文和长文，本地有一个 Obsidian 知识库用来存草稿和资料。我日常就是把 Antigravity 挂在这个本地库上，跟 Agent 一起找素材、理框架、改草稿，写完之后再把重要的文章同步到 Notion 数据库里\n用过 Notion MCP 的兄弟应该都知道，这玩意儿其实是个额度黑洞——它同步一篇文章要连续调好几次工具，还会往上下文里塞一大堆 JSON 结构，如果拿按量计费的 API 或者额度金贵的模型去跑，看着都肉疼\n所以这种活我全交给 Antigravity：\n在 Antigravity 里配好 Notion MCP（10 月 29 号更新的 v2.28.2 还在插件市场里直接上了 Notion、Figma、Canva 的官方合作插件，接入更省事了）\n模型直接锁死 Gemini 3.8 Flash\n配合 19 块一年的套餐，让它自己在后台调工具、改属性、同步页面，吐字极快，额度还完全不心疼\nNotion MCP 怎么连接？跟着做就行\n这一步其实不复杂，不用自己手写一堆配置。先点左边的 Customizations，在 Marketplace 搜 Notion，找到 Notion 插件后点右边的 +，按提示开始连接\n \n接下来浏览器会打开登录和授权页面，登录自己的 Notion，按页面提示选择并授权需要访问的内容。完成后页面会给你一段要复制的内容；我这次的界面显示的是授权码，点 Copy to Clipboard 复制，然后回到 Antigravity，把它粘贴到连接流程提示的输入框里完成授权\n \n连接后打开 Notion 插件详情里的 Accounts，看到 Notion 账户显示 CONNECTED，就说明账号已经连上了。旁边的 Sign out 是断开登录的按钮，不是粘贴授权码的位置\n想确认 Agent 能不能用，再让它列出你刚才授权的 Notion 页面，看看返回的结果对不对。连接成功只说明账户接上了，具体能读写哪些页面，还要看你在 Notion 里给了哪些访问权限\n项目里的文件夹和自定义内容也可以在设置里看：\n \n图里的 Folders 是当前项目关联的文件夹，Add Folder 可以继续添加；Customizations 下面能看到 Rules、Skills 和 MCP Tools 的 token 占用与明细。这里的 Rules 是给 Agent 的规则，Skills 是可复用的工作流程，MCP Tools 是通过 MCP 接进来的工具。图中也提示，超过预算时，大规则可能被替换成路径指针，大型自定义内容可能被自动排除，所以东西装多了也可以回来看看\n再加上最近几个版本把 PDF 阅读器、Markdown 代码块预览 和 长对话轮次跳转 都补齐了，现在直接在 App 里读长资料、整理本地笔记，顺手程度比刚出来那会儿高了不止一个档次\n \n\n三、复杂活怎么派：为什么我狂用 /boost，劝退 /teamwork\n当你真的拿它改项目、查难 bug 的时候，光在输入框里干聊是不够的，核心要学会敲 / 调工作流\n很多人分不清 /boost 和 /teamwork，这俩我都深度跑过，直接给结论：日常遇到难活，闭眼用 `/boost` 就够了，别轻易开 `/teamwork` 烧额度\n1️⃣ /boost：真正好用的多 Agent 协同\n之前有人以为 /boost 只是让同一个 Agent 换几个角度说话，其实不是。它的底层是由一个统筹的 Orchestrator 把任务拆开，派给专门负责调查和实现的子 Agent，在隔离的 worktree 里跑完、交叉验证，最后才把结果汇总给你（我之前发过实测对比图）\n遇到偶发 bug、或者跨好几个文件摸不清调用关系的时候，我最喜欢这样给它下指令：\n/boost 调查 [具体问题或报错]\n先阅读相关代码，梳理完整调用路径和可能原因\n不要修改代码\n给出支持结论的文件位置、还没排除的疑点和验证方式\n \n先加一句“不要修改代码”，让多 Agent 把根因查明白，你看过觉得靠谱了再让它动手，基本不会出现几个 Agent 一起瞎改把仓库搞炸的情况\n这里顺带分享一个底层冷知识：Antigravity 的 Subagent 跑完任务之后，默认是进入 `idle`（常驻待命） 状态，而不是直接销毁（killed）。这意味着你接着追问一个相关问题时，它可以带着刚才读代码的上下文继续干活，不用从零重读一遍仓库（详见我之前拆过的 Subagent 生命周期帖）\n2️⃣ /teamwork：为什么我实测后很少开了？\n/teamwork 是一个比 /boost 周期更长的工作流，会拉起更多的 Subagent 组队干活\n但问题在于：它收敛真的太慢了。我之前实测过，拿 Pro 账号 5 个小时的刷新额度去跑，居然跑不完一个任务——因为它在里面会起非常多的验证和对抗检测，来回扯皮消耗巨量 Token\n如果你非要用 /teamwork（比如做超大规模的跨目录迁移），我的建议只有一条：模型必须切到 Gemini 3.8 Flash，而且要在提示词里明确加上 `keep it small`，强制它精简 Subagent 团队和验证流程。但话说回来，既然都要手动阉割它的团队规模了，那还有什么必要开 teamwork 呢？直接用 /boost 反而干净利落\n \n\n四、前端验收与插件：/browser + 现代 Web 规范\n写前端或者改页面的时候，最烦的就是代码看着没报错，打开浏览器一看按钮歪了、手机窄屏全乱了\n这时候直接敲 `/browser`：\n它会调起一个沙箱 Chrome 浏览器子 Agent，自己去打开本地端口、点按钮、切桌面/手机宽度，还能截图回来给你对比\n尤其当你丢了一张参考图让它照着写、第一版做出来差点意思的时候，直接让 /browser 打开本地页面截图，指出哪块间距或配色不对，让它边看边改，配 Gemini 3.8 Flash 又快又准\n而且 v2.28 之后 App 右侧还多了个侧边栏内置浏览器（v2.29 又补了下载和历史记录），平时边改代码边在侧边栏看实时效果，连窗口都不用切\n \n左边点 Customizations 就能进这个页面，Marketplace 是插件市场，Installed 是已经安装的内容，搜索框可以按名字找。图里 Google Workspace 下面有 Docs、Sheets、Slides、Drive 和 Calendar 等入口，点对应的 + 可以开始添加，具体授权和能做的操作以安装时的提示为准\n如果觉得 AI 写出来的网页总是有一股几年前的老旧味，去 App 的 Customizations → Plugin Marketplace 里搜 `Chrome Modern Web Guidance` 装上（我之前的推荐帖）。这个插件会把现代 Web 的新规范塞进上下文，治 AI 写过时 CSS 非常管用\n \n\n五、出门在外怎么控场：Remote Control vs 云端 Remote Agents\n除了坐在电脑前用，Antigravity 现在有两个很容易混、但极其好用的远程功能：\n1️⃣ Remote Control（远程控制我自己的电脑/服务器）\n这是我现在每天都在用的功能。只要我的电脑或服务器开着机、连着网，我人在外面用手机浏览器就能直接进 Remote Control 页面\n \n上面这张就是我手机上打开的实拍图——顶部可以直接下拉切换我已经连上的多个实例，下面就能看到对应的项目和正在跑的会话。在外面突然想到有个杂活要跑，或者想看一眼家里的 Agent 跑完没，掏出手机切一下实例就能接着发指令，体验非常丝滑\n2️⃣ Remote Agents（11 月刚出的云端运行）\n如果你连电脑都不想开，11 月 3 号更新的 v2.29 开始逐步向 Pro / Ultra 用户开放 Remote Agents\n它和 Remote Control 的最大区别就在于：任务是直接跑在 Google 管理的云端环境里的。你从浏览器或 App 建个远程项目，连上 GitHub 仓库或 Google Drive，把活派出去之后，哪怕关掉浏览器、把电脑合上休眠，它在云端照样继续跑\n \n\n六、模型、额度池与权限：怎么配才不踩坑？\n最后把大家最关心的模型选型、省额度习惯和权限设置集中理一下：\n1️⃣ 模型怎么选？（Flash 主力，4 留着攻坚）\n经常有小伙伴在评论区问：日常到底开 Argon 还是 3.8 Flash？\n我的配方很固定：90% 的时间锁死 `Gemini 3.8 Flash`\n现在虽然有 Gemini 4（比如 Argon），但 Gemini 4 的额度给得真的很低，偶尔遇到特别绕的硬骨头代码拿它来攻坚一下是可以的\n但像我们平时写推文、找素材、跑 Notion MCP、用 /browser 验页面，甚至开 /boost 跑多 Agent，Gemini 3.8 Flash 的速度和额度宽松度完胜（如果你用 Pi，也可以用我之前分享过的 `pi-antigravity` 插件 把 3.8 Flash 接进 Pi 里白嫖流式输出）\n2️⃣ 额度池铁律：两池分开看，别拿 Opus 跑多 Agent\n打开模型菜单里的 View Usage 看自己账号的实际额度。我的界面里分别显示了 Gemini Models、Claude and GPT models，以及单独列出的 Gemini 4 Argon 周额度；每组能看到哪些周期、什么时候重置，以账户页面为准\n最容易把号跑空的操作，就是顶着 Claude Opus 去开 /teamwork 或 /boost。多个子 Agent 同时调 Opus，几分钟就能把你的 Claude 池直接抽干。记住一句话：多 Agent 协同和工具调用多的杂活，一律切回 Gemini 3.8 Flash\n3️⃣ 权限档别乱开 Turbo\n输入框里的命令执行模式和 Settings 里的权限预设要分开看。上面的截图里，Request Review 是每条命令都审批，Turbo 则允许命令不受限制地运行。新手先从需要审批的模式开始；想减少确认之前，先读清当前界面与官方权限说明，并检查工具权限和规则。别把 Turbo 当成单纯的“加速档”，也别只靠提示词约束高风险操作\n \n\n七、一张表存下来：日常什么场景敲哪个命令？\n不用去背官方那二十几个斜杠命令，平时干活把这个表存下来对照着用就够了（建议收藏）：\n \n如果这篇长文帮你把闲置的 Antigravity 真正用起来了，欢迎转给身边还在拿它当普通聊天框用的朋友，有问题咱们评论区接着聊 👇\n传送门 👉 官方入门 · 更新日志 · Boost 文档 · Remote Control · Remote Agents",
+          "preview_text": "这篇文章只想教会你所有Antigravity的技巧👇：安装、购买、配置、使用场景、remote agent 完整保姆级教程一网打尽\n最近 Antigravity 的更新频率真的有点猛。从 10 月底到 11",
+          "title": "Antigravity 从 0 ~ 1 完整保姆级教程"
+        },
+        "attachments": {},
+        "author_id": "1760476466037559297",
+        "conversation_id": "2118640065714729150",
+        "created_at": "2026-11-06T09:42:08.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:42:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118640065714729150"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2118…",
+              "end": 85,
+              "expanded_url": "https://x.com/i/article/2118497748315942912",
+              "start": 62,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2118497748315942912",
+              "url": "https://t.co/qzYYvFHzkj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118640065714729150",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 94,
+          "impression_count": 5460,
+          "like_count": 67,
+          "quote_count": 5,
+          "reply_count": 15,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "这一篇只想教会你如何更好使用 Antigravity！\n\n这个已经成为了我日常的杂活主力军了，便宜、速度快干杂活妥妥的！！ https://t.co/qzYYvFHzkj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2118683980421591462",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2159,
+          "following_count": 5221,
+          "like_count": 198403,
+          "listed_count": 5,
+          "media_count": 1856,
+          "tweet_count": 7786
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-22T01:28:17.000Z",
+        "description": "💕 AI原住民｜Pi / DeepSeek Harness / Grok Bot / Claude Code / Antigravity\n😋 喜欢研究 Agent 怎么更省 token、更好用\n💪 大四实习 ing · 尝试 AI 产品经理\n\n\"不断追逐\"\n\n💰合作WX： lcz18318288755",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "chasen-intro.vercel.app",
+                "end": 23,
+                "expanded_url": "https://chasen-intro.vercel.app/",
+                "start": 0,
+                "url": "https://t.co/o1yvvaF2aY"
+              }
+            ]
+          }
+        },
+        "id": "1760476466037559297",
+        "is_identity_verified": true,
+        "location": "Wan Chai District, Hong Kong",
+        "most_recent_tweet_id": "2118682904780050566",
+        "name": "Chasen",
+        "pinned_tweet_id": "2118640065714729150",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1760476466037559297/1772632094",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079135588792651776/CrCkegI7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6310,
+          "following_count": 2250,
+          "like_count": 13741,
+          "listed_count": 36,
+          "media_count": 572,
+          "tweet_count": 11423
+        },
+        "url": "https://t.co/o1yvvaF2aY",
+        "username": "chasen_liao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

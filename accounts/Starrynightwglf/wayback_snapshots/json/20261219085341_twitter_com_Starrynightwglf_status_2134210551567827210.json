@@ -1,0 +1,566 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2133831720248152064"
+      ],
+      "media_source_tweet_id": [
+        "2133832299771007104"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2134210551567827210",
+    "created_at": "2026-12-19T08:53:41.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T09:53:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134210551567827210"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 75,
+          "start": 61,
+          "tag": "GenshinImpact"
+        },
+        {
+          "end": 84,
+          "start": 76,
+          "tag": "Genshin"
+        },
+        {
+          "end": 94,
+          "start": 85,
+          "tag": "Sandrone"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1978708961533853697",
+          "start": 3,
+          "username": "KeyGold_gg"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/yqVmzEMAk2",
+          "end": 118,
+          "expanded_url": "https://x.com/KeyGold_gg/status/2133832299771007104/video/1",
+          "media_key": "13_2133831720248152064",
+          "start": 95,
+          "url": "https://t.co/yqVmzEMAk2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134210551567827210",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2133831720248152064"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 417
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133832299771007104",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KeyGold_gg: Sandrone’s new outfit from the Luckin collab\n#GenshinImpact #Genshin #Sandrone https://t.co/yqVmzEMAk2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 35366,
+        "height": 1920,
+        "media_key": "13_2133831720248152064",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133831720248152064/img/Pc5z3qfdij1tvM6P.jpg",
+        "public_metrics": {
+          "view_count": 97591
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133831720248152064/vid/avc1/720x1280/lIoP05_YNt97fQZJ.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133831720248152064/vid/avc1/1080x1920/_pVtt2Kv9YcUB405.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133831720248152064/pl/-uN3NTs6QtmVYv1A.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133831720248152064/vid/avc1/320x568/Fdwi2TwNj02v10YK.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133831720248152064/vid/avc1/480x852/x9rxv8aHAU1vloia.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133831720248152064"
+          ],
+          "media_source_tweet_id": [
+            "2133832299771007104"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2134210551567827210",
+        "created_at": "2026-12-19T08:53:41.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T09:53:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134210551567827210"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 75,
+              "start": 61,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 84,
+              "start": 76,
+              "tag": "Genshin"
+            },
+            {
+              "end": 94,
+              "start": 85,
+              "tag": "Sandrone"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1978708961533853697",
+              "start": 3,
+              "username": "KeyGold_gg"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yqVmzEMAk2",
+              "end": 118,
+              "expanded_url": "https://x.com/KeyGold_gg/status/2133832299771007104/video/1",
+              "media_key": "13_2133831720248152064",
+              "start": 95,
+              "url": "https://t.co/yqVmzEMAk2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134210551567827210",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2133831720248152064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 417
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133832299771007104",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KeyGold_gg: Sandrone’s new outfit from the Luckin collab\n#GenshinImpact #Genshin #Sandrone https://t.co/yqVmzEMAk2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133831720248152064"
+          ]
+        },
+        "author_id": "1978708961533853697",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2133832299771007104",
+        "created_at": "2026-12-18T07:50:39.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T08:50:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133832299771007104"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 59,
+              "start": 45,
+              "tag": "GenshinImpact"
+            },
+            {
+              "end": 68,
+              "start": 60,
+              "tag": "Genshin"
+            },
+            {
+              "end": 78,
+              "start": 69,
+              "tag": "Sandrone"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yqVmzEMAk2",
+              "end": 102,
+              "expanded_url": "https://x.com/KeyGold_gg/status/2133832299771007104/video/1",
+              "media_key": "13_2133831720248152064",
+              "start": 79,
+              "url": "https://t.co/yqVmzEMAk2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133832299771007104",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2133831720248152064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 638,
+          "impression_count": 206207,
+          "like_count": 3829,
+          "quote_count": 170,
+          "reply_count": 20,
+          "retweet_count": 417
+        },
+        "reply_settings": "everyone",
+        "text": "Sandrone’s new outfit from the Luckin collab\n#GenshinImpact #Genshin #Sandrone https://t.co/yqVmzEMAk2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2134210551567827210",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2142,
+          "following_count": 5366,
+          "like_count": 211424,
+          "listed_count": 4,
+          "media_count": 1924,
+          "tweet_count": 8128
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-16T06:26:10.000Z",
+        "description": "Instant top-ups & exclusive discounts for top games worldwide.\nTikTok:https://t.co/fDCLSGJkYc\nFacebook: https://t.co/aYsw4vu9dn",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@keygold.gg",
+                "end": 93,
+                "expanded_url": "https://www.tiktok.com/@keygold.gg",
+                "start": 70,
+                "url": "https://t.co/fDCLSGJkYc"
+              },
+              {
+                "display_url": "facebook.com/keygold.gg",
+                "end": 127,
+                "expanded_url": "http://www.facebook.com/keygold.gg",
+                "start": 104,
+                "url": "https://t.co/aYsw4vu9dn"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "keygold.gg",
+                "end": 23,
+                "expanded_url": "https://keygold.gg/",
+                "start": 0,
+                "url": "https://t.co/UvYuECqtvX"
+              }
+            ]
+          }
+        },
+        "id": "1978708961533853697",
+        "is_identity_verified": false,
+        "location": "support@keygold.gg",
+        "most_recent_tweet_id": "2133850552018842005",
+        "name": "KeyGold.gg",
+        "pinned_tweet_id": "2133105821190144321",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087415349960740864/HjnZaFCY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3320,
+          "following_count": 0,
+          "like_count": 4181,
+          "listed_count": 6,
+          "media_count": 1765,
+          "tweet_count": 3782
+        },
+        "url": "https://t.co/UvYuECqtvX",
+        "username": "KeyGold_gg",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

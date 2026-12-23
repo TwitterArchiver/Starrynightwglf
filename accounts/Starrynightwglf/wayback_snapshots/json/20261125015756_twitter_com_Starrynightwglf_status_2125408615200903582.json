@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125083906252943361"
+      ],
+      "media_source_tweet_id": [
+        "2125083925940928778"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2125408615200903582",
+    "created_at": "2026-11-25T01:57:56.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T02:57:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125408615200903582"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1923835044520656906",
+          "start": 3,
+          "username": "yyp6950"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fcrEgmpC7c",
+          "end": 36,
+          "expanded_url": "https://x.com/yyp6950/status/2125083925940928778/video/1",
+          "media_key": "13_2125083906252943361",
+          "start": 13,
+          "url": "https://t.co/fcrEgmpC7c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125408615200903582",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2125083906252943361"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 104
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125083925940928778",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yyp6950: https://t.co/fcrEgmpC7c"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9102,
+        "height": 576,
+        "media_key": "13_2125083906252943361",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125083906252943361/img/g5d5F7KvRu-aCu_o.jpg",
+        "public_metrics": {
+          "view_count": 1979
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125083906252943361/vid/avc1/354x270/hwLVER9CC8Gi9OA5.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125083906252943361/vid/avc1/472x360/C69ewEvnz2OP2pQT.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125083906252943361/vid/avc1/756x576/VB5dMI3PC6lT31Vj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125083906252943361/pl/e_RVx01hWKsMk6Z0.m3u8"
+          }
+        ],
+        "width": 756
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125083906252943361"
+          ],
+          "media_source_tweet_id": [
+            "2125083925940928778"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125408615200903582",
+        "created_at": "2026-11-25T01:57:56.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:57:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125408615200903582"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1923835044520656906",
+              "start": 3,
+              "username": "yyp6950"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fcrEgmpC7c",
+              "end": 36,
+              "expanded_url": "https://x.com/yyp6950/status/2125083925940928778/video/1",
+              "media_key": "13_2125083906252943361",
+              "start": 13,
+              "url": "https://t.co/fcrEgmpC7c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125408615200903582",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2125083906252943361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 104
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125083925940928778",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yyp6950: https://t.co/fcrEgmpC7c"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125083906252943361"
+          ]
+        },
+        "author_id": "1923835044520656906",
+        "conversation_id": "2125083925940928778",
+        "created_at": "2026-11-24T04:27:44.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:27:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125083925940928778"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fcrEgmpC7c",
+              "end": 23,
+              "expanded_url": "https://x.com/yyp6950/status/2125083925940928778/video/1",
+              "media_key": "13_2125083906252943361",
+              "start": 0,
+              "url": "https://t.co/fcrEgmpC7c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125083925940928778",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2125083906252943361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 98,
+          "impression_count": 4983,
+          "like_count": 518,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 104
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/fcrEgmpC7c"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2125408615200903582",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2154,
+          "following_count": 5318,
+          "like_count": 205643,
+          "listed_count": 5,
+          "media_count": 1889,
+          "tweet_count": 7977
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-17T20:16:43.000Z",
+        "description": "nothing",
+        "id": "1923835044520656906",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125400117142519829",
+        "name": "akage",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1923835044520656906/1794007363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118711694767910914/kerXE_ij_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2517,
+          "following_count": 2082,
+          "like_count": 2453,
+          "listed_count": 1,
+          "media_count": 544,
+          "tweet_count": 2889
+        },
+        "url": "",
+        "username": "yyp6950",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

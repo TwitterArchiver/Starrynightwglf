@@ -1,0 +1,480 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105673027510034432",
+        "3_2105673027484897282",
+        "3_2105673027509964800",
+        "3_2105673027426095104"
+      ],
+      "media_source_tweet_id": [
+        "2105794892169691178",
+        "2105794892169691178",
+        "2105794892169691178",
+        "2105794892169691178"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2106084473385406840",
+    "created_at": "2026-10-02T18:10:42.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-02T19:10:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106084473385406840"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1973437335951073280",
+          "start": 3,
+          "username": "Sin_vlove3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XQx0Ao3h1I",
+          "end": 53,
+          "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+          "media_key": "3_2105673027510034432",
+          "start": 30,
+          "url": "https://t.co/XQx0Ao3h1I"
+        },
+        {
+          "display_url": "pic.x.com/XQx0Ao3h1I",
+          "end": 53,
+          "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+          "media_key": "3_2105673027484897282",
+          "start": 30,
+          "url": "https://t.co/XQx0Ao3h1I"
+        },
+        {
+          "display_url": "pic.x.com/XQx0Ao3h1I",
+          "end": 53,
+          "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+          "media_key": "3_2105673027509964800",
+          "start": 30,
+          "url": "https://t.co/XQx0Ao3h1I"
+        },
+        {
+          "display_url": "pic.x.com/XQx0Ao3h1I",
+          "end": 53,
+          "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+          "media_key": "3_2105673027426095104",
+          "start": 30,
+          "url": "https://t.co/XQx0Ao3h1I"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106084473385406840",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105673027510034432"
+      },
+      {
+        "media_key": "3_2105673027484897282"
+      },
+      {
+        "media_key": "3_2105673027509964800"
+      },
+      {
+        "media_key": "3_2105673027426095104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 184
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105794892169691178",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sin_vlove3: サンドローネとコロンビーナ https://t.co/XQx0Ao3h1I"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 832,
+        "media_key": "3_2105673027510034432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTjadlHbYAAddAC.png",
+        "width": 304
+      },
+      {
+        "height": 832,
+        "media_key": "3_2105673027484897282",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTjadlBb0AIr6Iu.png",
+        "width": 304
+      },
+      {
+        "height": 832,
+        "media_key": "3_2105673027509964800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTjadlHaUAAVlnq.png",
+        "width": 304
+      },
+      {
+        "height": 832,
+        "media_key": "3_2105673027426095104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTjadkzakAANTun.png",
+        "width": 304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105673027510034432",
+            "3_2105673027484897282",
+            "3_2105673027509964800",
+            "3_2105673027426095104"
+          ],
+          "media_source_tweet_id": [
+            "2105794892169691178",
+            "2105794892169691178",
+            "2105794892169691178",
+            "2105794892169691178"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106084473385406840",
+        "created_at": "2026-10-02T18:10:42.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T19:10:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106084473385406840"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1973437335951073280",
+              "start": 3,
+              "username": "Sin_vlove3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XQx0Ao3h1I",
+              "end": 53,
+              "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+              "media_key": "3_2105673027510034432",
+              "start": 30,
+              "url": "https://t.co/XQx0Ao3h1I"
+            },
+            {
+              "display_url": "pic.x.com/XQx0Ao3h1I",
+              "end": 53,
+              "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+              "media_key": "3_2105673027484897282",
+              "start": 30,
+              "url": "https://t.co/XQx0Ao3h1I"
+            },
+            {
+              "display_url": "pic.x.com/XQx0Ao3h1I",
+              "end": 53,
+              "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+              "media_key": "3_2105673027509964800",
+              "start": 30,
+              "url": "https://t.co/XQx0Ao3h1I"
+            },
+            {
+              "display_url": "pic.x.com/XQx0Ao3h1I",
+              "end": 53,
+              "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+              "media_key": "3_2105673027426095104",
+              "start": 30,
+              "url": "https://t.co/XQx0Ao3h1I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106084473385406840",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105673027510034432"
+          },
+          {
+            "media_key": "3_2105673027484897282"
+          },
+          {
+            "media_key": "3_2105673027509964800"
+          },
+          {
+            "media_key": "3_2105673027426095104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 184
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105794892169691178",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sin_vlove3: サンドローネとコロンビーナ https://t.co/XQx0Ao3h1I"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105673027510034432",
+            "3_2105673027484897282",
+            "3_2105673027509964800",
+            "3_2105673027426095104"
+          ]
+        },
+        "author_id": "1973437335951073280",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2105794892169691178",
+        "created_at": "2026-10-01T23:00:00.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T00:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105794892169691178"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XQx0Ao3h1I",
+              "end": 37,
+              "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+              "media_key": "3_2105673027510034432",
+              "start": 14,
+              "url": "https://t.co/XQx0Ao3h1I"
+            },
+            {
+              "display_url": "pic.x.com/XQx0Ao3h1I",
+              "end": 37,
+              "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+              "media_key": "3_2105673027484897282",
+              "start": 14,
+              "url": "https://t.co/XQx0Ao3h1I"
+            },
+            {
+              "display_url": "pic.x.com/XQx0Ao3h1I",
+              "end": 37,
+              "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+              "media_key": "3_2105673027509964800",
+              "start": 14,
+              "url": "https://t.co/XQx0Ao3h1I"
+            },
+            {
+              "display_url": "pic.x.com/XQx0Ao3h1I",
+              "end": 37,
+              "expanded_url": "https://x.com/Sin_vlove3/status/2105794892169691178/photo/1",
+              "media_key": "3_2105673027426095104",
+              "start": 14,
+              "url": "https://t.co/XQx0Ao3h1I"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105794892169691178",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105673027510034432"
+          },
+          {
+            "media_key": "3_2105673027484897282"
+          },
+          {
+            "media_key": "3_2105673027509964800"
+          },
+          {
+            "media_key": "3_2105673027426095104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 171,
+          "impression_count": 17989,
+          "like_count": 1641,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 184
+        },
+        "reply_settings": "everyone",
+        "text": "サンドローネとコロンビーナ https://t.co/XQx0Ao3h1I"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2106084473385406840",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2144,
+          "following_count": 4993,
+          "like_count": 185328,
+          "listed_count": 4,
+          "media_count": 1809,
+          "tweet_count": 7584
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-01T17:20:19.000Z",
+        "description": "AIイラスト作ってます\n@Sin_vlove4",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 12,
+                "username": "Sin_vlove4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/shinvlove0710",
+                "end": 23,
+                "expanded_url": "http://lit.link/shinvlove0710",
+                "start": 0,
+                "url": "https://t.co/9mygBlWKYJ"
+              }
+            ]
+          }
+        },
+        "id": "1973437335951073280",
+        "is_identity_verified": false,
+        "location": "🔞支援先→",
+        "most_recent_tweet_id": "2106030157656191484",
+        "name": "シン",
+        "pinned_tweet_id": "1973442769608909290",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973440643478552576/uy2T1FXC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7418,
+          "following_count": 22,
+          "like_count": 341,
+          "listed_count": 34,
+          "media_count": 498,
+          "tweet_count": 753
+        },
+        "url": "https://t.co/9mygBlWKYJ",
+        "username": "Sin_vlove3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

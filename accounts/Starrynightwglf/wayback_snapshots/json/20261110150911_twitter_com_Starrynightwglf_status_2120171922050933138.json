@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2120150988019716360",
+    "created_at": "2026-11-10T15:09:11.000Z",
+    "display_text_range": [
+      13,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T16:09:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120171922050933138"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "885478881741873152",
+          "start": 0,
+          "username": "Arcadia_Bao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120171922050933138",
+    "in_reply_to_user_id": "885478881741873152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120150988019716360",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Arcadia_Bao 我的日区号差不多稳定卡在80-130左右，但偶尔会突然很快不知道什么玄学"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 542,
+        "media_key": "3_2120149970791841792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxJKleaQAAJPw3.jpg",
+        "width": 1104
+      },
+      {
+        "height": 594,
+        "media_key": "3_2120150028480311296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxJN8YacAA-Phb.jpg",
+        "width": 1228
+      },
+      {
+        "height": 608,
+        "media_key": "3_2120150122063618049",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxJTZAaYAEzuXA.jpg",
+        "width": 1398
+      },
+      {
+        "height": 618,
+        "media_key": "3_2120150180821680128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxJWz5bQAA7hit.jpg",
+        "width": 1498
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2120150988019716360",
+        "created_at": "2026-11-10T15:09:11.000Z",
+        "display_text_range": [
+          13,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T16:09:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120171922050933138"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "885478881741873152",
+              "start": 0,
+              "username": "Arcadia_Bao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120171922050933138",
+        "in_reply_to_user_id": "885478881741873152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120150988019716360",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Arcadia_Bao 我的日区号差不多稳定卡在80-130左右，但偶尔会突然很快不知道什么玄学"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120149970791841792",
+            "3_2120150028480311296",
+            "3_2120150122063618049",
+            "3_2120150180821680128"
+          ]
+        },
+        "author_id": "885478881741873152",
+        "conversation_id": "2120150988019716360",
+        "created_at": "2026-11-10T13:46:00.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T14:46:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120150988019716360"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/weWKYPO4vt",
+              "end": 151,
+              "expanded_url": "https://x.com/Arcadia_Bao/status/2120150988019716360/photo/1",
+              "media_key": "3_2120149970791841792",
+              "start": 128,
+              "url": "https://t.co/weWKYPO4vt"
+            },
+            {
+              "display_url": "pic.x.com/weWKYPO4vt",
+              "end": 151,
+              "expanded_url": "https://x.com/Arcadia_Bao/status/2120150988019716360/photo/1",
+              "media_key": "3_2120150028480311296",
+              "start": 128,
+              "url": "https://t.co/weWKYPO4vt"
+            },
+            {
+              "display_url": "pic.x.com/weWKYPO4vt",
+              "end": 151,
+              "expanded_url": "https://x.com/Arcadia_Bao/status/2120150988019716360/photo/1",
+              "media_key": "3_2120150122063618049",
+              "start": 128,
+              "url": "https://t.co/weWKYPO4vt"
+            },
+            {
+              "display_url": "pic.x.com/weWKYPO4vt",
+              "end": 151,
+              "expanded_url": "https://x.com/Arcadia_Bao/status/2120150988019716360/photo/1",
+              "media_key": "3_2120150180821680128",
+              "start": 128,
+              "url": "https://t.co/weWKYPO4vt"
+            },
+            {
+              "display_url": "x.com/Arcadia_Bao/st…",
+              "end": 175,
+              "expanded_url": "https://twitter.com/Arcadia_Bao/status/2120125245495677164",
+              "start": 152,
+              "url": "https://t.co/WfkMBnc0Yy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120150988019716360",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120149970791841792"
+          },
+          {
+            "media_key": "3_2120150028480311296"
+          },
+          {
+            "media_key": "3_2120150122063618049"
+          },
+          {
+            "media_key": "3_2120150180821680128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "更新一下我这边的情况吧\n\n昨天我说，感觉这两天包括argon的速度有提升 流式100-300 端到端15-100多都有\n虽然十几20toks的依然时不时见， 但是大数字也确实经常见了，体感也确实快了点\n\n但是我看还是好多人说慢啊。为啥呢？\n\n也不是凡尔赛 ，coding模式把thinking展开我确实没见过首轮卡半天没反应的状况，这个我也确实半个月以来就没见过。\n\n我不懂我具体咋设置的，不过要是实在忍不了，建议可以试试从优化节点入手看看？我是比较稳定的自建dmit"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 495,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120125245495677164",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "更新一下我这边的情况吧\n\n昨天我说，感觉这两天包括argon的速度有提升 流式100-300 端到端15-100多都有\n虽然十几20toks的依然时不时见， 但是大数字也确实经常见了，体感也确实快了点\n\n但是我看还是好多人说慢啊。为啥呢？\n\n也不是凡尔赛 https://t.co/weWKYPO4vt https://t.co/WfkMBnc0Yy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2120171922050933138",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2157,
+          "following_count": 5243,
+          "like_count": 200141,
+          "listed_count": 5,
+          "media_count": 1866,
+          "tweet_count": 7822
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-13T12:39:51.000Z",
+        "description": "前记者，研究故事写作。\nX平台不说人话LLM首席抱怨官（",
+        "id": "885478881741873152",
+        "is_identity_verified": false,
+        "location": "Itabashi-ku, Tokyo",
+        "most_recent_tweet_id": "2120171471431782634",
+        "name": "忒修斯的船板",
+        "pinned_tweet_id": "2080301430582173957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/885478881741873152/1750387393",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1935751791997751297/CrjJCiJ-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2723,
+          "following_count": 808,
+          "like_count": 2688,
+          "listed_count": 30,
+          "media_count": 397,
+          "tweet_count": 6357
+        },
+        "url": "",
+        "username": "Arcadia_Bao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

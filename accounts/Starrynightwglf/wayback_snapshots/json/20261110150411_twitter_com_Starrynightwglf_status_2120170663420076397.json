@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2120156141007331694",
+    "created_at": "2026-11-10T15:04:11.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T16:04:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120170663420076397"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "885478881741873152",
+          "start": 0,
+          "username": "Arcadia_Bao"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120170663420076397",
+    "in_reply_to_user_id": "885478881741873152",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120156141007331694",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Arcadia_Bao 好看的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2058,
+        "media_key": "3_2120155794067034112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxOdi3aEAAnsYs.jpg",
+        "width": 2490
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2120156141007331694",
+        "created_at": "2026-11-10T15:04:11.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T16:04:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120170663420076397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "885478881741873152",
+              "start": 0,
+              "username": "Arcadia_Bao"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120170663420076397",
+        "in_reply_to_user_id": "885478881741873152",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120156141007331694",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Arcadia_Bao 好看的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120155794067034112"
+          ]
+        },
+        "author_id": "885478881741873152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10027232467",
+              "name": "Microsoft"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10027604610",
+              "name": "Microsoft Windows"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10027604610",
+              "name": "Microsoft Windows"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2120156141007331694",
+        "created_at": "2026-11-10T14:06:29.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T15:06:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120156141007331694"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ji4VcViZeN",
+              "end": 164,
+              "expanded_url": "https://x.com/Arcadia_Bao/status/2120156141007331694/photo/1",
+              "media_key": "3_2120155794067034112",
+              "start": 141,
+              "url": "https://t.co/Ji4VcViZeN"
+            },
+            {
+              "display_url": "x.com/Arcadia_Bao/st…",
+              "end": 188,
+              "expanded_url": "https://twitter.com/Arcadia_Bao/status/2120109530499645707",
+              "start": 165,
+              "url": "https://t.co/QPvZibh6Vh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120156141007331694",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120155794067034112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 459,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120109530499645707",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "推了一个新版本5.1.1，修复了之前windows字体不符合预期，显得中西文混排比较杂乱，字体没有正确指定的问题\n\nWindows的反重力用户可以让Agent去看一下github，帮你重装一下看看！\n\nWindows真是难伺候啊，幸好我现在windows上也开始用反重力了 盯一下 https://t.co/Ji4VcViZeN https://t.co/QPvZibh6Vh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2120170663420076397",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2157,
+          "following_count": 5243,
+          "like_count": 200136,
+          "listed_count": 5,
+          "media_count": 1866,
+          "tweet_count": 7821
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-13T12:39:51.000Z",
+        "description": "前记者，研究故事写作。\nX平台不说人话LLM首席抱怨官（",
+        "id": "885478881741873152",
+        "is_identity_verified": false,
+        "location": "Itabashi-ku, Tokyo",
+        "most_recent_tweet_id": "2120170587041763608",
+        "name": "忒修斯的船板",
+        "pinned_tweet_id": "2080301430582173957",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/885478881741873152/1750387393",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1935751791997751297/CrjJCiJ-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2723,
+          "following_count": 808,
+          "like_count": 2687,
+          "listed_count": 30,
+          "media_count": 397,
+          "tweet_count": 6354
+        },
+        "url": "",
+        "username": "Arcadia_Bao",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

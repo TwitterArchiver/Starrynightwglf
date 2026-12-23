@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106258391374974976",
+        "3_2106258391379099648"
+      ],
+      "media_source_tweet_id": [
+        "2106258525861101815",
+        "2106258525861101815"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2106750039519592956",
+    "created_at": "2026-10-04T14:15:25.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T15:15:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106750039519592956"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2106028205236682752",
+          "start": 3,
+          "username": "jzmyumikoudaiba"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/kS3g7nUzQX",
+          "end": 61,
+          "expanded_url": "https://x.com/jzmyumikoudaiba/status/2106258525861101815/photo/1",
+          "media_key": "3_2106258391374974976",
+          "start": 38,
+          "url": "https://t.co/kS3g7nUzQX"
+        },
+        {
+          "display_url": "pic.x.com/kS3g7nUzQX",
+          "end": 61,
+          "expanded_url": "https://x.com/jzmyumikoudaiba/status/2106258525861101815/photo/1",
+          "media_key": "3_2106258391379099648",
+          "start": 38,
+          "url": "https://t.co/kS3g7nUzQX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106750039519592956",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106258391374974976"
+      },
+      {
+        "media_key": "3_2106258391379099648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106258525861101815",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jzmyumikoudaiba: 政策落实很快，已经在中南海玩上了 https://t.co/kS3g7nUzQX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106258391374974976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTru2PcXUAAVJ2q.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2106258391379099648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTru2PdWQAA8oPZ.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106258391374974976",
+            "3_2106258391379099648"
+          ],
+          "media_source_tweet_id": [
+            "2106258525861101815",
+            "2106258525861101815"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106750039519592956",
+        "created_at": "2026-10-04T14:15:25.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T15:15:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106750039519592956"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2106028205236682752",
+              "start": 3,
+              "username": "jzmyumikoudaiba"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/kS3g7nUzQX",
+              "end": 61,
+              "expanded_url": "https://x.com/jzmyumikoudaiba/status/2106258525861101815/photo/1",
+              "media_key": "3_2106258391374974976",
+              "start": 38,
+              "url": "https://t.co/kS3g7nUzQX"
+            },
+            {
+              "display_url": "pic.x.com/kS3g7nUzQX",
+              "end": 61,
+              "expanded_url": "https://x.com/jzmyumikoudaiba/status/2106258525861101815/photo/1",
+              "media_key": "3_2106258391379099648",
+              "start": 38,
+              "url": "https://t.co/kS3g7nUzQX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106750039519592956",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106258391374974976"
+          },
+          {
+            "media_key": "3_2106258391379099648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106258525861101815",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jzmyumikoudaiba: 政策落实很快，已经在中南海玩上了 https://t.co/kS3g7nUzQX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106258391374974976",
+            "3_2106258391379099648"
+          ]
+        },
+        "author_id": "2106028205236682752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2106258525861101815",
+        "created_at": "2026-10-03T05:42:19.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T06:42:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106258525861101815"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kS3g7nUzQX",
+              "end": 40,
+              "expanded_url": "https://x.com/jzmyumikoudaiba/status/2106258525861101815/photo/1",
+              "media_key": "3_2106258391374974976",
+              "start": 17,
+              "url": "https://t.co/kS3g7nUzQX"
+            },
+            {
+              "display_url": "pic.x.com/kS3g7nUzQX",
+              "end": 40,
+              "expanded_url": "https://x.com/jzmyumikoudaiba/status/2106258525861101815/photo/1",
+              "media_key": "3_2106258391379099648",
+              "start": 17,
+              "url": "https://t.co/kS3g7nUzQX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106258525861101815",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106258391374974976"
+          },
+          {
+            "media_key": "3_2106258391379099648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 16171,
+          "like_count": 439,
+          "quote_count": 0,
+          "reply_count": 32,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "政策落实很快，已经在中南海玩上了 https://t.co/kS3g7nUzQX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2106750039519592956",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2152,
+          "following_count": 5020,
+          "like_count": 185797,
+          "listed_count": 4,
+          "media_count": 1814,
+          "tweet_count": 7593
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T14:29:10.000Z",
+        "description": "江澤民（1926年8月17日—2022年11月30日），江蘇揚州人，中國共產黨、中華人民共和國前最高領導人，原正國級領導人，1989年成為中國共產黨中央委員會總書記和第三代中央領導集體核心。曾經在1989年至2005年間出任中共中央軍委主席、國家軍委主席；1993年至2003年間出任中華人民共和國主席等職務。",
+        "id": "2106028205236682752",
+        "is_identity_verified": false,
+        "location": "蛤蟆窝",
+        "most_recent_tweet_id": "2106731328570040495",
+        "name": "江泽民",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106033959876378625/guNVDQNq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 169,
+          "following_count": 20,
+          "like_count": 284,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 149
+        },
+        "url": "",
+        "username": "jzmyumikoudaiba",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

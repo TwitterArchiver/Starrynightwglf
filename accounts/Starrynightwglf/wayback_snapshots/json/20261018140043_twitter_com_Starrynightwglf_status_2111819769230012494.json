@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2111815343459197086",
+    "created_at": "2026-10-18T14:00:43.000Z",
+    "display_text_range": [
+      12,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T15:00:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111819769230012494"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1626832135",
+          "start": 0,
+          "username": "Karuboniru"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111819769230012494",
+    "in_reply_to_user_id": "1626832135",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111815343459197086",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Karuboniru opencode忙着给漏洞擦屁股呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2111815343459197086",
+        "created_at": "2026-10-18T14:00:43.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T15:00:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111819769230012494"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1626832135",
+              "start": 0,
+              "username": "Karuboniru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111819769230012494",
+        "in_reply_to_user_id": "1626832135",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111815343459197086",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Karuboniru opencode忙着给漏洞擦屁股呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1626832135",
+        "conversation_id": "2111815343459197086",
+        "created_at": "2026-10-18T13:43:08.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T14:43:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111815343459197086"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111815343459197086",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 57,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "说起来为什么 deepseek flash 这个 1017 更新之后 opencode 和 command code 没有发消息说升级了权重？\n\n按理说这次模型结构没变，下载+部署的事情，又不用写新算子什么的，很快才对啊\n\n难道周末两天，运维在家打豆豆吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2111819769230012494",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2155,
+          "following_count": 5110,
+          "like_count": 190231,
+          "listed_count": 5,
+          "media_count": 1830,
+          "tweet_count": 7658
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-07-28T02:18:46.000Z",
+        "description": "不是学生了|G+难民|纯正00后|诚信牡丹处男肥宅|Ph.D. in Physics|zh, en: rw-; jp:r--|Packager @Fedora|\n虽然学的菜，但我真的是学物理的| @Karuboniru@mastodon.ktachibana.party",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 72,
+                "username": "Fedora"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "niconi.org",
+                "end": 23,
+                "expanded_url": "https://niconi.org",
+                "start": 0,
+                "url": "https://t.co/GR9Q8eHs2i"
+              }
+            ]
+          }
+        },
+        "id": "1626832135",
+        "is_identity_verified": false,
+        "location": "N/A",
+        "most_recent_tweet_id": "2111816107590131961",
+        "name": "Karuboniru et al.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1626832135/1733400715",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1117839232872005639/FucXmluM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1617,
+          "following_count": 1035,
+          "like_count": 18293,
+          "listed_count": 16,
+          "media_count": 955,
+          "tweet_count": 7888
+        },
+        "url": "https://t.co/GR9Q8eHs2i",
+        "username": "Karuboniru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

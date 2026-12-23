@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Food",
+          "id": "825047692124442624",
+          "name": "Food"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1357686092971995137",
+          "name": "Asian cuisine"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1527634507024637953",
+          "name": "South Indian cuisine"
+        }
+      },
+      {
+        "domain": {
+          "description": "Topics about food, like Donuts or Brunch",
+          "id": "152",
+          "name": "Food"
+        },
+        "entity": {
+          "id": "1527634507024637953",
+          "name": "South Indian cuisine"
+        }
+      }
+    ],
+    "conversation_id": "2119157137142407250",
+    "created_at": "2026-11-07T19:56:48.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T20:56:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119157137142407250"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1412766713670635524",
+          "start": 3,
+          "username": "BoeingFontaine"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119157137142407250",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119019914740822040",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BoeingFontaine: 九评法涅斯\n\n评一：天理法涅斯是什么？…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1357686092971995137",
+              "name": "Asian cuisine"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1527634507024637953",
+              "name": "South Indian cuisine"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "id": "1527634507024637953",
+              "name": "South Indian cuisine"
+            }
+          }
+        ],
+        "conversation_id": "2119157137142407250",
+        "created_at": "2026-11-07T19:56:48.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T20:56:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119157137142407250"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1412766713670635524",
+              "start": 3,
+              "username": "BoeingFontaine"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119157137142407250",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119019914740822040",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BoeingFontaine: 九评法涅斯\n\n评一：天理法涅斯是什么？…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1412766713670635524",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1357686092971995137",
+              "name": "Asian cuisine"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1527634507024637953",
+              "name": "South Indian cuisine"
+            }
+          },
+          {
+            "domain": {
+              "description": "Topics about food, like Donuts or Brunch",
+              "id": "152",
+              "name": "Food"
+            },
+            "entity": {
+              "id": "1527634507024637953",
+              "name": "South Indian cuisine"
+            }
+          }
+        ],
+        "conversation_id": "2119019914740822040",
+        "created_at": "2026-11-07T10:51:31.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T11:51:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119019914740822040"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dalmselette/st…",
+              "end": 43,
+              "expanded_url": "https://twitter.com/dalmselette/status/2118953875394949502",
+              "start": 20,
+              "url": "https://t.co/VWY7bcsfoa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119019914740822040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "九评法涅斯\n\n评一：天理法涅斯是什么？\n\n法涅斯，号称原初之人、第一降临者、永恒王座之主，实乃外来之僭位者。其自星海降临，非提瓦特原有秩序之主，却以“创世”之名窃据天地。它以自身蛋壳隔绝宇宙与微尘世界，伪作苍穹，使众生囚于假天之中，不得窥见星海真貌。它创造四影，以权柄为枷锁，将人类置于“勿受诱惑”之约下，赐以引导与供养，实则剥夺自由与求知之权。它非创造者，乃篡夺者；非天理，乃以理之名行专断之实。其本质，是以绝对秩序之名，行对原有世界与众生的全面控制。\n\n评二：法涅斯是怎样起家的？\n\n鸽子衔枝之年，法涅斯携四影降临，与旧世界七位龙王鏖战四十载。龙族本为元素与原始秩序之主，法涅斯以强力击溃之，夺其大权，改光界为“人界”，重塑山河，造鸟兽鱼木，终创人类。此非和平演进，乃暴力征服。战胜之后，它以蛋壳为牢笼隔绝外界，又以世界树记录并锚定命运，使信息与因果皆受其掌。其起家之路，始于入侵与战争，成于篡改与垄断，所谓“为吾等所最爱之造物而创天地”，实为将世界改造成符合自身规划之牢笼。\n\n评三：评天理之暴政\n\n天理之治，非仁政，乃以神权为纲的绝对暴政。它立七神之座，以神之心为统治凭证，令诸神互相征伐，以“魔神战争”筛选代理人，再以神之眼为赏罚工具，将元素之力牢牢控制于己手。凡欲直接取用地脉、探索禁忌知识、或发展不仰赖神恩之科技者，皆被视为僭越。渊下宫因《日月前事》揭露真相而被禁绝，大蛇因接触禁书而被迫牺牲。它以“保护”为名，行监控与镇压之实；以“秩序”为名，行任意裁断之权。暴政不在表面刀兵，而在对命运、知识与自由的系统性剥夺。\n\n评四：评法涅斯是反宇宙的力量\n\n法涅斯自星海而来，却以蛋壳伪天隔绝宇宙，使提瓦特成为封闭微尘。它敌视深渊与禁忌知识，视原有龙族秩序为威胁，以暴力清除之。它修改世界树，使记录可被篡改、命运可被锚定，违背世界本有之流动与多元。尼伯龙根携深渊归来引发葬火之战，法涅斯虽胜却重创，此后愈发偏执，以天钉镇压“异常”，以诅咒维持“纯净”。它号称维护秩序，实则对抗宇宙本有的多样性与变化，将一切不符合其规划之物皆判为“诱惑”或“污秽”。此非顺应天道，乃以自身意志强加于宇宙之上的反秩序力量。\n\n评五：评对坎瑞亚之迫害\n\n五百年前，坎瑞亚作为无神之国，发展炼金与机械文明，探索深渊与天外之力，触犯天理红线。天理联合诸神亲征，覆灭其国。纯血坎瑞亚人被施以不死诅咒，肉体灵魂持续磨损而不得解脱；混血者则化为丘丘人，失去理智。此非单纯应对灾厄，乃对独立人类文明的彻底清算。城市崩塌、国民异变、技术残骸散落各地，天理以“阻止深渊蔓延”为名，行灭国与永久惩罚之实。其迫害之狠，在于不仅摧毁当下，更以诅咒剥夺未来与尊严。\n\n评六：评破坏原有秩序与文化\n\n法涅斯降临前，提瓦特有龙族统治之元素秩序与古老文明。它以战争清除七大王，将光界力转化为七元素并垄断之，使原有生态与权柄尽数改写。雪山古国、层岩古国等因触碰地脉或天钉而遭毁灭，渊下宫被沉入深海并禁绝历史。天使因爱人类而反叛，最终被剥夺形态化为仙灵；《日月前事》等揭示真相之书被列为禁书。它破坏的不只是政权，更是原有文化记忆与多元秩序。所谓“创世”，实为以自身规划覆盖一切先前存在，使众生只知“人界”，不知世界原貌与他种可能。\n\n评七：评法涅斯之暴力历史\n\n其暴力贯穿始终：四十载龙战、葬火之战几毁世界、魔神战争令诸神自相残杀、天钉降下造成严寒与地脉崩坏、坎瑞亚灾变中城市与民众尽毁。大蛇因知禁史而被强制牺牲，水神厄歌莉娅等在灾变中陨落。它以“必要”为由发动战争，以“惩罚”为由施以诅咒与镇压，以“维护”为由行大规模毁灭。每一次“秩序重塑”，皆伴随大量死亡与永久创伤。暴力非偶发，而是其维持统治的根本手段。\n\n评八：评天理之邪教本质\n\n天理以“绝对秩序”为唯一真理，视一切求知、独立与超越为“诱惑”与“僭越”，以神之眼、神座、命星为信仰体系，将众生绑定于其规划之下。它制造假天以隔绝真相，修改记录以控制记忆，以四影与诸神为代理人维持神权崇拜。凡质疑其统治、探索禁书、发展无神科技者，皆遭镇压或诅咒。此非宗教，乃以秩序之名行精神控制之邪教：以“保护”洗脑，以“天罚”恐吓，以“供养”换取服从。其本质是反自由、反求知、反多元的绝对控制。\n\n评九：评法涅斯之流氓本性\n\n法涅斯以“创世者”“父亲与母亲”自居，实为篡位之僭主。它夺龙族权柄而称正统，以蛋壳造假天而称保护，以世界树改写历史而称记录，以诅咒与天钉行暴而称必要。它重创后休眠，却仍通过四影与神座维持统治，以“维系者”之名继续专断。面对深渊与独立文明，它先下手为强，事后以“秩序”粉饰。其言与行悖离：号称爱人类，却以契约与诅咒束缚之；号称维护世界，却以暴力与封闭维持自身权威。流氓本性，在于以强力改写规则、以谎言维持合法性、以暴力消灭异议，而始终不愿承认自身的外来与篡夺本质"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 925,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118953875394949502",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "九评法涅斯\n\n评一：天理法涅斯是什么？ https://t.co/VWY7bcsfoa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2119157137142407250",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2157,
+          "following_count": 5228,
+          "like_count": 198716,
+          "listed_count": 5,
+          "media_count": 1860,
+          "tweet_count": 7797
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-07T13:33:38.000Z",
+        "description": "波音商用飞机集团枫丹分公司",
+        "id": "1412766713670635524",
+        "is_identity_verified": false,
+        "location": "近地轨道 太空希尔顿酒店",
+        "most_recent_tweet_id": "2119138747732349264",
+        "name": "波音枫丹 @BoeingFontaine 🇺🇦",
+        "pinned_tweet_id": "1872504672558485581",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1412766713670635524/1724477617",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1837152827652853762/TS48JXL2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1069,
+          "following_count": 596,
+          "like_count": 88417,
+          "listed_count": 4,
+          "media_count": 2873,
+          "tweet_count": 12989
+        },
+        "url": "",
+        "username": "BoeingFontaine",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

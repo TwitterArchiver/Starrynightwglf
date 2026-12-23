@@ -1,0 +1,618 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119065796681035777",
+        "3_2119065796291022848",
+        "3_2119065796270010368",
+        "3_2119065796379045889"
+      ],
+      "media_source_tweet_id": [
+        "2119068089354682742",
+        "2119068089354682742",
+        "2119068089354682742",
+        "2119068089354682742"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1297951101136732160",
+          "name": "Animation & comics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1585790663575994368",
+          "name": "Magical girl"
+        }
+      }
+    ],
+    "conversation_id": "2119170444846887333",
+    "created_at": "2026-11-07T20:49:40.000Z",
+    "display_text_range": [
+      0,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T21:49:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119170444846887333"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 72,
+          "start": 69,
+          "tag": "圖文"
+        },
+        {
+          "end": 76,
+          "start": 73,
+          "tag": "女同"
+        },
+        {
+          "end": 82,
+          "start": 77,
+          "tag": "魔法少女"
+        },
+        {
+          "end": 86,
+          "start": 83,
+          "tag": "漫畫"
+        },
+        {
+          "end": 90,
+          "start": 87,
+          "tag": "情侶"
+        },
+        {
+          "end": 94,
+          "start": 91,
+          "tag": "原創"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1888459837069258752",
+          "start": 3,
+          "username": "se_na0522"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/E8JiGOyAdM",
+          "end": 118,
+          "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+          "media_key": "3_2119065796681035777",
+          "start": 95,
+          "url": "https://t.co/E8JiGOyAdM"
+        },
+        {
+          "display_url": "pic.x.com/E8JiGOyAdM",
+          "end": 118,
+          "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+          "media_key": "3_2119065796291022848",
+          "start": 95,
+          "url": "https://t.co/E8JiGOyAdM"
+        },
+        {
+          "display_url": "pic.x.com/E8JiGOyAdM",
+          "end": 118,
+          "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+          "media_key": "3_2119065796270010368",
+          "start": 95,
+          "url": "https://t.co/E8JiGOyAdM"
+        },
+        {
+          "display_url": "pic.x.com/E8JiGOyAdM",
+          "end": 118,
+          "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+          "media_key": "3_2119065796379045889",
+          "start": 95,
+          "url": "https://t.co/E8JiGOyAdM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119170444846887333",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119065796681035777"
+      },
+      {
+        "media_key": "3_2119065796291022848"
+      },
+      {
+        "media_key": "3_2119065796270010368"
+      },
+      {
+        "media_key": "3_2119065796379045889"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 170
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119068089354682742",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @se_na0522: 魔法少女×GL 第2話✦\n「只有和妳在一起時，\n才能稍微坦率一點。」\n\n後續漫畫及附註見下方串文。。  \n\n#圖文 #女同 #魔法少女 #漫畫 #情侶 #原創 https://t.co/E8JiGOyAdM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4093,
+        "media_key": "3_2119065796681035777",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhvHWLacAEB0iq.jpg",
+        "width": 2894
+      },
+      {
+        "height": 4093,
+        "media_key": "3_2119065796291022848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhvHUubUAAU_iH.jpg",
+        "width": 2894
+      },
+      {
+        "height": 4093,
+        "media_key": "3_2119065796270010368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhvHUpasAArj3l.jpg",
+        "width": 2894
+      },
+      {
+        "height": 4093,
+        "media_key": "3_2119065796379045889",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhvHVDacAE_WoD.jpg",
+        "width": 2894
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119065796681035777",
+            "3_2119065796291022848",
+            "3_2119065796270010368",
+            "3_2119065796379045889"
+          ],
+          "media_source_tweet_id": [
+            "2119068089354682742",
+            "2119068089354682742",
+            "2119068089354682742",
+            "2119068089354682742"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2119170444846887333",
+        "created_at": "2026-11-07T20:49:40.000Z",
+        "display_text_range": [
+          0,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T21:49:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119170444846887333"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 72,
+              "start": 69,
+              "tag": "圖文"
+            },
+            {
+              "end": 76,
+              "start": 73,
+              "tag": "女同"
+            },
+            {
+              "end": 82,
+              "start": 77,
+              "tag": "魔法少女"
+            },
+            {
+              "end": 86,
+              "start": 83,
+              "tag": "漫畫"
+            },
+            {
+              "end": 90,
+              "start": 87,
+              "tag": "情侶"
+            },
+            {
+              "end": 94,
+              "start": 91,
+              "tag": "原創"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1888459837069258752",
+              "start": 3,
+              "username": "se_na0522"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/E8JiGOyAdM",
+              "end": 118,
+              "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+              "media_key": "3_2119065796681035777",
+              "start": 95,
+              "url": "https://t.co/E8JiGOyAdM"
+            },
+            {
+              "display_url": "pic.x.com/E8JiGOyAdM",
+              "end": 118,
+              "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+              "media_key": "3_2119065796291022848",
+              "start": 95,
+              "url": "https://t.co/E8JiGOyAdM"
+            },
+            {
+              "display_url": "pic.x.com/E8JiGOyAdM",
+              "end": 118,
+              "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+              "media_key": "3_2119065796270010368",
+              "start": 95,
+              "url": "https://t.co/E8JiGOyAdM"
+            },
+            {
+              "display_url": "pic.x.com/E8JiGOyAdM",
+              "end": 118,
+              "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+              "media_key": "3_2119065796379045889",
+              "start": 95,
+              "url": "https://t.co/E8JiGOyAdM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119170444846887333",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119065796681035777"
+          },
+          {
+            "media_key": "3_2119065796291022848"
+          },
+          {
+            "media_key": "3_2119065796270010368"
+          },
+          {
+            "media_key": "3_2119065796379045889"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 170
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119068089354682742",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @se_na0522: 魔法少女×GL 第2話✦\n「只有和妳在一起時，\n才能稍微坦率一點。」\n\n後續漫畫及附註見下方串文。。  \n\n#圖文 #女同 #魔法少女 #漫畫 #情侶 #原創 https://t.co/E8JiGOyAdM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119065796681035777",
+            "3_2119065796291022848",
+            "3_2119065796270010368",
+            "3_2119065796379045889"
+          ]
+        },
+        "author_id": "1888459837069258752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1297951101136732160",
+              "name": "Animation & comics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1585790663575994368",
+              "name": "Magical girl"
+            }
+          }
+        ],
+        "conversation_id": "2119068089354682742",
+        "created_at": "2026-11-07T14:02:57.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T15:02:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119068089354682742"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 57,
+              "start": 54,
+              "tag": "圖文"
+            },
+            {
+              "end": 61,
+              "start": 58,
+              "tag": "女同"
+            },
+            {
+              "end": 67,
+              "start": 62,
+              "tag": "魔法少女"
+            },
+            {
+              "end": 71,
+              "start": 68,
+              "tag": "漫畫"
+            },
+            {
+              "end": 75,
+              "start": 72,
+              "tag": "情侶"
+            },
+            {
+              "end": 79,
+              "start": 76,
+              "tag": "原創"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/E8JiGOyAdM",
+              "end": 103,
+              "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+              "media_key": "3_2119065796681035777",
+              "start": 80,
+              "url": "https://t.co/E8JiGOyAdM"
+            },
+            {
+              "display_url": "pic.x.com/E8JiGOyAdM",
+              "end": 103,
+              "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+              "media_key": "3_2119065796291022848",
+              "start": 80,
+              "url": "https://t.co/E8JiGOyAdM"
+            },
+            {
+              "display_url": "pic.x.com/E8JiGOyAdM",
+              "end": 103,
+              "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+              "media_key": "3_2119065796270010368",
+              "start": 80,
+              "url": "https://t.co/E8JiGOyAdM"
+            },
+            {
+              "display_url": "pic.x.com/E8JiGOyAdM",
+              "end": 103,
+              "expanded_url": "https://x.com/gngyng783671/status/2119068089354682742/photo/1",
+              "media_key": "3_2119065796379045889",
+              "start": 80,
+              "url": "https://t.co/E8JiGOyAdM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119068089354682742",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119065796681035777"
+          },
+          {
+            "media_key": "3_2119065796291022848"
+          },
+          {
+            "media_key": "3_2119065796270010368"
+          },
+          {
+            "media_key": "3_2119065796379045889"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 223,
+          "impression_count": 31663,
+          "like_count": 1981,
+          "quote_count": 5,
+          "reply_count": 52,
+          "retweet_count": 170
+        },
+        "reply_settings": "everyone",
+        "text": "魔法少女×GL 第2話✦\n「只有和妳在一起時，\n才能稍微坦率一點。」\n\n後續漫畫及附註見下方串文。。  \n\n#圖文 #女同 #魔法少女 #漫畫 #情侶 #原創 https://t.co/E8JiGOyAdM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2119170444846887333",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2158,
+          "following_count": 5232,
+          "like_count": 198873,
+          "listed_count": 5,
+          "media_count": 1860,
+          "tweet_count": 7798
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-09T05:28:17.000Z",
+        "description": "",
+        "id": "1888459837069258752",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119081860227912129",
+        "name": "千奈＝Ｕ＝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888459837069258752/1790941403",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105986990911234049/CwEB4YFE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2999,
+          "following_count": 20,
+          "like_count": 297,
+          "listed_count": 9,
+          "media_count": 22,
+          "tweet_count": 91
+        },
+        "url": "",
+        "username": "se_na0522",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

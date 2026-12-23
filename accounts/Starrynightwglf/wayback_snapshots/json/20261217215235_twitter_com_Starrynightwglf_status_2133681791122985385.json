@@ -1,0 +1,487 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2133605796831485952"
+      ],
+      "media_source_tweet_id": [
+        "2133605836270551541"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2133681791122985385",
+    "created_at": "2026-12-17T21:52:35.000Z",
+    "display_text_range": [
+      0,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T22:52:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133681791122985385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1651999796427919360",
+          "start": 3,
+          "username": "Jaxonrexyu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sog5MEtJ7m",
+          "end": 68,
+          "expanded_url": "https://x.com/Jaxonrexyu/status/2133605836270551541/video/1",
+          "media_key": "13_2133605796831485952",
+          "start": 45,
+          "url": "https://t.co/sog5MEtJ7m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133681791122985385",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2133605796831485952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133605836270551541",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Jaxonrexyu: 习近平：撒胡椒面\n\n这稿子把习近平念懵了每次看都绷不住🤣 https://t.co/sog5MEtJ7m"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30918,
+        "height": 596,
+        "media_key": "13_2133605796831485952",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133605796831485952/img/gz3EyDPRWyqFsQcw.jpg",
+        "public_metrics": {
+          "view_count": 14834
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133605796831485952/vid/avc1/386x270/ATvEeY-ZeLaddq3A.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133605796831485952/vid/avc1/516x360/OQJJX-lKQhJOXJwo.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133605796831485952/vid/avc1/856x596/4PSKCpfTNgehqSf5.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133605796831485952/pl/vBkdRcNuGuwI5jqp.m3u8?v=260"
+          }
+        ],
+        "width": 856
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133605796831485952"
+          ],
+          "media_source_tweet_id": [
+            "2133605836270551541"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2133681791122985385",
+        "created_at": "2026-12-17T21:52:35.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T22:52:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133681791122985385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1651999796427919360",
+              "start": 3,
+              "username": "Jaxonrexyu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sog5MEtJ7m",
+              "end": 68,
+              "expanded_url": "https://x.com/Jaxonrexyu/status/2133605836270551541/video/1",
+              "media_key": "13_2133605796831485952",
+              "start": 45,
+              "url": "https://t.co/sog5MEtJ7m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133681791122985385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133605796831485952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133605836270551541",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Jaxonrexyu: 习近平：撒胡椒面\n\n这稿子把习近平念懵了每次看都绷不住🤣 https://t.co/sog5MEtJ7m"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133605796831485952"
+          ]
+        },
+        "author_id": "1651999796427919360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2133605836270551541",
+        "created_at": "2026-12-17T16:50:46.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T17:50:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133605836270551541"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sog5MEtJ7m",
+              "end": 52,
+              "expanded_url": "https://x.com/Jaxonrexyu/status/2133605836270551541/video/1",
+              "media_key": "13_2133605796831485952",
+              "start": 29,
+              "url": "https://t.co/sog5MEtJ7m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133605836270551541",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133605796831485952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 28111,
+          "like_count": 130,
+          "quote_count": 2,
+          "reply_count": 14,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "习近平：撒胡椒面\n\n这稿子把习近平念懵了每次看都绷不住🤣 https://t.co/sog5MEtJ7m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2133681791122985385",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2141,
+          "following_count": 5360,
+          "like_count": 210751,
+          "listed_count": 5,
+          "media_count": 1920,
+          "tweet_count": 8108
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-28T17:20:30.000Z",
+        "description": "上帝在天堂｜下帝在人间\n民主｜民生｜民声｜人权\n时政点评｜趋势追踪 ｜独立思考｜欢迎投稿",
+        "id": "1651999796427919360",
+        "is_identity_verified": true,
+        "location": "中南海",
+        "most_recent_tweet_id": "2133635591812297093",
+        "name": "下帝",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1651999796427919360/1792501932",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112532288454160384/rLDtuaV1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13926,
+          "following_count": 8437,
+          "like_count": 54129,
+          "listed_count": 23,
+          "media_count": 795,
+          "tweet_count": 28696
+        },
+        "url": "",
+        "username": "Jaxonrexyu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

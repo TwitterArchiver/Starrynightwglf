@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2133818047261794379",
+    "created_at": "2026-12-18T11:15:47.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T12:15:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133883924480995801"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2417543952",
+          "start": 0,
+          "username": "starry1106"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133883924480995801",
+    "in_reply_to_user_id": "2417543952",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133818047261794379",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@starry1106 离了逃班不会写文案了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1932,
+        "media_key": "3_2133818033798066176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZzYMj_bMAA7_uc.jpg",
+        "width": 1260
+      },
+      {
+        "height": 860,
+        "media_key": "3_2133818033789685760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZzYMj9bUAAmcgg.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2133818047261794379",
+        "created_at": "2026-12-18T11:15:47.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T12:15:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133883924480995801"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2417543952",
+              "start": 0,
+              "username": "starry1106"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133883924480995801",
+        "in_reply_to_user_id": "2417543952",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133818047261794379",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@starry1106 离了逃班不会写文案了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133818033798066176",
+            "3_2133818033789685760"
+          ]
+        },
+        "author_id": "2417543952",
+        "conversation_id": "2133818047261794379",
+        "created_at": "2026-12-18T06:54:01.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T07:54:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133818047261794379"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ueQI5NwL36",
+              "end": 149,
+              "expanded_url": "https://x.com/starry1106/status/2133818047261794379/photo/1",
+              "media_key": "3_2133818033798066176",
+              "start": 126,
+              "url": "https://t.co/ueQI5NwL36"
+            },
+            {
+              "display_url": "pic.x.com/ueQI5NwL36",
+              "end": 149,
+              "expanded_url": "https://x.com/starry1106/status/2133818047261794379/photo/2",
+              "media_key": "3_2133818033789685760",
+              "start": 126,
+              "url": "https://t.co/ueQI5NwL36"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133818047261794379",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133818033798066176"
+          },
+          {
+            "media_key": "3_2133818033789685760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 394,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "主线我都没破绷因为心肝没遭毒手，看到这玩意属实没绷住，米提亚为了槲寄生计划熬了多少日夜付出多少心血除了提到瓦列里会心疼（米瓦99）之外只字不提，打完胜仗还要复读你那沟槽的逃班人设，国家顶级研究员天天逃班，守卫边境的执灯人天天逃课，大家都有光明的未来😅 https://t.co/ueQI5NwL36"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2133883924480995801",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2142,
+          "following_count": 5358,
+          "like_count": 211191,
+          "listed_count": 5,
+          "media_count": 1922,
+          "tweet_count": 8116
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-03-29T15:00:57.000Z",
+        "description": "成人済腐20↑。gnsn⚛️🕯️🌳⛓️推し | ほぼ地雷なし | 無言フォロー失礼します",
+        "id": "2417543952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133866192679075977",
+        "name": "ヒヒイロカネ",
+        "pinned_tweet_id": "2119209654584824183",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2417543952/1764321017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1983491503759699969/nsJqYFo4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 4804,
+          "like_count": 175418,
+          "listed_count": 7,
+          "media_count": 14106,
+          "tweet_count": 16854
+        },
+        "url": "",
+        "username": "starry1106",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

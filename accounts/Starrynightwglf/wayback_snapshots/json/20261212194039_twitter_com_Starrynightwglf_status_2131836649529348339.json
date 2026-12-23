@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131712870597730304"
+      ],
+      "media_source_tweet_id": [
+        "2131716219271332198"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2131836649529348339",
+    "created_at": "2026-12-12T19:40:39.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T20:40:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131836649529348339"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1639191657324367873",
+          "start": 3,
+          "username": "juice_j78c3"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bzYzXa38bz",
+          "end": 47,
+          "expanded_url": "https://x.com/juice_j78c3/status/2131716219271332198/photo/1",
+          "media_key": "3_2131712870597730304",
+          "start": 24,
+          "url": "https://t.co/bzYzXa38bz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131836649529348339",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2131712870597730304"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 398
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131716219271332198",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @juice_j78c3: 過ぎていく。 https://t.co/bzYzXa38bz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2160,
+        "media_key": "3_2131712870597730304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZVdj78bIAASdqa.jpg",
+        "width": 960
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2131712889396563968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZVdlB-akAAYj5f.jpg",
+        "width": 960
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2131712904995237889",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZVdl8FbcAEQF5T.jpg",
+        "width": 960
+      },
+      {
+        "height": 2160,
+        "media_key": "3_2131712931977175040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZVdngmbIAA_7R6.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131712870597730304"
+          ],
+          "media_source_tweet_id": [
+            "2131716219271332198"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2131836649529348339",
+        "created_at": "2026-12-12T19:40:39.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T20:40:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131836649529348339"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1639191657324367873",
+              "start": 3,
+              "username": "juice_j78c3"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bzYzXa38bz",
+              "end": 47,
+              "expanded_url": "https://x.com/juice_j78c3/status/2131716219271332198/photo/1",
+              "media_key": "3_2131712870597730304",
+              "start": 24,
+              "url": "https://t.co/bzYzXa38bz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131836649529348339",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131712870597730304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 398
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131716219271332198",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @juice_j78c3: 過ぎていく。 https://t.co/bzYzXa38bz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131712870597730304",
+            "3_2131712889396563968",
+            "3_2131712904995237889",
+            "3_2131712931977175040"
+          ]
+        },
+        "author_id": "1639191657324367873",
+        "conversation_id": "2131716219271332198",
+        "created_at": "2026-12-12T11:42:06.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T12:42:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131716219271332198"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bzYzXa38bz",
+              "end": 30,
+              "expanded_url": "https://x.com/juice_j78c3/status/2131716219271332198/photo/1",
+              "media_key": "3_2131712870597730304",
+              "start": 7,
+              "url": "https://t.co/bzYzXa38bz"
+            },
+            {
+              "display_url": "pic.x.com/bzYzXa38bz",
+              "end": 30,
+              "expanded_url": "https://x.com/juice_j78c3/status/2131716219271332198/photo/2",
+              "media_key": "3_2131712889396563968",
+              "start": 7,
+              "url": "https://t.co/bzYzXa38bz"
+            },
+            {
+              "display_url": "pic.x.com/bzYzXa38bz",
+              "end": 30,
+              "expanded_url": "https://x.com/juice_j78c3/status/2131716219271332198/photo/3",
+              "media_key": "3_2131712904995237889",
+              "start": 7,
+              "url": "https://t.co/bzYzXa38bz"
+            },
+            {
+              "display_url": "pic.x.com/bzYzXa38bz",
+              "end": 30,
+              "expanded_url": "https://x.com/juice_j78c3/status/2131716219271332198/photo/4",
+              "media_key": "3_2131712931977175040",
+              "start": 7,
+              "url": "https://t.co/bzYzXa38bz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131716219271332198",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2131712870597730304"
+          },
+          {
+            "media_key": "3_2131712889396563968"
+          },
+          {
+            "media_key": "3_2131712904995237889"
+          },
+          {
+            "media_key": "3_2131712931977175040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 294,
+          "impression_count": 26140,
+          "like_count": 2707,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 398
+        },
+        "reply_settings": "everyone",
+        "text": "過ぎていく。 https://t.co/bzYzXa38bz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2131836649529348339",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2140,
+          "following_count": 5341,
+          "like_count": 209342,
+          "listed_count": 5,
+          "media_count": 1908,
+          "tweet_count": 8071
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-24T09:06:27.000Z",
+        "description": "絵 / 遅筆 / ⚙️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/66717308",
+                "end": 23,
+                "expanded_url": "http://pixiv.net/users/66717308",
+                "start": 0,
+                "url": "https://t.co/dRw7vF5Itj"
+              }
+            ]
+          }
+        },
+        "id": "1639191657324367873",
+        "is_identity_verified": false,
+        "location": "無断転載・AI利用NG",
+        "most_recent_tweet_id": "2131742026802819535",
+        "name": "佐藤飲料",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1639191657324367873/1776155162",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076831258114748416/OozkX8wD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8718,
+          "following_count": 148,
+          "like_count": 14849,
+          "listed_count": 35,
+          "media_count": 483,
+          "tweet_count": 3286
+        },
+        "url": "https://t.co/dRw7vF5Itj",
+        "username": "juice_j78c3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

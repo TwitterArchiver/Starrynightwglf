@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2120877156314329393",
+    "created_at": "2026-11-12T14:48:03.000Z",
+    "display_text_range": [
+      11,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T15:48:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120891376930086922"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1668917712851181568",
+          "start": 0,
+          "username": "Astdeitee"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/Starrynightwgl…",
+          "end": 122,
+          "expanded_url": "https://twitter.com/Starrynightwglf/status/2119812284667367639",
+          "start": 99,
+          "url": "https://t.co/zSQP13sMyn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120891376930086922",
+    "in_reply_to_user_id": "1668917712851181568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119812284667367639",
+        "type": "quoted"
+      },
+      {
+        "id": "2120887565004034143",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Astdeitee 开好几个对话一起烧就这样了\n然后用了这个模式，会一层套一层开子代理，烧的特别快...\n其实还是有点心疼的，反重力不能同时接官方和第三方，我deepseek额度用不完接进来多好 https://t.co/zSQP13sMyn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 115,
+        "media_key": "3_2119812278669484034",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWsWCUSbIAIt3oh.jpg",
+        "width": 232
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2120877156314329393",
+        "created_at": "2026-11-12T14:48:03.000Z",
+        "display_text_range": [
+          11,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:48:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120891376930086922"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1668917712851181568",
+              "start": 0,
+              "username": "Astdeitee"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/Starrynightwgl…",
+              "end": 122,
+              "expanded_url": "https://twitter.com/Starrynightwglf/status/2119812284667367639",
+              "start": 99,
+              "url": "https://t.co/zSQP13sMyn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120891376930086922",
+        "in_reply_to_user_id": "1668917712851181568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119812284667367639",
+            "type": "quoted"
+          },
+          {
+            "id": "2120887565004034143",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Astdeitee 开好几个对话一起烧就这样了\n然后用了这个模式，会一层套一层开子代理，烧的特别快...\n其实还是有点心疼的，反重力不能同时接官方和第三方，我deepseek额度用不完接进来多好 https://t.co/zSQP13sMyn"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1668917712851181568",
+        "conversation_id": "2120877156314329393",
+        "created_at": "2026-11-12T14:32:54.000Z",
+        "display_text_range": [
+          17,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T15:32:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120887565004034143"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1563508655256850433",
+              "start": 0,
+              "username": "Starrynightwglf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120887565004034143",
+        "in_reply_to_user_id": "1563508655256850433",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120877156314329393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Starrynightwglf 好厉害....怎么做到的....我根本用不完"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119812278669484034"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2119812284667367639",
+        "created_at": "2026-11-09T15:20:07.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T16:20:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119812284667367639"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mQeV9PNztJ",
+              "end": 78,
+              "expanded_url": "https://x.com/Starrynightwglf/status/2119812284667367639/photo/1",
+              "media_key": "3_2119812278669484034",
+              "start": 55,
+              "url": "https://t.co/mQeV9PNztJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119812284667367639",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119812278669484034"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 551,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "用了这个teamwork我的额度就像尿一样流走了，\n现在还在推进，不知道最后会给我做出来个什么样的东西... https://t.co/mQeV9PNztJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2120891376930086922",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2161,
+          "following_count": 5252,
+          "like_count": 201155,
+          "listed_count": 5,
+          "media_count": 1872,
+          "tweet_count": 7856
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-14T09:46:25.000Z",
+        "description": "",
+        "id": "1668917712851181568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120890513998139589",
+        "name": "sepimax zen",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1668917712851181568/1697709751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1683496572682747905/q4TRAlDL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1936,
+          "following_count": 477,
+          "like_count": 46779,
+          "listed_count": 0,
+          "media_count": 1081,
+          "tweet_count": 31253
+        },
+        "url": "",
+        "username": "Astdeitee",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

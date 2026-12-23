@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2112129753243357184"
+      ],
+      "media_source_tweet_id": [
+        "2112129769571852796"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2112183583750451505",
+    "created_at": "2026-10-19T14:06:23.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T15:06:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112183583750451505"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1692088428379463680",
+          "start": 3,
+          "username": "marutaruuu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/TiWSP7sPTY",
+          "end": 44,
+          "expanded_url": "https://x.com/marutaruuu/status/2112129769571852796/photo/1",
+          "media_key": "16_2112129753243357184",
+          "start": 21,
+          "url": "https://t.co/TiWSP7sPTY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112183583750451505",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "16_2112129753243357184"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 245
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112129769571852796",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @marutaruuu: コロサン https://t.co/TiWSP7sPTY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1600,
+        "media_key": "16_2112129753243357184",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HU_K0e2akAA4NG8.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HU_K0e2akAA4NG8.mp4"
+          }
+        ],
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2112129753243357184"
+          ],
+          "media_source_tweet_id": [
+            "2112129769571852796"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2112183583750451505",
+        "created_at": "2026-10-19T14:06:23.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:06:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112183583750451505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1692088428379463680",
+              "start": 3,
+              "username": "marutaruuu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/TiWSP7sPTY",
+              "end": 44,
+              "expanded_url": "https://x.com/marutaruuu/status/2112129769571852796/photo/1",
+              "media_key": "16_2112129753243357184",
+              "start": 21,
+              "url": "https://t.co/TiWSP7sPTY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112183583750451505",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2112129753243357184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 245
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112129769571852796",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @marutaruuu: コロサン https://t.co/TiWSP7sPTY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2112129753243357184"
+          ]
+        },
+        "author_id": "1692088428379463680",
+        "conversation_id": "2112129769571852796",
+        "created_at": "2026-10-19T10:32:33.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:32:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112129769571852796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TiWSP7sPTY",
+              "end": 28,
+              "expanded_url": "https://x.com/marutaruuu/status/2112129769571852796/photo/1",
+              "media_key": "16_2112129753243357184",
+              "start": 5,
+              "url": "https://t.co/TiWSP7sPTY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112129769571852796",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2112129753243357184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 198,
+          "impression_count": 11237,
+          "like_count": 1672,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 245
+        },
+        "reply_settings": "everyone",
+        "text": "コロサン https://t.co/TiWSP7sPTY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2112183583750451505",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2156,
+          "following_count": 5110,
+          "like_count": 190732,
+          "listed_count": 5,
+          "media_count": 1830,
+          "tweet_count": 7667
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-17T08:18:32.000Z",
+        "description": "ホヨバ中心お絵描き垢┋無断使用&転載×┋ケモ耳、擬獣化⚠️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/marutarooo",
+                "end": 23,
+                "expanded_url": "https://lit.link/marutarooo",
+                "start": 0,
+                "url": "https://t.co/j3rpjEzHdM"
+              }
+            ]
+          }
+        },
+        "id": "1692088428379463680",
+        "is_identity_verified": false,
+        "location": "けも好きー",
+        "most_recent_tweet_id": "2112173401666387974",
+        "name": "ﾏﾙﾀ!",
+        "pinned_tweet_id": "1789937335183822973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1692088428379463680/1707650534",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1845508449985327104/gs1CT35P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10128,
+          "following_count": 59,
+          "like_count": 3933,
+          "listed_count": 66,
+          "media_count": 98,
+          "tweet_count": 1346
+        },
+        "url": "https://t.co/j3rpjEzHdM",
+        "username": "marutaruuu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2116040652140282208",
+    "created_at": "2026-10-30T05:33:00.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T06:33:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116040652140282208"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 16,
+          "tag": "AO3"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "90173824",
+          "start": 3,
+          "username": "AO3_Status"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116040652140282208",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6087
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115732313669787753",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AO3_Status: #AO3 maintenance is in progress. We expect it to take at least 12 hours, but it may take longer. We will provide updates as…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2116040652140282208",
+        "created_at": "2026-10-30T05:33:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T06:33:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116040652140282208"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 16,
+              "tag": "AO3"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "90173824",
+              "start": 3,
+              "username": "AO3_Status"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116040652140282208",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6087
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115732313669787753",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AO3_Status: #AO3 maintenance is in progress. We expect it to take at least 12 hours, but it may take longer. We will provide updates as…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "90173824",
+        "conversation_id": "2115732313669787753",
+        "created_at": "2026-10-29T09:07:46.000Z",
+        "display_text_range": [
+          0,
+          196
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T10:07:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115732313669787753"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "AO3"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Organization for Transformative Works's Status Page - AO3 Down for Maintenance.",
+              "display_url": "otwstatus.org/incidents/g12j…",
+              "end": 196,
+              "expanded_url": "https://www.otwstatus.org/incidents/g12jnxck9g6h",
+              "images": [
+                {
+                  "height": 96,
+                  "url": "https://pbs.twimg.com/news_img/2115707069097541632/IFvwQJOe?format=png&name=orig",
+                  "width": 96
+                },
+                {
+                  "height": 96,
+                  "url": "https://pbs.twimg.com/news_img/2115707069097541632/IFvwQJOe?format=png&name=150x150",
+                  "width": 96
+                }
+              ],
+              "start": 173,
+              "status": 200,
+              "title": "AO3 Down for Maintenance",
+              "unwound_url": "https://www.otwstatus.org/incidents/g12jnxck9g6h",
+              "url": "https://t.co/xzGXE5I609"
+            },
+            {
+              "display_url": "x.com/AO3_Status/sta…",
+              "end": 220,
+              "expanded_url": "https://twitter.com/AO3_Status/status/2115706912633401349",
+              "start": 197,
+              "url": "https://t.co/ECTvbV9Kp0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115732313669787753",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4310,
+          "impression_count": 12072073,
+          "like_count": 79885,
+          "quote_count": 16901,
+          "reply_count": 2473,
+          "retweet_count": 6087
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115706912633401349",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#AO3 maintenance is in progress. We expect it to take at least 12 hours, but it may take longer. We will provide updates as necessary. Refer to our status page for updates: https://t.co/xzGXE5I609 https://t.co/ECTvbV9Kp0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2116040652140282208",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2163,
+          "following_count": 5188,
+          "like_count": 195791,
+          "listed_count": 5,
+          "media_count": 1843,
+          "tweet_count": 7730
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-11-15T14:42:37.000Z",
+        "description": "Site status updates for the Archive of Our Own (@AO3org), a Hugo Award-winning project of the Organization for Transformative Works (@OTW_News)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 48,
+                "username": "AO3org"
+              },
+              {
+                "end": 142,
+                "start": 133,
+                "username": "OTW_News"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "archiveofourown.org",
+                "end": 23,
+                "expanded_url": "https://archiveofourown.org/",
+                "start": 0,
+                "url": "https://t.co/VUflQl4Wjo"
+              }
+            ]
+          }
+        },
+        "id": "90173824",
+        "is_identity_verified": false,
+        "location": "Worldwide",
+        "most_recent_tweet_id": "2115982211765748184",
+        "name": "AO3 Status",
+        "pinned_tweet_id": "583365562434195456",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/958203064/AO3logo3-02_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1120602,
+          "following_count": 9,
+          "like_count": 67,
+          "listed_count": 569,
+          "media_count": 21,
+          "tweet_count": 3977
+        },
+        "url": "https://t.co/VUflQl4Wjo",
+        "username": "AO3_Status",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

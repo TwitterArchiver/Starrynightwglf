@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2117915837214712020",
+    "created_at": "2026-11-04T09:44:19.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T10:44:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117915837214712020"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1828082083006459904",
+          "start": 3,
+          "username": "diorite605"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117915837214712020",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117774778752802979",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @diorite605: 有时候想塑造毛泽东8964pa\n那时候毛还年轻，是一个安人，在北大读中文系，关心时政，长发。\n你也会走上天安门吗？你会写激情洋溢的诗然后被四处传抄吗？还是说你认为这从一开始就是一场太混乱的东西呢？\n这像是某种文艺电影。如果有人拍，请一定要用意识流…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2117915837214712020",
+        "created_at": "2026-11-04T09:44:19.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T10:44:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117915837214712020"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1828082083006459904",
+              "start": 3,
+              "username": "diorite605"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117915837214712020",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117774778752802979",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @diorite605: 有时候想塑造毛泽东8964pa\n那时候毛还年轻，是一个安人，在北大读中文系，关心时政，长发。\n你也会走上天安门吗？你会写激情洋溢的诗然后被四处传抄吗？还是说你认为这从一开始就是一场太混乱的东西呢？\n这像是某种文艺电影。如果有人拍，请一定要用意识流…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1828082083006459904",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2117774778752802979",
+        "created_at": "2026-11-04T00:23:48.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T01:23:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117774778752802979"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117774778752802979",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 6385,
+          "like_count": 111,
+          "quote_count": 2,
+          "reply_count": 11,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "有时候想塑造毛泽东8964pa\n那时候毛还年轻，是一个安人，在北大读中文系，关心时政，长发。\n你也会走上天安门吗？你会写激情洋溢的诗然后被四处传抄吗？还是说你认为这从一开始就是一场太混乱的东西呢？\n这像是某种文艺电影。如果有人拍，请一定要用意识流，微微颤动的镜头，选一个长睫毛的演员演他。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2117915837214712020",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2160,
+          "following_count": 5209,
+          "like_count": 197616,
+          "listed_count": 5,
+          "media_count": 1855,
+          "tweet_count": 7777
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T14:48:43.000Z",
+        "description": "猫孝女，粥飞是我妈，茶粉白粉，磕猫粥、茶白，不懂政治都是乱舞的",
+        "id": "1828082083006459904",
+        "is_identity_verified": false,
+        "location": "毛泽东怀里",
+        "most_recent_tweet_id": "2117915085473554698",
+        "name": "长岩",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1828088339872026624/Ne5Yj5tW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 340,
+          "like_count": 1485,
+          "listed_count": 2,
+          "media_count": 106,
+          "tweet_count": 1007
+        },
+        "url": "",
+        "username": "diorite605",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

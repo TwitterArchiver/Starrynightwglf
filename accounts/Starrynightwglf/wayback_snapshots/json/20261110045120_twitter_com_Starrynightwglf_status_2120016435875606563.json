@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2119956996279669088",
+    "created_at": "2026-11-10T04:51:20.000Z",
+    "display_text_range": [
+      14,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T05:51:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120016435875606563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1948266849520832512",
+          "start": 0,
+          "username": "xulijian1994"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120016435875606563",
+    "in_reply_to_user_id": "1948266849520832512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119956996279669088",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xulijian1994 就是需求太多容易做复杂了，现在的magpie就已经这样了，应该加个隐藏开关的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2119956996279669088",
+        "created_at": "2026-11-10T04:51:20.000Z",
+        "display_text_range": [
+          14,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T05:51:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120016435875606563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1948266849520832512",
+              "start": 0,
+              "username": "xulijian1994"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120016435875606563",
+        "in_reply_to_user_id": "1948266849520832512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119956996279669088",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xulijian1994 就是需求太多容易做复杂了，现在的magpie就已经这样了，应该加个隐藏开关的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1948266849520832512",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1168499224297656321",
+              "name": "Discord"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2119956996279669088",
+        "created_at": "2026-11-10T00:55:09.000Z",
+        "display_text_range": [
+          0,
+          185
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T01:55:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119956996279669088"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119956996279669088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 373,
+                "id": "2119790402245148673",
+                "start": 359,
+                "username": "magpie_router"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/yetone/magpie",
+                "end": 822,
+                "expanded_url": "https://github.com/yetone/magpie",
+                "start": 799,
+                "url": "https://t.co/SgZJC5kf9a"
+              }
+            ]
+          },
+          "text": "Magpie 这个开源项目，最让我震惊的不是产品本身，而是 yetone 搞出来的全自动开发工作流。\n\n他用 Claude Code + Opus 5.5，同时运行三个 /loop：\n\n1. 监控 GitHub Issue、PR 和 Discord，自动处理需求、修复 Bug、审查代码、合并 PR、发布版本。\n\n2. 监控 X 上的产品反馈，先用便宜的模型过滤，再交给 Opus 5.5 处理，有价值的反馈直接进入开发流程。\n\n3. 定期清理代码、检查安全问题、复盘错误，把经验写进 LESSONS.md，避免重复踩坑。\n\n甚至准备了 macOS、Windows、Linux 三套真实测试环境，让 Agent 自己复现和验证 Bug。\n\n这就出现了一种非常离谱的软件开发交互体验。\n\n你现在甚至可以直接在 X 上给 @magpie_router 留言，反馈 Bug 或者提出新需求。\n\n你的反馈可能就这样被自动收集，交给模型分析、修改代码、测试、发版。等新版本发布，更新软件就能用上了。\n\n但我觉得这套工作流真正厉害的地方，是它把软件开发变成了一种用户共创。\n\n光靠 yetone 一个人，不可能照顾到那么多不同 Agent、模型和使用场景。\n\n他只需要把基础架构和自动开发流程搭好，剩下的需求和问题由用户不断提供，Agent 再负责实现和修复。\n\n用户一方面是软件的使用者，另一方面又成了软件的共同创造者。\n\n这和 Deepseek Harness 的插件生态有点像，但我觉得 Magpie 这套模式在产品稳定性上甚至可能更有优势。\n\nDeepseek Harness 是让开发者各自开发插件，而 Magpie 的实际开发仍然集中在 yetone 搭建的统一工程体系里。\n\n用户不需要自己写代码，人人都可以当产品经理。\n\n既能让用户一起推动产品进化，又能让代码规范、架构和质量控制保持统一。\n\nhttps://t.co/SgZJC5kf9a"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 119,
+          "impression_count": 12172,
+          "like_count": 110,
+          "quote_count": 0,
+          "reply_count": 24,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "Magpie 这个开源项目，最让我震惊的不是产品本身，而是 yetone 搞出来的全自动开发工作流。\n\n他用 Claude Code + Opus 5.5，同时运行三个 /loop：\n\n1. 监控 GitHub Issue、PR 和 Discord，自动处理需求、修复 Bug、审查代码、合并 PR、发布版本。\n\n2. 监控 X 上的产品反馈，先用便宜的模型过滤，再交给"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2120016435875606563",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2155,
+          "following_count": 5239,
+          "like_count": 199839,
+          "listed_count": 5,
+          "media_count": 1865,
+          "tweet_count": 7815
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-24T06:20:03.000Z",
+        "description": "软件工程师 | AI & Tech Observer\n保持好奇，独立思考，偶尔说点实话",
+        "id": "1948266849520832512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120015017592713249",
+        "name": "Kxians",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110312016539955200/zs8ZVq-E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4168,
+          "following_count": 3228,
+          "like_count": 1170,
+          "listed_count": 10,
+          "media_count": 224,
+          "tweet_count": 5197
+        },
+        "url": "",
+        "username": "xulijian1994",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

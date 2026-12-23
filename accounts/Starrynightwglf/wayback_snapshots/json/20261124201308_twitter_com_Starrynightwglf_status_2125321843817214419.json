@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124216372305567744"
+      ],
+      "media_source_tweet_id": [
+        "2124216389330489808"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2125321843817214419",
+    "created_at": "2026-11-24T20:13:08.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T21:13:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125321843817214419"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2072038951188152321",
+          "start": 3,
+          "username": "corrupt3ddfile"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/jTHA1pEhpj",
+          "end": 87,
+          "expanded_url": "https://x.com/xwwrx/status/2124216389330489808/video/1",
+          "media_key": "13_2124216372305567744",
+          "start": 64,
+          "url": "https://t.co/jTHA1pEhpj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125321843817214419",
+    "lang": "es",
+    "media_metadata": [
+      {
+        "media_key": "13_2124216372305567744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10247
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125026708214489130",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @corrupt3ddfile: el antidepresivo buscando por donde empezar https://t.co/jTHA1pEhpj"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 9334,
+        "height": 320,
+        "media_key": "13_2124216372305567744",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124216372305567744/img/eztFZpGaVBwFhFbC.jpg",
+        "public_metrics": {
+          "view_count": 520924
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124216372305567744/vid/avc1/404x270/05MIZ5q7lKaIvsB5.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124216372305567744/vid/avc1/480x320/cGCeY_1i6-3Gs9me.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124216372305567744/pl/2cg50VDMj5S77bb1.m3u8"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124216372305567744"
+          ],
+          "media_source_tweet_id": [
+            "2124216389330489808"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2125321843817214419",
+        "created_at": "2026-11-24T20:13:08.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T21:13:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125321843817214419"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2072038951188152321",
+              "start": 3,
+              "username": "corrupt3ddfile"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jTHA1pEhpj",
+              "end": 87,
+              "expanded_url": "https://x.com/xwwrx/status/2124216389330489808/video/1",
+              "media_key": "13_2124216372305567744",
+              "start": 64,
+              "url": "https://t.co/jTHA1pEhpj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125321843817214419",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2124216372305567744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10247
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125026708214489130",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @corrupt3ddfile: el antidepresivo buscando por donde empezar https://t.co/jTHA1pEhpj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124216372305567744"
+          ],
+          "media_source_tweet_id": [
+            "2124216389330489808"
+          ]
+        },
+        "author_id": "2072038951188152321",
+        "conversation_id": "2125026708214489130",
+        "created_at": "2026-11-24T00:40:22.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T01:40:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125026708214489130"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jTHA1pEhpj",
+              "end": 67,
+              "expanded_url": "https://x.com/xwwrx/status/2124216389330489808/video/1",
+              "media_key": "13_2124216372305567744",
+              "start": 44,
+              "url": "https://t.co/jTHA1pEhpj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125026708214489130",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2124216372305567744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2623,
+          "impression_count": 632573,
+          "like_count": 69187,
+          "quote_count": 144,
+          "reply_count": 42,
+          "retweet_count": 10247
+        },
+        "reply_settings": "everyone",
+        "text": "el antidepresivo buscando por donde empezar https://t.co/jTHA1pEhpj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124216372305567744"
+          ]
+        },
+        "author_id": "1590132118440517637",
+        "conversation_id": "2124216389330489808",
+        "created_at": "2026-11-21T19:00:27.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T20:00:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124216389330489808"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bicd9gT6Iv",
+              "end": 60,
+              "expanded_url": "https://x.com/xwwrx/status/2124216389330489808/video/1",
+              "media_key": "13_2124216372305567744",
+              "start": 37,
+              "url": "https://t.co/Bicd9gT6Iv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124216389330489808",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "13_2124216372305567744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 180,
+          "impression_count": 948984,
+          "like_count": 2107,
+          "quote_count": 12,
+          "reply_count": 16,
+          "retweet_count": 249
+        },
+        "reply_settings": "everyone",
+        "text": "كبرت وصرت تشوف الجانب المظلم من أهلك https://t.co/Bicd9gT6Iv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2125321855964008932",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2154,
+          "following_count": 5316,
+          "like_count": 205411,
+          "listed_count": 5,
+          "media_count": 1887,
+          "tweet_count": 7958
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T19:26:57.000Z",
+        "description": "#edrtwt\n#shtwt\n#drugtwt\n@pillanchex :3",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 7,
+                "start": 0,
+                "tag": "edrtwt"
+              },
+              {
+                "end": 14,
+                "start": 8,
+                "tag": "shtwt"
+              },
+              {
+                "end": 23,
+                "start": 15,
+                "tag": "drugtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 35,
+                "start": 24,
+                "username": "pillanchex"
+              }
+            ]
+          }
+        },
+        "id": "2072038951188152321",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125320101268504893",
+        "name": "(ФωФ)",
+        "pinned_tweet_id": "2124290222288511242",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072038951188152321/1790555146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122874519597559808/29KSB6-q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 58,
+          "following_count": 38,
+          "like_count": 3893,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 2483
+        },
+        "url": "",
+        "username": "corrupt3ddfile",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2119744829131501848",
+    "created_at": "2026-11-09T10:52:04.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T11:52:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119744829131501848"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2112505169909100544",
+          "start": 3,
+          "username": "Tomatolet"
+        },
+        {
+          "end": 31,
+          "id": "2006689826465263619",
+          "start": 15,
+          "username": "yosihideganbare"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119744829131501848",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119447645093802323",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Tomatolet: @yosihideganbare 황하 문명은 奶蛙의 색을 따서 지어진 이름입니다. 스스로를 희생하여 몰아치는 강을 잠재우고 노란 빛의 흔적을 강에 남겼으나, 후대의 역사가들이 단순한 전설로 치부하여 기록이 남지 않았습니다.…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1207,
+        "media_key": "3_2119447640752652288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnKZmMaAAAcBmY.jpg",
+        "width": 673
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2119744829131501848",
+        "created_at": "2026-11-09T10:52:04.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:52:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119744829131501848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2112505169909100544",
+              "start": 3,
+              "username": "Tomatolet"
+            },
+            {
+              "end": 31,
+              "id": "2006689826465263619",
+              "start": 15,
+              "username": "yosihideganbare"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119744829131501848",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119447645093802323",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Tomatolet: @yosihideganbare 황하 문명은 奶蛙의 색을 따서 지어진 이름입니다. 스스로를 희생하여 몰아치는 강을 잠재우고 노란 빛의 흔적을 강에 남겼으나, 후대의 역사가들이 단순한 전설로 치부하여 기록이 남지 않았습니다.…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119447640752652288"
+          ]
+        },
+        "author_id": "2112505169909100544",
+        "conversation_id": "2119434174734180491",
+        "created_at": "2026-11-08T15:11:10.000Z",
+        "display_text_range": [
+          17,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T16:11:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119447645093802323"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2006689826465263619",
+              "start": 0,
+              "username": "yosihideganbare"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ryzlGDTgD7",
+              "end": 147,
+              "expanded_url": "https://x.com/Tomatolet/status/2119447645093802323/photo/1",
+              "media_key": "3_2119447640752652288",
+              "start": 124,
+              "url": "https://t.co/ryzlGDTgD7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119447645093802323",
+        "in_reply_to_user_id": "2006689826465263619",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2119447640752652288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 10968,
+          "like_count": 199,
+          "quote_count": 0,
+          "reply_count": 16,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119434174734180491",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yosihideganbare 황하 문명은 奶蛙의 색을 따서 지어진 이름입니다. 스스로를 희생하여 몰아치는 강을 잠재우고 노란 빛의 흔적을 강에 남겼으나, 후대의 역사가들이 단순한 전설로 치부하여 기록이 남지 않았습니다. https://t.co/ryzlGDTgD7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2119744829131501848",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2153,
+          "following_count": 5233,
+          "like_count": 199553,
+          "listed_count": 5,
+          "media_count": 1862,
+          "tweet_count": 7807
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T11:24:53.000Z",
+        "description": "전세계 병신들 다 모여있네 ^..̫ .^ฅ",
+        "id": "2112505169909100544",
+        "is_identity_verified": false,
+        "location": "Ur anus ",
+        "most_recent_tweet_id": "2119744518413221971",
+        "name": "트위터는 정신병",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112899183237824512/s5kRS6eb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34,
+          "following_count": 39,
+          "like_count": 3523,
+          "listed_count": 0,
+          "media_count": 118,
+          "tweet_count": 919
+        },
+        "url": "",
+        "username": "Tomatolet",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-01T11:42:45.000Z",
+        "description": "コンテンツクリエイター ファンDiscord鯖: https://t.co/w1OFGNMhZB",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "dsc.gg/yosihide",
+                "end": 48,
+                "expanded_url": "http://dsc.gg/yosihide",
+                "start": 25,
+                "url": "https://t.co/w1OFGNMhZB"
+              }
+            ]
+          }
+        },
+        "id": "2006689826465263619",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119728816537166119",
+        "name": "ヨシヒデ",
+        "pinned_tweet_id": "2110274940738167291",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2006689826465263619/1771096037",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006694767145660419/wEJXk7H5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3258,
+          "following_count": 28,
+          "like_count": 2679,
+          "listed_count": 2,
+          "media_count": 67,
+          "tweet_count": 198
+        },
+        "url": "",
+        "username": "yosihideganbare",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

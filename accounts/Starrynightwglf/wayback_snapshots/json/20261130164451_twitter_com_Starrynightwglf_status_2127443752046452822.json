@@ -1,0 +1,711 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2127386919436754944"
+      ],
+      "media_source_tweet_id": [
+        "2127387090295951761"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2127443752046452822",
+    "created_at": "2026-11-30T16:44:51.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T17:44:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127443752046452822"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1878227051108331520",
+          "start": 3,
+          "username": "nassencore"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JV1ncHeuRW",
+          "end": 58,
+          "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/1",
+          "media_key": "16_2127386919436754944",
+          "start": 35,
+          "url": "https://t.co/JV1ncHeuRW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127443752046452822",
+    "lang": "fr",
+    "media_metadata": [
+      {
+        "media_key": "16_2127386919436754944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 647
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127387090295951761",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nassencore: Tenez c'est cadeau https://t.co/JV1ncHeuRW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 240,
+        "media_key": "16_2127386919436754944",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_IcDXIAAGTpB.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_IcDXIAAGTpB.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 240,
+        "media_key": "16_2127386930870394880",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_JGpWoAA-2M9.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_JGpWoAA-2M9.mp4"
+          }
+        ],
+        "width": 258
+      },
+      {
+        "height": 240,
+        "media_key": "16_2127386940974514176",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_JsSXQAAEdeW.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_JsSXQAAEdeW.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 240,
+        "media_key": "16_2127386955088338945",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_Kg3XIAE9mJl.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_Kg3XIAE9mJl.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 240,
+        "media_key": "16_2127386966408757248",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_LLCXAAAm3z1.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_LLCXAAAm3z1.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 352,
+        "media_key": "16_2127386976382820352",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_LwMXIAAU8jj.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_LwMXIAAU8jj.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 320,
+        "media_key": "16_2127386988256940032",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_McbX0AAR58s.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_McbX0AAR58s.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 240,
+        "media_key": "16_2127387002563596289",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_NRuWEAEe4A-.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_NRuWEAEe4A-.mp4"
+          }
+        ],
+        "width": 332
+      },
+      {
+        "height": 568,
+        "media_key": "16_2127387013380718592",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_N6BWQAAVw_M.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_N6BWQAAVw_M.mp4"
+          }
+        ],
+        "width": 320
+      },
+      {
+        "height": 240,
+        "media_key": "16_2127387025267433472",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_OmTXIAAD6hF.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_OmTXIAAD6hF.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 154,
+        "media_key": "16_2127387036021563392",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_POXWIAA05bf.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_POXWIAA05bf.mp4"
+          }
+        ],
+        "width": 154
+      },
+      {
+        "height": 292,
+        "media_key": "16_2127387046683533312",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_P2FW4AA-ub_.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_P2FW4AA-ub_.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 240,
+        "media_key": "16_2127387057433583616",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_QeIXoAANMUb.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_QeIXoAANMUb.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 246,
+        "media_key": "16_2127387067546009600",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_RDzXAAAyv_-.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_RDzXAAAyv_-.mp4"
+          }
+        ],
+        "width": 240
+      },
+      {
+        "height": 154,
+        "media_key": "16_2127387076702109696",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYX_Rl6WAAAVjlz.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYX_Rl6WAAAVjlz.mp4"
+          }
+        ],
+        "width": 154
+      },
+      {
+        "height": 951,
+        "media_key": "3_2127387086269358080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYX_SJjWoAAcF7x.jpg",
+        "width": 951
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2127386919436754944"
+          ],
+          "media_source_tweet_id": [
+            "2127387090295951761"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2127443752046452822",
+        "created_at": "2026-11-30T16:44:51.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:44:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127443752046452822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1878227051108331520",
+              "start": 3,
+              "username": "nassencore"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 58,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/1",
+              "media_key": "16_2127386919436754944",
+              "start": 35,
+              "url": "https://t.co/JV1ncHeuRW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127443752046452822",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "16_2127386919436754944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 647
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127387090295951761",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nassencore: Tenez c'est cadeau https://t.co/JV1ncHeuRW"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2127386919436754944",
+            "16_2127386930870394880",
+            "16_2127386940974514176",
+            "16_2127386955088338945",
+            "16_2127386966408757248",
+            "16_2127386976382820352",
+            "16_2127386988256940032",
+            "16_2127387002563596289",
+            "16_2127387013380718592",
+            "16_2127387025267433472",
+            "16_2127387036021563392",
+            "16_2127387046683533312",
+            "16_2127387057433583616",
+            "16_2127387067546009600",
+            "16_2127387076702109696",
+            "3_2127387086269358080"
+          ]
+        },
+        "author_id": "1878227051108331520",
+        "conversation_id": "2127387090295951761",
+        "created_at": "2026-11-30T12:59:41.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:59:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127387090295951761"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/1",
+              "media_key": "16_2127386919436754944",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/2",
+              "media_key": "16_2127386930870394880",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/3",
+              "media_key": "16_2127386940974514176",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/4",
+              "media_key": "16_2127386955088338945",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/5",
+              "media_key": "16_2127386966408757248",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/6",
+              "media_key": "16_2127386976382820352",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/7",
+              "media_key": "16_2127386988256940032",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/8",
+              "media_key": "16_2127387002563596289",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/9",
+              "media_key": "16_2127387013380718592",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/10",
+              "media_key": "16_2127387025267433472",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/11",
+              "media_key": "16_2127387036021563392",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/12",
+              "media_key": "16_2127387046683533312",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/13",
+              "media_key": "16_2127387057433583616",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/14",
+              "media_key": "16_2127387067546009600",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/15",
+              "media_key": "16_2127387076702109696",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            },
+            {
+              "display_url": "pic.x.com/JV1ncHeuRW",
+              "end": 42,
+              "expanded_url": "https://x.com/nassencore/status/2127387090295951761/photo/16",
+              "media_key": "3_2127387086269358080",
+              "start": 19,
+              "url": "https://t.co/JV1ncHeuRW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127387090295951761",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "16_2127386919436754944"
+          },
+          {
+            "media_key": "16_2127386930870394880"
+          },
+          {
+            "media_key": "16_2127386940974514176"
+          },
+          {
+            "media_key": "16_2127386955088338945"
+          },
+          {
+            "media_key": "16_2127386966408757248"
+          },
+          {
+            "media_key": "16_2127386976382820352"
+          },
+          {
+            "media_key": "16_2127386988256940032"
+          },
+          {
+            "media_key": "16_2127387002563596289"
+          },
+          {
+            "media_key": "16_2127387013380718592"
+          },
+          {
+            "media_key": "16_2127387025267433472"
+          },
+          {
+            "media_key": "16_2127387036021563392"
+          },
+          {
+            "media_key": "16_2127387046683533312"
+          },
+          {
+            "media_key": "16_2127387057433583616"
+          },
+          {
+            "media_key": "16_2127387067546009600"
+          },
+          {
+            "media_key": "16_2127387076702109696"
+          },
+          {
+            "media_key": "3_2127387086269358080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4288,
+          "impression_count": 276879,
+          "like_count": 7762,
+          "quote_count": 148,
+          "reply_count": 92,
+          "retweet_count": 647
+        },
+        "reply_settings": "everyone",
+        "text": "Tenez c'est cadeau https://t.co/JV1ncHeuRW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2127443752046452822",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2150,
+          "following_count": 5333,
+          "like_count": 207691,
+          "listed_count": 5,
+          "media_count": 1899,
+          "tweet_count": 8021
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-11T23:47:01.000Z",
+        "description": "blessed - 22",
+        "id": "1878227051108331520",
+        "is_identity_verified": false,
+        "location": "Lyon",
+        "most_recent_tweet_id": "2127443145109451230",
+        "name": "✯",
+        "pinned_tweet_id": "2078268096888840410",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878227051108331520/1794302987",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123401805673418752/deTEzs6Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 131,
+          "like_count": 7435,
+          "listed_count": 0,
+          "media_count": 716,
+          "tweet_count": 2936
+        },
+        "url": "",
+        "username": "nassencore",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

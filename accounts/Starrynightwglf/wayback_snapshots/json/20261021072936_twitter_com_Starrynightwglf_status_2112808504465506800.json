@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2112567553243627762",
+    "created_at": "2026-10-21T07:29:36.000Z",
+    "display_text_range": [
+      13,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T08:29:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112808504465506800"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1788860050087530496",
+          "start": 0,
+          "username": "iwishuagain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112808504465506800",
+    "in_reply_to_user_id": "1788860050087530496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112567553243627762",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@iwishuagain 谷歌账号是日区的会被赶回来吗😶"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112567529319354368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFY-Z0a0AAbpQ_.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112567529369681920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFY-aAawAAxbqV.jpg",
+        "width": 1001
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2112567553243627762",
+        "created_at": "2026-10-21T07:29:36.000Z",
+        "display_text_range": [
+          13,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T08:29:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112808504465506800"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1788860050087530496",
+              "start": 0,
+              "username": "iwishuagain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112808504465506800",
+        "in_reply_to_user_id": "1788860050087530496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112567553243627762",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iwishuagain 谷歌账号是日区的会被赶回来吗😶"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112567529319354368",
+            "3_2112567529369681920"
+          ]
+        },
+        "author_id": "1788860050087530496",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2112567553243627762",
+        "created_at": "2026-10-20T15:32:08.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T16:32:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112567553243627762"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "one.google.com/ai-student",
+              "end": 61,
+              "expanded_url": "https://one.google.com/ai-student",
+              "start": 38,
+              "status": 200,
+              "title": "Sign in - Google Accounts",
+              "unwound_url": "https://accounts.google.com/v3/signin/identifier?continue=https://one.google.com/ai-student&followup=https://one.google.com/ai-student&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1647509785:1792437169466867",
+              "url": "https://t.co/wbnnHDgj3D"
+            },
+            {
+              "display_url": "pic.x.com/Q6nVIuuHpK",
+              "end": 85,
+              "expanded_url": "https://x.com/iwishuagain/status/2112567553243627762/photo/1",
+              "media_key": "3_2112567529319354368",
+              "start": 62,
+              "url": "https://t.co/Q6nVIuuHpK"
+            },
+            {
+              "display_url": "pic.x.com/Q6nVIuuHpK",
+              "end": 85,
+              "expanded_url": "https://x.com/iwishuagain/status/2112567553243627762/photo/1",
+              "media_key": "3_2112567529369681920",
+              "start": 62,
+              "url": "https://t.co/Q6nVIuuHpK"
+            },
+            {
+              "display_url": "x.com/xiao742829/sta…",
+              "end": 109,
+              "expanded_url": "https://twitter.com/xiao742829/status/2112007360185274424",
+              "start": 86,
+              "url": "https://t.co/y1ze3hMoUE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112567553243627762",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112567529319354368"
+          },
+          {
+            "media_key": "3_2112567529369681920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "one.google.com/ai-student",
+                "end": 61,
+                "expanded_url": "https://one.google.com/ai-student",
+                "start": 38,
+                "url": "https://t.co/1sJKk4qJIR"
+              }
+            ]
+          },
+          "text": "如果你是大学生，就没这么麻烦！也完全没有风控，完全真实的信息！\n你只需要打开https://t.co/1sJKk4qJIR 点击获取，地区选择台湾，填上你的学校，上传学信网截图，等待审核就好了！实测通过率100%，证明官方是完全认同这种方法的！关于学校，有人说很多学校没有，不过我帮朋友开了很多次他们基本都是些双非特别冷门的学校也都有的。关于这12个月过期了怎么办，再重复一遍呗！"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 23587,
+          "like_count": 76,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112007360185274424",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果你是大学生，就没这么麻烦！也完全没有风控，完全真实的信息！\n你只需要打开https://t.co/wbnnHDgj3D https://t.co/Q6nVIuuHpK https://t.co/y1ze3hMoUE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2112808504465506800",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2156,
+          "following_count": 5137,
+          "like_count": 191688,
+          "listed_count": 5,
+          "media_count": 1830,
+          "tweet_count": 7673
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-10T09:14:14.000Z",
+        "description": "世界数字游民 \n各种银行卡 u卡集卡癖 美股/基金\n这是穷哥们频道\n欢迎大家关注互相交流",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shop.faly.xyz",
+                "end": 23,
+                "expanded_url": "http://shop.faly.xyz",
+                "start": 0,
+                "url": "https://t.co/pMtchpoX70"
+              }
+            ]
+          }
+        },
+        "id": "1788860050087530496",
+        "is_identity_verified": false,
+        "location": "小盈的小店👉",
+        "most_recent_tweet_id": "2112800939476144267",
+        "name": "Falitata",
+        "pinned_tweet_id": "2111676402575851906",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788860050087530496/1791647707",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104938622856339456/EGTM2lYO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4288,
+          "following_count": 3445,
+          "like_count": 3596,
+          "listed_count": 1,
+          "media_count": 174,
+          "tweet_count": 3811
+        },
+        "url": "https://t.co/pMtchpoX70",
+        "username": "iwishuagain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2133160240980103168"
+      ],
+      "media_source_tweet_id": [
+        "2133160576377561386"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2133195366149537948",
+    "created_at": "2026-12-16T13:39:42.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T14:39:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133195366149537948"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 51,
+          "start": 47,
+          "tag": "胡锦涛"
+        },
+        {
+          "end": 64,
+          "start": 52,
+          "tag": "胡锦涛1221生日快乐"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2014100325142241283",
+          "start": 3,
+          "username": "1221sakita_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7YdrrexRLq",
+          "end": 88,
+          "expanded_url": "https://x.com/1221sakita_/status/2133160576377561386/video/1",
+          "media_key": "13_2133160240980103168",
+          "start": 65,
+          "url": "https://t.co/7YdrrexRLq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133195366149537948",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2133160240980103168"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 43
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133160576377561386",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1221sakita_: 【胡锦涛个人向】\n\n“一位在合适的时间点出现的合适之人”\n\n#胡锦涛 #胡锦涛1221生日快乐 https://t.co/7YdrrexRLq"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 264833,
+        "height": 720,
+        "media_key": "13_2133160240980103168",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133160240980103168/img/4HTzlIFlkV_yoI1M.jpg",
+        "public_metrics": {
+          "view_count": 6920
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133160240980103168/vid/avc1/480x270/R4Q-wBC47T-BoVNG.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133160240980103168/vid/avc1/640x360/KLblqrrCH3YEohVF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2133160240980103168/vid/avc1/1280x720/2K4ta0cJ4Gw5U0Eg.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2133160240980103168/pl/Gd4aC1dJ8fPsFYAS.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133160240980103168"
+          ],
+          "media_source_tweet_id": [
+            "2133160576377561386"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133195366149537948",
+        "created_at": "2026-12-16T13:39:42.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T14:39:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133195366149537948"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 51,
+              "start": 47,
+              "tag": "胡锦涛"
+            },
+            {
+              "end": 64,
+              "start": 52,
+              "tag": "胡锦涛1221生日快乐"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2014100325142241283",
+              "start": 3,
+              "username": "1221sakita_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7YdrrexRLq",
+              "end": 88,
+              "expanded_url": "https://x.com/1221sakita_/status/2133160576377561386/video/1",
+              "media_key": "13_2133160240980103168",
+              "start": 65,
+              "url": "https://t.co/7YdrrexRLq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133195366149537948",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133160240980103168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 43
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133160576377561386",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1221sakita_: 【胡锦涛个人向】\n\n“一位在合适的时间点出现的合适之人”\n\n#胡锦涛 #胡锦涛1221生日快乐 https://t.co/7YdrrexRLq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2133160240980103168"
+          ]
+        },
+        "author_id": "2014100325142241283",
+        "conversation_id": "2133160576377561386",
+        "created_at": "2026-12-16T11:21:28.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T12:21:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133160576377561386"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 30,
+              "tag": "胡锦涛"
+            },
+            {
+              "end": 47,
+              "start": 35,
+              "tag": "胡锦涛1221生日快乐"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7YdrrexRLq",
+              "end": 71,
+              "expanded_url": "https://x.com/1221sakita_/status/2133160576377561386/video/1",
+              "media_key": "13_2133160240980103168",
+              "start": 48,
+              "url": "https://t.co/7YdrrexRLq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133160576377561386",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2133160240980103168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 129,
+          "impression_count": 16426,
+          "like_count": 406,
+          "quote_count": 5,
+          "reply_count": 17,
+          "retweet_count": 43
+        },
+        "reply_settings": "everyone",
+        "text": "【胡锦涛个人向】\n\n“一位在合适的时间点出现的合适之人”\n\n#胡锦涛 #胡锦涛1221生日快乐 https://t.co/7YdrrexRLq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2133195366149537948",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2138,
+          "following_count": 5337,
+          "like_count": 210304,
+          "listed_count": 5,
+          "media_count": 1918,
+          "tweet_count": 8095
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-21T22:18:42.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@sakita_1221?s…",
+                "end": 23,
+                "expanded_url": "https://youtube.com/@sakita_1221?si=M5ferqLo3PuNcsYR",
+                "start": 0,
+                "url": "https://t.co/KO5YJSzNjC"
+              }
+            ]
+          }
+        },
+        "id": "2014100325142241283",
+        "is_identity_verified": false,
+        "location": "多兒巷一號",
+        "most_recent_tweet_id": "2133187110656217393",
+        "name": "sakita1221",
+        "pinned_tweet_id": "2119760840064950574",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2014100325142241283/1794225402",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119746783689723904/BA6oohb3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 634,
+          "following_count": 179,
+          "like_count": 395,
+          "listed_count": 1,
+          "media_count": 13,
+          "tweet_count": 86
+        },
+        "url": "https://t.co/KO5YJSzNjC",
+        "username": "1221sakita_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

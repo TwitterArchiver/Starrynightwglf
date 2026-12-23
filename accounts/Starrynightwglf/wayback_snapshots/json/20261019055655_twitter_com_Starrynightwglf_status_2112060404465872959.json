@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111662196602359808"
+      ],
+      "media_source_tweet_id": [
+        "2111662293079761324"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2112060404465872959",
+    "created_at": "2026-10-19T05:56:55.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T06:56:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112060404465872959"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 35,
+          "start": 31,
+          "tag": "胡锦涛"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2107697076243156992",
+          "start": 3,
+          "username": "hjtnbTVT"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JeOKCBTk0b",
+          "end": 59,
+          "expanded_url": "https://x.com/hjtnbTVT/status/2111662293079761324/video/1",
+          "media_key": "13_2111662196602359808",
+          "start": 36,
+          "url": "https://t.co/JeOKCBTk0b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112060404465872959",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2111662196602359808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111662293079761324",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hjtnbTVT: 黑头发熬成白发，原来只需要十年🥹\n#胡锦涛 https://t.co/JeOKCBTk0b"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 27120,
+        "height": 720,
+        "media_key": "13_2111662196602359808",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111662196602359808/img/DYdFOlA8QmqIIZJ9.jpg",
+        "public_metrics": {
+          "view_count": 43950
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111662196602359808/vid/avc1/480x270/7K0jTGkL-aDzBT1a.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111662196602359808/vid/avc1/640x360/rS83mySmxGbGTWtF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111662196602359808/vid/avc1/1280x720/qnsR2f0iEp_-jH3Y.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111662196602359808/pl/FeLLyPQNJNcIgRlv.m3u8?v=891"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111662196602359808"
+          ],
+          "media_source_tweet_id": [
+            "2111662293079761324"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2112060404465872959",
+        "created_at": "2026-10-19T05:56:55.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T06:56:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112060404465872959"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 31,
+              "tag": "胡锦涛"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2107697076243156992",
+              "start": 3,
+              "username": "hjtnbTVT"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JeOKCBTk0b",
+              "end": 59,
+              "expanded_url": "https://x.com/hjtnbTVT/status/2111662293079761324/video/1",
+              "media_key": "13_2111662196602359808",
+              "start": 36,
+              "url": "https://t.co/JeOKCBTk0b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112060404465872959",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111662196602359808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111662293079761324",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hjtnbTVT: 黑头发熬成白发，原来只需要十年🥹\n#胡锦涛 https://t.co/JeOKCBTk0b"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111662196602359808"
+          ]
+        },
+        "author_id": "2107697076243156992",
+        "conversation_id": "2111662293079761324",
+        "created_at": "2026-10-18T03:34:58.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T04:34:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111662293079761324"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 17,
+              "tag": "胡锦涛"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JeOKCBTk0b",
+              "end": 45,
+              "expanded_url": "https://x.com/hjtnbTVT/status/2111662293079761324/video/1",
+              "media_key": "13_2111662196602359808",
+              "start": 22,
+              "url": "https://t.co/JeOKCBTk0b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111662293079761324",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111662196602359808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 60181,
+          "like_count": 519,
+          "quote_count": 2,
+          "reply_count": 18,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "黑头发熬成白发，原来只需要十年🥹\n#胡锦涛 https://t.co/JeOKCBTk0b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2112060404465872959",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2156,
+          "following_count": 5113,
+          "like_count": 190495,
+          "listed_count": 5,
+          "media_count": 1830,
+          "tweet_count": 7662
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T04:59:31.000Z",
+        "description": "🍑粉不讨论任何关于政治内容只喜欢🍑",
+        "id": "2107697076243156992",
+        "is_identity_verified": false,
+        "location": "爱🍑TV",
+        "most_recent_tweet_id": "2111861500390658245",
+        "name": "小胡没烦恼",
+        "pinned_tweet_id": "2110418073656398307",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107697076243156992/1791814240",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109648615564279808/m_E9uX9O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 37,
+          "like_count": 116,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 29
+        },
+        "url": "",
+        "username": "hjtnbTVT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2111503706000867499",
+    "created_at": "2026-10-17T17:04:48.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:04:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111503706000867499"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2052176855210524672",
+          "start": 3,
+          "username": "bubbleunoffical"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111503706000867499",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 131
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111237393567383799",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bubbleunoffical: AI泡沫是由特朗普错误发动，被黄、达、奥、马错误利用的运动"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2111503706000867499",
+        "created_at": "2026-10-17T17:04:48.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:04:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111503706000867499"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2052176855210524672",
+              "start": 3,
+              "username": "bubbleunoffical"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111503706000867499",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 131
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111237393567383799",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bubbleunoffical: AI泡沫是由特朗普错误发动，被黄、达、奥、马错误利用的运动"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052176855210524672",
+        "conversation_id": "2111237393567383799",
+        "created_at": "2026-10-16T23:26:34.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T00:26:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111237393567383799"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111237393567383799",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 276,
+          "impression_count": 172105,
+          "like_count": 2086,
+          "quote_count": 17,
+          "reply_count": 113,
+          "retweet_count": 131
+        },
+        "reply_settings": "everyone",
+        "text": "AI泡沫是由特朗普错误发动，被黄、达、奥、马错误利用的运动"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2111503706000867499",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2155,
+          "following_count": 5104,
+          "like_count": 189696,
+          "listed_count": 5,
+          "media_count": 1829,
+          "tweet_count": 7652
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-07T00:01:17.000Z",
+        "description": "我就是个臭发推特的\n不参与互联网大乱斗",
+        "id": "2052176855210524672",
+        "is_identity_verified": false,
+        "location": "Vancouver",
+        "most_recent_tweet_id": "2111463088373600758",
+        "name": "Bubble Trader",
+        "pinned_tweet_id": "2099586198515888425",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052176855210524672/1778112235",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052849531801436160/xheGQOLp_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6008,
+          "following_count": 82,
+          "like_count": 12,
+          "listed_count": 153,
+          "media_count": 24,
+          "tweet_count": 164
+        },
+        "url": "",
+        "username": "bubbleunoffical",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

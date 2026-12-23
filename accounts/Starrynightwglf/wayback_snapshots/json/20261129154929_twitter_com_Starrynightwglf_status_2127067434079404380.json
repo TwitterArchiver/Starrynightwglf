@@ -1,0 +1,514 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_1971498599466070018"
+      ],
+      "media_source_tweet_id": [
+        "1971504992109691373"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1310987643765678083",
+          "name": "Genshin Impact"
+        }
+      }
+    ],
+    "conversation_id": "2127067434079404380",
+    "created_at": "2026-11-29T15:49:29.000Z",
+    "display_text_range": [
+      0,
+      94
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T16:49:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127067434079404380"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 55,
+          "start": 52,
+          "tag": "原神"
+        },
+        {
+          "end": 70,
+          "start": 56,
+          "tag": "GenshinImpact"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "751479172774686721",
+          "start": 3,
+          "username": "mimisuke37"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6E2vjNkurD",
+          "end": 94,
+          "expanded_url": "https://x.com/mimisuke37/status/1971504992109691373/photo/1",
+          "media_key": "3_1971498599466070018",
+          "start": 71,
+          "url": "https://t.co/6E2vjNkurD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127067434079404380",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_1971498599466070018"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1040
+    },
+    "referenced_tweets": [
+      {
+        "id": "1971504992109691373",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mimisuke37: こちらのナド・クライFAを描かせていただきました！\n今後が楽しみだ～✨\n#原神 #GenshinImpact https://t.co/6E2vjNkurD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_1971498599466070018",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/G1wrh-Ba8AIp-S1.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1971498599466070018"
+          ],
+          "media_source_tweet_id": [
+            "1971504992109691373"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "2127067434079404380",
+        "created_at": "2026-11-29T15:49:29.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:49:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127067434079404380"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 55,
+              "start": 52,
+              "tag": "原神"
+            },
+            {
+              "end": 70,
+              "start": 56,
+              "tag": "GenshinImpact"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "751479172774686721",
+              "start": 3,
+              "username": "mimisuke37"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6E2vjNkurD",
+              "end": 94,
+              "expanded_url": "https://x.com/mimisuke37/status/1971504992109691373/photo/1",
+              "media_key": "3_1971498599466070018",
+              "start": 71,
+              "url": "https://t.co/6E2vjNkurD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127067434079404380",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_1971498599466070018"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1040
+        },
+        "referenced_tweets": [
+          {
+            "id": "1971504992109691373",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mimisuke37: こちらのナド・クライFAを描かせていただきました！\n今後が楽しみだ～✨\n#原神 #GenshinImpact https://t.co/6E2vjNkurD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1971498599466070018"
+          ]
+        },
+        "author_id": "751479172774686721",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1310987643765678083",
+              "name": "Genshin Impact"
+            }
+          }
+        ],
+        "conversation_id": "1971504992109691373",
+        "created_at": "2025-09-26T09:19:53.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2025-09-26T10:19:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1971504992109691373"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 36,
+              "tag": "原神"
+            },
+            {
+              "end": 54,
+              "start": 40,
+              "tag": "GenshinImpact"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6E2vjNkurD",
+              "end": 78,
+              "expanded_url": "https://x.com/mimisuke37/status/1971504992109691373/photo/1",
+              "media_key": "3_1971498599466070018",
+              "start": 55,
+              "url": "https://t.co/6E2vjNkurD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1971504992109691373",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_1971498599466070018"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 645,
+          "impression_count": 174067,
+          "like_count": 9952,
+          "quote_count": 17,
+          "reply_count": 8,
+          "retweet_count": 1040
+        },
+        "reply_settings": "everyone",
+        "text": "こちらのナド・クライFAを描かせていただきました！\n今後が楽しみだ～✨\n#原神 #GenshinImpact https://t.co/6E2vjNkurD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2127067434079404380",
+        "name": "风🎐",
+        "pinned_tweet_id": "2125567140782870680",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119159395074613248/zoUjwGEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2151,
+          "following_count": 5332,
+          "like_count": 207356,
+          "listed_count": 5,
+          "media_count": 1897,
+          "tweet_count": 8015
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-08T18:12:51.000Z",
+        "description": "イラストレーター JP/EN ▪︎ work→𝙢𝙞𝙢𝙞𝟯𝟳𝙨𝙪𝙠𝙚@𝙜𝙢𝙖𝙞𝙡.𝙘𝙤𝙢 ▪︎ reuploading, altering, & AI learning is prohibited. ▪︎ https://t.co/9b2ehE1DpV",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@mimisuke37",
+                "end": 125,
+                "expanded_url": "https://skeb.jp/@mimisuke37",
+                "start": 102,
+                "url": "https://t.co/9b2ehE1DpV"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/mimisuke37",
+                "end": 23,
+                "expanded_url": "https://lit.link/mimisuke37",
+                "start": 0,
+                "url": "https://t.co/Z1l2cQk3Ic"
+              }
+            ]
+          }
+        },
+        "id": "751479172774686721",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127025038377553943",
+        "name": "みみ助➡️C109(火)東7 H20a",
+        "pinned_tweet_id": "2126972042104992097",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/751479172774686721/1697526451",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029097565632020480/T5BxvkV4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16335,
+          "following_count": 151,
+          "like_count": 13790,
+          "listed_count": 97,
+          "media_count": 333,
+          "tweet_count": 8772
+        },
+        "url": "https://t.co/Z1l2cQk3Ic",
+        "username": "mimisuke37",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

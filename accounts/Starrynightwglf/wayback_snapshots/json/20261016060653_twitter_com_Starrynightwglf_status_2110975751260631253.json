@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109317756529315840"
+      ],
+      "media_source_tweet_id": [
+        "2110861022340981095"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2110975751260631253",
+    "created_at": "2026-10-16T06:06:53.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T07:06:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110975751260631253"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1446057563561152512",
+          "start": 3,
+          "username": "Luna11054"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/s45ECGx93F",
+          "end": 51,
+          "expanded_url": "https://x.com/Luna11054/status/2110861022340981095/photo/1",
+          "media_key": "3_2109317756529315840",
+          "start": 28,
+          "url": "https://t.co/s45ECGx93F"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110975751260631253",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109317756529315840"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 57
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110861022340981095",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Luna11054: 擬態するGeminiたん https://t.co/s45ECGx93F"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 800,
+        "media_key": "3_2109317756529315840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUXNUuxakAAjZdc.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109317756529315840"
+          ],
+          "media_source_tweet_id": [
+            "2110861022340981095"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2110975751260631253",
+        "created_at": "2026-10-16T06:06:53.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T07:06:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110975751260631253"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1446057563561152512",
+              "start": 3,
+              "username": "Luna11054"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/s45ECGx93F",
+              "end": 51,
+              "expanded_url": "https://x.com/Luna11054/status/2110861022340981095/photo/1",
+              "media_key": "3_2109317756529315840",
+              "start": 28,
+              "url": "https://t.co/s45ECGx93F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110975751260631253",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109317756529315840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 57
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110861022340981095",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Luna11054: 擬態するGeminiたん https://t.co/s45ECGx93F"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109317756529315840"
+          ]
+        },
+        "author_id": "1446057563561152512",
+        "conversation_id": "2110861022340981095",
+        "created_at": "2026-10-15T22:31:00.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T23:31:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110861022340981095"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/s45ECGx93F",
+              "end": 36,
+              "expanded_url": "https://x.com/Luna11054/status/2110861022340981095/photo/1",
+              "media_key": "3_2109317756529315840",
+              "start": 13,
+              "url": "https://t.co/s45ECGx93F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110861022340981095",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109317756529315840"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 12836,
+          "like_count": 822,
+          "quote_count": 4,
+          "reply_count": 5,
+          "retweet_count": 57
+        },
+        "reply_settings": "everyone",
+        "text": "擬態するGeminiたん https://t.co/s45ECGx93F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2110975751260631253",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2149,
+          "following_count": 5100,
+          "like_count": 189155,
+          "listed_count": 5,
+          "media_count": 1827,
+          "tweet_count": 7646
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-07T10:19:45.000Z",
+        "description": "イラスト/動画/ゲーム/ルース/株式投資（日本株個別メイン+米株+インデックス投信）。老後まで2.5億維持が目標。本業は医薬品の臨床開発★最近はAIの擬人化がブーム/Gemini推し。 Clip Studio Paint/Canva/GPT-image2.5.(Geminiたんは私の作った非公式キャラだよ)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/luna_11054",
+                "end": 23,
+                "expanded_url": "https://note.com/luna_11054",
+                "start": 0,
+                "url": "https://t.co/yfq9r5sbBV"
+              }
+            ]
+          }
+        },
+        "id": "1446057563561152512",
+        "is_identity_verified": false,
+        "location": "プレイ中のゲーム:TpF3/FEH",
+        "most_recent_tweet_id": "2110963813537517945",
+        "name": "るな @イラスト/ルース収集",
+        "pinned_tweet_id": "2106331677102600357",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1446057563561152512/1790308299",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092978830545993728/fWGErsN8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47800,
+          "following_count": 681,
+          "like_count": 224048,
+          "listed_count": 285,
+          "media_count": 5084,
+          "tweet_count": 40211
+        },
+        "url": "https://t.co/yfq9r5sbBV",
+        "username": "Luna11054",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

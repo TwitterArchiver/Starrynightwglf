@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2110670290741342208"
+      ],
+      "media_source_tweet_id": [
+        "2110670420806615478"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "conversation_id": "2110966199001423972",
+    "created_at": "2026-10-16T05:28:56.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T06:28:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110966199001423972"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2058178951416274945",
+          "start": 3,
+          "username": "hujintao1221"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/FI4fh5wKae",
+          "end": 107,
+          "expanded_url": "https://x.com/hujintao1221/status/2110670420806615478/video/1",
+          "media_key": "13_2110670290741342208",
+          "start": 84,
+          "url": "https://t.co/FI4fh5wKae"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110966199001423972",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2110670290741342208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110670420806615478",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @hujintao1221: 每天分享一个虎系帅哥——胡锦涛\n\n（抖音那个每天分享蒙系帅哥，我挑了一些觉得特别好看的照片，搞了个涛哥粉丝向的，耍起耍起耍起耍起） https://t.co/FI4fh5wKae"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 58501,
+        "height": 1920,
+        "media_key": "13_2110670290741342208",
+        "preview_image_url": "https://pbs.twimg.com/media/HUqbclIbEAIe-Jo.jpg",
+        "public_metrics": {
+          "view_count": 19107
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110670290741342208/vid/avc1/480x852/aoUZu09sE0Adagfx.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110670290741342208/vid/avc1/320x568/8KbolIlKYnZhGUUS.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2110670290741342208/pl/_8KELJeKQWf2wVwo.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110670290741342208/vid/avc1/1080x1920/h84rl05N8oSZjM1f.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2110670290741342208/vid/avc1/720x1280/eO6iIQiKcxI-f5-L.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110670290741342208"
+          ],
+          "media_source_tweet_id": [
+            "2110670420806615478"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "conversation_id": "2110966199001423972",
+        "created_at": "2026-10-16T05:28:56.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T06:28:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110966199001423972"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2058178951416274945",
+              "start": 3,
+              "username": "hujintao1221"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FI4fh5wKae",
+              "end": 107,
+              "expanded_url": "https://x.com/hujintao1221/status/2110670420806615478/video/1",
+              "media_key": "13_2110670290741342208",
+              "start": 84,
+              "url": "https://t.co/FI4fh5wKae"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110966199001423972",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110670290741342208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110670420806615478",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @hujintao1221: 每天分享一个虎系帅哥——胡锦涛\n\n（抖音那个每天分享蒙系帅哥，我挑了一些觉得特别好看的照片，搞了个涛哥粉丝向的，耍起耍起耍起耍起） https://t.co/FI4fh5wKae"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2110670290741342208"
+          ]
+        },
+        "author_id": "2058178951416274945",
+        "conversation_id": "2110670420806615478",
+        "created_at": "2026-10-15T09:53:37.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T10:53:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110670420806615478"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FI4fh5wKae",
+              "end": 89,
+              "expanded_url": "https://x.com/hujintao1221/status/2110670420806615478/video/1",
+              "media_key": "13_2110670290741342208",
+              "start": 66,
+              "url": "https://t.co/FI4fh5wKae"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110670420806615478",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2110670290741342208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 93,
+          "impression_count": 28739,
+          "like_count": 426,
+          "quote_count": 3,
+          "reply_count": 6,
+          "retweet_count": 22
+        },
+        "reply_settings": "other",
+        "text": "每天分享一个虎系帅哥——胡锦涛\n\n（抖音那个每天分享蒙系帅哥，我挑了一些觉得特别好看的照片，搞了个涛哥粉丝向的，耍起耍起耍起耍起） https://t.co/FI4fh5wKae"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2110966199001423972",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2148,
+          "following_count": 5100,
+          "like_count": 189136,
+          "listed_count": 5,
+          "media_count": 1827,
+          "tweet_count": 7645
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-23T13:31:56.000Z",
+        "description": "桃汁生产工厂果农，鲜榨桃汁，没小号。禁止在我的评论区里面提you know who",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "wanda.cn",
+                "end": 23,
+                "expanded_url": "http://www.wanda.cn",
+                "start": 0,
+                "url": "https://t.co/CL7UvLAtG1"
+              }
+            ]
+          }
+        },
+        "id": "2058178951416274945",
+        "is_identity_verified": false,
+        "location": "万达广场",
+        "most_recent_tweet_id": "2110949874850275756",
+        "name": "我在万达广场弹湖景桃",
+        "pinned_tweet_id": "2097261986958762225",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058178951416274945/1788778411",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103742368646344704/K0kBtxph_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3945,
+          "following_count": 165,
+          "like_count": 3664,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 615
+        },
+        "url": "https://t.co/CL7UvLAtG1",
+        "username": "hujintao1221",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

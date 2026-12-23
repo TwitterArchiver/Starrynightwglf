@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1563508655256850433",
+    "conversation_id": "2108795547578667359",
+    "created_at": "2026-10-10T16:36:11.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T17:36:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108959791670608209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1285101189378408453",
+          "start": 0,
+          "username": "LV99AKITSUKI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108959791670608209",
+    "in_reply_to_user_id": "1285101189378408453",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108795547578667359",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LV99AKITSUKI 夸张哦..."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1563508655256850433",
+        "conversation_id": "2108795547578667359",
+        "created_at": "2026-10-10T16:36:11.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T17:36:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108959791670608209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1285101189378408453",
+              "start": 0,
+              "username": "LV99AKITSUKI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108959791670608209",
+        "in_reply_to_user_id": "1285101189378408453",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108795547578667359",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LV99AKITSUKI 夸张哦..."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1285101189378408453",
+        "conversation_id": "2108795547578667359",
+        "created_at": "2026-10-10T05:43:32.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T06:43:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108795547578667359"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yuri_fair/stat…",
+              "end": 41,
+              "expanded_url": "https://twitter.com/yuri_fair/status/2108515680996012380",
+              "start": 18,
+              "url": "https://t.co/KZRm4Wp8vZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108795547578667359",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 13057,
+          "like_count": 180,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108515680996012380",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "10週年用AI作圖 真的假的啊⋯⋯ https://t.co/KZRm4Wp8vZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2108959791670608209",
+        "name": "风🎐",
+        "pinned_tweet_id": "2063200866472214724",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2153,
+          "following_count": 5063,
+          "like_count": 187877,
+          "listed_count": 5,
+          "media_count": 1822,
+          "tweet_count": 7626
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-20T06:36:21.000Z",
+        "description": "20代/喝酒不發推，發推不喝酒/如果妳喜歡百合, 我們就是朋友了/  推しは白雪巴👠⛓ 健屋花那💉💘/ 患者さん/ 駄犬ちゃん/ 医療従事者/ #百合好きさんと繋がりたい/ サブ垢@LV99KAGA/ 棉花糖放在這邊: https://t.co/kjgKwkjMcP",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 85,
+                "start": 72,
+                "tag": "百合好きさんと繋がりたい"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 99,
+                "start": 90,
+                "username": "LV99KAGA"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "reurl.cc/LW5N5L",
+                "end": 133,
+                "expanded_url": "https://reurl.cc/LW5N5L",
+                "start": 110,
+                "url": "https://t.co/kjgKwkjMcP"
+              }
+            ]
+          }
+        },
+        "id": "1285101189378408453",
+        "is_identity_verified": false,
+        "location": "Taichung City, Taiwan",
+        "most_recent_tweet_id": "2108936042393002078",
+        "name": "ベレス·Beleth💘👠",
+        "pinned_tweet_id": "1710302732240773171",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1285101189378408453/1696502073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034283985162182656/eUbuz_WU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 960,
+          "following_count": 352,
+          "like_count": 57019,
+          "listed_count": 3,
+          "media_count": 1713,
+          "tweet_count": 21436
+        },
+        "url": "",
+        "username": "LV99AKITSUKI",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

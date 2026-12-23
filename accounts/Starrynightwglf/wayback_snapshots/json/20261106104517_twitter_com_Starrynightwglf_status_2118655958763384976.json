@@ -1,0 +1,339 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118635477917892608"
+      ],
+      "media_source_tweet_id": [
+        "2118635498096800125"
+      ]
+    },
+    "author_id": "1563508655256850433",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118655958763384976",
+    "created_at": "2026-11-06T10:45:17.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T11:45:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118655958763384976"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 68,
+          "start": 57,
+          "tag": "columdrone"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1903478606816505856",
+          "start": 3,
+          "username": "zhibuchenghe"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/QkCijgtcaK",
+          "end": 92,
+          "expanded_url": "https://x.com/zhibuchenghe/status/2118635498096800125/photo/1",
+          "media_key": "3_2118635477917892608",
+          "start": 69,
+          "url": "https://t.co/QkCijgtcaK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118655958763384976",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118635477917892608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118635498096800125",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zhibuchenghe: 应援相关的稿图\n\n可惜只能在国内投放…\n许愿48H接龙活动可以有同好报名参与\n#columdrone https://t.co/QkCijgtcaK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2118635477917892608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWbnvf3WAAAxAbB.jpg",
+        "width": 3276
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118635477917892608"
+          ],
+          "media_source_tweet_id": [
+            "2118635498096800125"
+          ]
+        },
+        "author_id": "1563508655256850433",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118655958763384976",
+        "created_at": "2026-11-06T10:45:17.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:45:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118655958763384976"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 68,
+              "start": 57,
+              "tag": "columdrone"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1903478606816505856",
+              "start": 3,
+              "username": "zhibuchenghe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QkCijgtcaK",
+              "end": 92,
+              "expanded_url": "https://x.com/zhibuchenghe/status/2118635498096800125/photo/1",
+              "media_key": "3_2118635477917892608",
+              "start": 69,
+              "url": "https://t.co/QkCijgtcaK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118655958763384976",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118635477917892608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118635498096800125",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zhibuchenghe: 应援相关的稿图\n\n可惜只能在国内投放…\n许愿48H接龙活动可以有同好报名参与\n#columdrone https://t.co/QkCijgtcaK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118635477917892608"
+          ]
+        },
+        "author_id": "1903478606816505856",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118635498096800125",
+        "created_at": "2026-11-06T09:23:59.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:23:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118635498096800125"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 50,
+              "start": 39,
+              "tag": "columdrone"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QkCijgtcaK",
+              "end": 74,
+              "expanded_url": "https://x.com/zhibuchenghe/status/2118635498096800125/photo/1",
+              "media_key": "3_2118635477917892608",
+              "start": 51,
+              "url": "https://t.co/QkCijgtcaK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118635498096800125",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118635477917892608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 421,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "应援相关的稿图\n\n可惜只能在国内投放…\n许愿48H接龙活动可以有同好报名参与\n#columdrone https://t.co/QkCijgtcaK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-27T12:48:14.000Z",
+        "description": "风起 风声是你在哭泣\nㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        "id": "1563508655256850433",
+        "is_identity_verified": false,
+        "location": "ㅤ无何有",
+        "most_recent_tweet_id": "2118655958763384976",
+        "name": "风🎐",
+        "pinned_tweet_id": "2108901204487258113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1563508655256850433/1774989176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103397419471998976/ZvqEtJ7o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2158,
+          "following_count": 5221,
+          "like_count": 198386,
+          "listed_count": 5,
+          "media_count": 1856,
+          "tweet_count": 7785
+        },
+        "url": "",
+        "username": "Starrynightwglf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-22T16:07:44.000Z",
+        "description": "",
+        "id": "1903478606816505856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118635498096800125",
+        "name": "で",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2006012242131910656/ms1bYzHo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 51,
+          "like_count": 5610,
+          "listed_count": 1,
+          "media_count": 17,
+          "tweet_count": 18
+        },
+        "url": "",
+        "username": "zhibuchenghe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
